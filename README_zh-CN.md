@@ -32,6 +32,10 @@
 
 ---
 
+<img width="2766" height="1492" alt="预览" src="https://github.com/user-attachments/assets/9864f771-294a-42ef-9c19-039df31d6f54" />
+
+---
+
 ## 主要功能
 
 - **模板管理**：导入/导出/重命名/删除模板、模板进度追踪、错误像素/缺失像素检测与导航、模板截图
