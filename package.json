@@ -1,0 +1,21 @@
+{
+  "name": "neko-marble",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multilingual userscript that enhances wplace.live",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "release": "node tools/build.mjs --stable",
+    "check": "node tools/check.mjs",
+    "i18n:check": "node tools/i18n-check.mjs",
+    "verify": "node tools/verify/verify-eyedropper.mjs && node tools/verify/verify-palette.mjs && node tools/verify/verify-time.mjs && node tools/verify/verify-collapse.mjs Neko-Marble.user.js && node tools/verify/smoke-test.mjs && node tools/verify/verify-color-toggle.mjs",
+    "test": "node tools/check.mjs && npm run i18n:check && node tools/build.mjs --stable && npm run verify"
+  },
+  "license": "MPL-2.0",
+  "dependencies": {
+    "@jridgewell/source-map": "^0.3.11"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
