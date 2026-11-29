@@ -1,4 +1,4 @@
-<img width="1000" height="1000" alt="NekoMarble" src="https://github.com/user-attachments/assets/da2ccde8-9c95-4bf1-a291-553e933a1873" /> Neko Marblelogo-512x512.png" />
+<img width="100" height="100" alt="NekoMarble" src="https://github.com/user-attachments/assets/da2ccde8-9c95-4bf1-a291-553e933a1873" /> Neko Marble
 
 ---
 
