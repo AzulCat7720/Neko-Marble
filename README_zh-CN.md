@@ -18,7 +18,7 @@
 目前已支持：
 
 > ✔ 简体中文
-> ✔ 繁体中文
+> ✔ 繁體中文
 > ✔ English
 > ✔ 日本語
 > ✔ Español
@@ -53,4 +53,4 @@
 
 - 本项目遵循 MPL-2.0 
 - **AIGC**: DeepSeek<img width="30" height="30" alt="" src="https://avatars.githubusercontent.com/u/148330874?s=200&v=4" /> 参与制作
-- 繁体中文、English、日本語、Español、Русский的README文档由 AI 翻译。
+- 繁體中文、English、日本語、Español、Русский的README文档由 AI 翻译。

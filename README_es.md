@@ -18,7 +18,7 @@ Mejora tu experiencia en [wplace.live](https://wplace.live): gestión de plantil
 Idiomas disponibles:
 
 > ✔ 简体中文
-> ✔ 繁体中文
+> ✔ 繁體中文
 > ✔ English
 > ✔ 日本語
 > ✔ Español
