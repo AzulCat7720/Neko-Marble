@@ -15,11 +15,17 @@
 [Tampermonkey（篡改猴）<img width="25" height="25" alt="" src="https://lh3.googleusercontent.com/zoY8FwoOqPlBgFxcmFdNSK2Q4CcLmv-gw7vTjF2KMR9cEabwBsGNrHBTEMitn0Ba6OmCVJ0NcLnFGu3N97BP8Phu0g=s60" />](https://www.tampermonkey.net/)。**
 
 目前已支持：
+
 ✔ 简体中文
+
 ✔ 繁体中文
+
 ✔ English
+
 ✔ 日本語
+
 ✔ Español
+
 ✔ Русский
 
 ---
