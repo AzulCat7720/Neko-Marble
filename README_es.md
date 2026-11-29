@@ -2,7 +2,7 @@
 
 ---
 
-[简体中文](README_zh-CN.md) · [繁體中文](README_zh-TW.md) · [English](README_en.md) · [日本語](README_ja.md) · **Español** · [Русский](README_ru.md)
+[简体中文](README_zh-CN.md) · [繁體中文](README_zh-TW.md) · [English](README.md) · [日本語](README_ja.md) · **Español** · [Русский](README_ru.md)
 
 ---
 
