@@ -6,7 +6,7 @@
 
 ---
 
-## Una herramienta de apoyo para Wplace mantenida de forma continua.
+## Una herramienta de apoyo para Wplace<img width="25" height="25" alt="" src="https://wplace.live/img/logo-512x512.png" /> mantenida de forma continua.
 
 ---
 
