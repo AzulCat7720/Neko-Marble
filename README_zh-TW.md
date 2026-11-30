@@ -32,6 +32,10 @@
 
 ---
 
+<img width="2766" height="1492" alt="预览" src="https://github.com/user-attachments/assets/9864f771-294a-42ef-9c19-039df31d6f54" />
+
+---
+
 ## 主要功能
 
 - **範本管理**：匯入／匯出／重新命名／刪除範本、範本進度追蹤、錯誤像素／缺失像素偵測與導覽、範本截圖
