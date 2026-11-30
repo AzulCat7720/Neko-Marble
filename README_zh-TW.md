@@ -6,7 +6,7 @@
 
 ---
 
-## 持續維護的 Wplace 輔助工具。
+## 持續維護的 Wplace<img width="25" height="25" alt="" src="https://wplace.live/img/logo-512x512.png" /> 輔助工具。
 
 ---
 
