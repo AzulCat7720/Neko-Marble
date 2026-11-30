@@ -6,7 +6,7 @@
 
 ---
 
-## 継続的にメンテナンスされる Wplace の補助ツール。
+## 継続的にメンテナンスされる Wplace<img width="25" height="25" alt="" src="https://wplace.live/img/logo-512x512.png" /> の補助ツール。
 
 ---
 
