@@ -6,7 +6,7 @@
 
 ---
 
-## 持续维护的Wplace辅助工具。
+## 持续维护的Wplace<img width="25" height="25" alt="" src="https://wplace.live/img/logo-512x512.png" />辅助工具。
 
 ---
 
