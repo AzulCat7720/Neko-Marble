@@ -6,7 +6,7 @@
 // @name:es       Neko Marble
 // @name:ru       Neko Marble
 // @namespace    neko-marble
-// @version      1.0.0
+// @version      1.1.0
 // @updateURL    https://raw.githubusercontent.com/AzulCat7720/Neko-Marble/main/Neko-Marble.user.js
 // @downloadURL  https://raw.githubusercontent.com/AzulCat7720/Neko-Marble/main/Neko-Marble.user.js
 // @description  Wplace helper script
@@ -1629,7 +1629,7 @@
   });
   (GM_addStyle("/* Neko Marble base styles (namespaced from upstream Skirk Marble) */\n#nm--{position:fixed;background:linear-gradient(135deg,#0f172a,#1e293b);color:#f1f5f9;padding:12px;border-radius:16px;border:1px solid #334155;box-shadow:0 25px 50px -12px #000000b3,0 0 0 1px #ffffff0d;backdrop-filter:blur(16px);z-index:9000;transition:all .3s ease,transform 0s;max-width:320px;width:auto;will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-style:preserve-3d;-webkit-transform-style:preserve-3d}#nm-s,#nm-- hr,#nm-m,#nm-5{transition:opacity .2s ease,height .2s ease}div#nm--{font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;letter-spacing:-.01em;display:flex;flex-direction:column;gap:.5rem;padding:.5rem}#nm-V{margin-bottom:.5em;background:linear-gradient(90deg,#475569,#64748b,#475569);border-radius:4px;cursor:grab;width:100%;height:6px;position:relative;opacity:.8;transition:opacity .2s ease}#nm-V:hover{opacity:1}#nm-V.dragging{cursor:grabbing}#nm--:has(#nm-V.dragging){pointer-events:none;user-select:none;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}#nm-V.dragging{pointer-events:auto}#nm-z{margin-bottom:.5em}#nm-z[style*=\"text-align: center\"]{display:flex;flex-direction:column;align-items:center;justify-content:center}#nm--[style*=\"padding: 5px\"]{width:auto!important;max-width:100px;min-width:150px}#nm-z[style*=\"text-align: center\"] img{display:block;margin:0 auto}#nm-V{transition:margin-bottom .2s ease}#nm-- h1{display:inline-block;font-size:x-large;font-weight:700;vertical-align:middle}#nm-m input[type=checkbox]{vertical-align:middle;margin-right:.5ch}#nm-m label{margin-right:.5ch}.nm-12{border:white 1px solid;height:1.5em;width:1.5em;margin-top:2px;text-align:center;line-height:1em;padding:0!important;background-color:#2190ed!important}#nm-- .nm-12{background-color:#2190ed!important;grid-row:unset!important;grid-column:unset!important;transform:none!important;transition:none!important}#nm-- .nm-12:hover,#nm-- .nm-12:active{background-color:#2190ed!important;transform:none!important}#nm-H{vertical-align:middle}#nm-H svg{width:50%;margin:0 auto;fill:#111}div:has(>#nm-button-teleport){display:flex;gap:.5ch}#nm-button-favorite svg,#nm-button-template svg{height:1em;margin:2px auto 0;text-align:center;line-height:1em;vertical-align:bottom}#nm-A input[type=number]{appearance:auto;-moz-appearance:textfield;width:3.2ch;margin-left:.3ch;background-color:#0003;padding:0 .2ch;font-size:small}#nm-A input[type=number]::-webkit-outer-spin-button,#nm-A input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}#nm-1{display:flex;flex-direction:row;flex-wrap:wrap;align-content:center;justify-content:center;align-items:center;gap:1ch}#nm-j,input[type=file][id*=template]{display:none!important;visibility:hidden!important;position:absolute!important;left:-9999px!important;top:-9999px!important;width:0!important;height:0!important;opacity:0!important;z-index:-9999!important;pointer-events:none!important}#nm-G{font-size:.85rem;background:#1e293b;border:1px solid #475569;color:#cbd5e1;padding:.5rem;height:3.75em;width:100%;border-radius:8px;font-family:inherit;resize:vertical;min-height:3.75em;max-height:15em}#nm-5{display:flex;justify-content:space-between}#nm-- small{font-size:x-small;color:#d3d3d3}#nm-s,#nm-m,#nm-A,#nm-1,#nm-G{margin-top:.5em}#nm-i{background:linear-gradient(45deg,#475569,#6366f1,#8b5cf6,#3b82f6,#64748b,#475569);background-size:300% 300%;animation:colorShift 3s ease-in-out infinite;font-weight:700;position:relative;overflow:hidden;width:100%}#nm-i:hover,#nm-i:focus-visible{animation-duration:1s;transform:scale(1.05)}@keyframes colorShift{0%{background-position:0% 50%}50%{background-position:100% 50%}to{background-position:0% 50%}}#nm-h{box-shadow:0 10px 30px #00000080;border:2px solid rgba(255,255,255,.1)}#nm-h::-webkit-scrollbar{width:8px}#nm-h::-webkit-scrollbar-track{background:#ffffff1a;border-radius:4px}#nm-h::-webkit-scrollbar-thumb{background:#ffffff4d;border-radius:4px}#nm-h::-webkit-scrollbar-thumb:hover{background:#ffffff80}#nm-W:invalid,#nm-X:invalid,#nm-Y:invalid,#nm-Z:invalid{border:none!important;box-shadow:none!important;outline:none!important}#nm-P{font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;user-select:none;cursor:default;transition:all .2s cubic-bezier(.4,0,.2,1);position:relative;overflow:hidden}#nm-P:hover{transform:translateY(-2px);box-shadow:0 8px 25px #0006}#nm-P:before{content:\"\";position:absolute;inset:0;background:linear-gradient(135deg,#3b82f61a,#10b9811a);opacity:0;transition:opacity .2s ease}#nm-P:hover:before{opacity:1}#nm-v{display:flex;align-items:center;justify-content:center;gap:.5rem}#nm-v h1{font-weight:900;font-size:1.5rem}#nm-- img{height:2rem;transition:opacity .2s ease}#nm-T{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.5rem;margin-top:3px;user-select:none}#nm-T #nm-B{display:flex;gap:.5rem;align-items:center}#nm-s{display:flex;flex-direction:column;gap:.375rem}#nm-s>div{display:flex;align-items:center;gap:.375rem}#nm-A{display:flex;flex-direction:column;gap:.5rem}#nm-M{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.5rem}#nm-A #nm-D{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;align-items:center;gap:.5rem}#nm-A #nm-D p{display:none}#nm-A #nm-D input{width:100%;height:2.2rem;background:#1e293b;border:1px solid #475569;color:#f1f5f9;padding:0 .5rem;font-size:.9rem;border-radius:8px;transition:all .2s ease;font-family:inherit}#nm-A #nm-D input:focus{border-color:#3b82f6;box-shadow:0 0 0 3px #3b82f633;outline:none}#nm-A #nm-D input::placeholder{color:#94a3b8;font-weight:500}#nm-1{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto auto auto;align-items:stretch;gap:.25rem}div:has(>#nm-j){grid-column:1 / span 3;grid-row:1}#nm-i{grid-column:1 / span 3}div:has(>#nm-j)>button{width:100%;height:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-sizing:border-box}#nm-I{grid-row:2;grid-column:1}#nm-J{grid-row:2;grid-column:2}#nm-l{grid-row:2;grid-column:3;background-color:#50a9f1!important;transition:all .3s ease!important;font-size:.85rem;padding:.125rem .25rem}#nm-l:hover{background-color:#f57c00!important;transform:translateY(-1px)}#nm-l:active,#nm-l:focus-visible{background-color:#ef6c00!important}#nm-l.paused{background-color:#4caf50!important}#nm-l.paused:hover{background-color:#45a049!important}#nm-l.paused:active,#nm-l.paused:focus-visible{background-color:#3d8b40!important}#nm-- button{display:flex;justify-content:center;align-items:center;gap:.25rem;padding:.125rem .5rem;background-color:#2190ed;border-radius:.25rem;transition:background-color .25s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}#nm-- button:hover,#nm-- button:focus-visible{background-color:#3b9def}#nm-- button:active,#nm-- button:disabled{background-color:#50a9f1}#nm-- button:disabled{text-decoration:line-through}#nm-- button#nm-button-enable{background-color:#21c060}#nm-- button#nm-button-enable:hover{background-color:#1daa55}#nm-- button#nm-button-enable:active,#nm-- button#nm-button-enable:focus-visible{background-color:#19944a}#nm-- button#nm-button-disable{background-color:#d63838}#nm-- button#nm-button-disable:hover{background-color:#cb2a2a}#nm-- button#nm-button-disable:active,#nm-- button#nm-button-disable:focus-visible{background-color:#b62525}\n"),
     GM_addStyle(
-      '/* @md3-theme */\n/* ============================================================\n   Neko Marble · Material Design 3\n   ------------------------------------------------------------\n   蓝色种子色的 MD3 配色 / 形状 / 海拔 / 字体阶梯。\n   默认深色;未手动设置时跟随系统(prefers-color-scheme),可在设置中\n   切换到浅色/深色并记忆,或恢复为跟随系统。\n   旧的 --neko-* / --neko-slate-* / --neko-blue-* / --neko-cf-* 全部桥接到\n   MD3 角色色,保证既有标记与内联样式继续生效。\n   ============================================================ */\n\n/* ------------------------------------------------------------\n   1. 设计令牌\n   ------------------------------------------------------------ */\n:root {\n  /* 字体 */\n  --neko-md-font: Roboto, "Google Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, -apple-system, sans-serif;\n  --neko-md-font-mono: "Roboto Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;\n\n  /* 形状 */\n  --neko-md-shape-xs: 4px;\n  --neko-md-shape-sm: 8px;\n  --neko-md-shape-md: 12px;\n  --neko-md-shape-lg: 16px;\n  --neko-md-shape-xl: 28px;\n  --neko-md-shape-full: 999px;\n\n  /* 海拔 */\n  --neko-md-elev-1: 0 1px 2px 0 rgba(0, 0, 0, 0.30), 0 1px 3px 1px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-2: 0 1px 2px 0 rgba(0, 0, 0, 0.30), 0 2px 6px 2px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-3: 0 1px 3px 0 rgba(0, 0, 0, 0.30), 0 4px 8px 3px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-4: 0 2px 3px 0 rgba(0, 0, 0, 0.30), 0 6px 10px 4px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-5: 0 4px 4px 0 rgba(0, 0, 0, 0.30), 0 8px 12px 6px rgba(0, 0, 0, 0.15);\n\n  /* 状态层透明度 */\n  --neko-md-hover: 0.08;\n  --neko-md-focus: 0.10;\n  --neko-md-pressed: 0.10;\n\n  /* 动效 */\n  --neko-md-ease: cubic-bezier(0.2, 0, 0, 1);\n  --neko-md-ease-emph: cubic-bezier(0.05, 0.7, 0.1, 1);\n  --neko-md-dur-short: 150ms;\n  --neko-md-dur-med: 250ms;\n\n  /* ---- 颜色角色:深色 ---- */\n  --neko-md-primary: #A3C9FF;\n  --neko-md-on-primary: #002E5A;\n  --neko-md-primary-container: #00457C;\n  --neko-md-on-primary-container: #D3E3FF;\n  --neko-md-inverse-primary: #0056A4;\n\n  --neko-md-secondary: #B4C8E2;\n  --neko-md-on-secondary: #1F3145;\n  --neko-md-secondary-container: #36495E;\n  --neko-md-on-secondary-container: #D0E4FF;\n\n  --neko-md-tertiary: #86D2DC;\n  --neko-md-on-tertiary: #00363D;\n  --neko-md-tertiary-container: #004F58;\n  --neko-md-on-tertiary-container: #A1EFFA;\n\n  --neko-md-error: #FFB4AB;\n  --neko-md-on-error: #690005;\n  --neko-md-error-container: #93000A;\n  --neko-md-on-error-container: #FFDAD6;\n\n  --neko-md-success: #7BDFA0;\n  --neko-md-on-success: #00391C;\n  --neko-md-success-container: #00522B;\n  --neko-md-on-success-container: #97F7BC;\n\n  --neko-md-warning: #F4BF4F;\n  --neko-md-on-warning: #3F2E00;\n  --neko-md-warning-container: #5C4200;\n  --neko-md-on-warning-container: #FFDF9C;\n\n  --neko-md-surface: #0F1418;\n  --neko-md-surface-dim: #0F1418;\n  --neko-md-surface-bright: #383A40;\n  --neko-md-surface-container-lowest: #0A0F14;\n  --neko-md-surface-container-low: #191C20;\n  --neko-md-surface-container: #1E2126;\n  --neko-md-surface-container-high: #282B30;\n  --neko-md-surface-container-highest: #34373C;\n  --neko-md-card-surface: #1E2126;\n  --neko-md-card-surface-hover: #262A30;\n\n  /* 日志/状态栏专用表面:深色模式略亮,浅色模式比卡片更深 */\n  --neko-md-log-surface: #34373C;\n\n  --neko-md-on-surface: #E3E2E8;\n  --neko-md-on-surface-variant: #C5C6CD;\n  --neko-md-outline: #8F9197;\n  --neko-md-outline-variant: #44474D;\n\n  --neko-md-inverse-surface: #E3E2E8;\n  --neko-md-inverse-on-surface: #303136;\n  --neko-md-scrim: rgba(0, 0, 0, 0.32);\n\n  /* ---- 中性色阶(旧 slate 变量用) ---- */\n  --neko-md-n50: #F4F6FA;\n  --neko-md-n100: #E3E2E8;\n  --neko-md-n200: #D4D5DC;\n  --neko-md-n300: #C5C6CD;\n  --neko-md-n400: #A7A9B1;\n  --neko-md-n500: #8F9197;\n  --neko-md-n550: #7C7F86;\n  --neko-md-n600: #6B6E75;\n  --neko-md-n700: #4A4D54;\n  --neko-md-n750: #3B3E45;\n  --neko-md-n800: #2A2D33;\n  --neko-md-n900: #202329;\n  --neko-md-n950: #121519;\n  --neko-md-blue-400: #A3C9FF;\n  --neko-md-blue-500: #8AB6F5;\n  --neko-md-blue-600: #6AA1E6;\n  --neko-md-blue-700: #4C8BD6;\n  --neko-md-green-400: #8FE3B0;\n  --neko-md-green-500: #6BD79A;\n  --neko-md-green-600: #4CC98A;\n  --neko-md-green-700: #33B478;\n  --neko-md-red-400: #FFB4AB;\n  --neko-md-red-500: #FF897D;\n  --neko-md-red-600: #DE3730;\n  --neko-md-red-700: #BA1A1A;\n}\n\n:root[data-neko-theme="light"] {\n    --neko-md-primary: #0056A4;\n    --neko-md-on-primary: #FFFFFF;\n    --neko-md-primary-container: #D3E3FF;\n    --neko-md-on-primary-container: #001A41;\n    --neko-md-inverse-primary: #A3C9FF;\n\n    --neko-md-secondary: #4D6076;\n    --neko-md-on-secondary: #FFFFFF;\n    --neko-md-secondary-container: #D0E4FF;\n    --neko-md-on-secondary-container: #0B1B2B;\n\n    --neko-md-tertiary: #006975;\n    --neko-md-on-tertiary: #FFFFFF;\n    --neko-md-tertiary-container: #A1EFFA;\n    --neko-md-on-tertiary-container: #001F24;\n\n    --neko-md-error: #BA1A1A;\n    --neko-md-on-error: #FFFFFF;\n    --neko-md-error-container: #FFDAD6;\n    --neko-md-on-error-container: #410002;\n\n    --neko-md-success: #1F7A46;\n    --neko-md-on-success: #FFFFFF;\n    --neko-md-success-container: #B1F3C6;\n    --neko-md-on-success-container: #00210F;\n\n    --neko-md-warning: #7A5900;\n    --neko-md-on-warning: #FFFFFF;\n    --neko-md-warning-container: #FFDF9C;\n    --neko-md-on-warning-container: #241A00;\n\n    --neko-md-surface: #FAF8FF;\n    --neko-md-surface-dim: #DAD9E0;\n    --neko-md-surface-bright: #FAF8FF;\n    --neko-md-surface-container-lowest: #FFFFFF;\n    --neko-md-surface-container-low: #F4F2FA;\n    --neko-md-surface-container: #EEEDF4;\n    --neko-md-surface-container-high: #E9E7EE;\n    --neko-md-surface-container-highest: #E3E2E8;\n    --neko-md-card-surface: #E2E0EA;\n    --neko-md-card-surface-hover: #D9D7E3;\n\n    --neko-md-log-surface: #DEDDE5;\n\n    --neko-md-on-surface: #191C20;\n    --neko-md-on-surface-variant: #44474D;\n    --neko-md-outline: #75777D;\n    --neko-md-outline-variant: #C5C6CD;\n\n    --neko-md-inverse-surface: #2E3136;\n    --neko-md-inverse-on-surface: #F1EFF7;\n    --neko-md-scrim: rgba(0, 0, 0, 0.32);\n\n    --neko-md-n50: #FFFFFF;\n    --neko-md-n100: #191C20;\n    --neko-md-n200: #2E3136;\n    --neko-md-n300: #44474D;\n    --neko-md-n400: #5C5F65;\n    --neko-md-n500: #75777D;\n    --neko-md-n550: #8A8C92;\n    --neko-md-n600: #B9BBC1;\n    --neko-md-n700: #D3D4DA;\n    --neko-md-n750: #DEDFE5;\n    --neko-md-n800: #EEEDF4;\n    --neko-md-n900: #FAF8FF;\n    --neko-md-n950: #FFFFFF;\n    --neko-md-blue-400: #0056A4;\n    --neko-md-blue-500: #2C6DB8;\n    --neko-md-blue-600: #1B5FA0;\n    --neko-md-blue-700: #00437F;\n    --neko-md-green-400: #1F7A46;\n    --neko-md-green-500: #166B3D;\n    --neko-md-green-600: #0F5C33;\n    --neko-md-green-700: #0A4D2A;\n    --neko-md-red-400: #BA1A1A;\n    --neko-md-red-500: #A31515;\n    --neko-md-red-600: #8C1010;\n    --neko-md-red-700: #6E0B0B;\n}\n\n/* ------------------------------------------------------------\n   2. 旧令牌桥接(颜色过滤/准星设置等运行期注入的 :root 会覆盖,\n      故统一加 !important)\n   ------------------------------------------------------------ */\n:root {\n  --neko-slate-50: var(--neko-md-n50) !important;\n  --neko-slate-100: var(--neko-md-n100) !important;\n  --neko-slate-200: var(--neko-md-n200) !important;\n  --neko-slate-300: var(--neko-md-n300) !important;\n  --neko-slate-400: var(--neko-md-n400) !important;\n  --neko-slate-500: var(--neko-md-n500) !important;\n  --neko-slate-550: var(--neko-md-n550) !important;\n  --neko-slate-600: var(--neko-md-n600) !important;\n  --neko-slate-700: var(--neko-md-n700) !important;\n  --neko-slate-750: var(--neko-md-n750) !important;\n  --neko-slate-800: var(--neko-md-n800) !important;\n  --neko-slate-900: var(--neko-md-n900) !important;\n  --neko-slate-950: var(--neko-md-n950) !important;\n\n  --neko-blue-400: var(--neko-md-blue-400) !important;\n  --neko-blue-500: var(--neko-md-blue-500) !important;\n  --neko-blue-600: var(--neko-md-blue-600) !important;\n  --neko-blue-700: var(--neko-md-blue-700) !important;\n\n  --neko-emerald-400: var(--neko-md-green-400) !important;\n  --neko-emerald-500: var(--neko-md-green-500) !important;\n  --neko-emerald-600: var(--neko-md-green-600) !important;\n  --neko-emerald-700: var(--neko-md-green-700) !important;\n\n  --neko-red-400: var(--neko-md-red-400) !important;\n  --neko-red-500: var(--neko-md-red-500) !important;\n  --neko-red-600: var(--neko-md-red-600) !important;\n  --neko-red-700: var(--neko-md-red-700) !important;\n\n  --neko-text-primary: var(--neko-md-on-surface) !important;\n  --neko-text-secondary: var(--neko-md-on-surface-variant) !important;\n  --neko-radius-box: var(--neko-md-shape-md) !important;\n\n  --neko-cf-bg: var(--neko-md-surface-container) !important;\n  --neko-cf-card: var(--neko-md-surface-container-high) !important;\n  --neko-cf-border: var(--neko-md-outline-variant) !important;\n  --neko-cf-muted: var(--neko-md-on-surface-variant) !important;\n  --neko-cf-text: var(--neko-md-on-surface) !important;\n  --neko-cf-text-muted: var(--neko-md-on-surface-variant) !important;\n\n  --neko-bg: var(--neko-md-surface-container) !important;\n  --neko-card: var(--neko-md-surface-container-high) !important;\n  --neko-card-hover: var(--neko-md-surface-container-highest) !important;\n  --neko-border: var(--neko-md-outline-variant) !important;\n  --neko-text: var(--neko-md-on-surface) !important;\n  --neko-text-muted: var(--neko-md-on-surface-variant) !important;\n  --neko-accent: var(--neko-md-primary) !important;\n  --neko-accent-hover: var(--neko-md-primary) !important;\n  --neko-success: var(--neko-md-success) !important;\n  --neko-warn: var(--neko-md-warning) !important;\n  --neko-error: var(--neko-md-error) !important;\n  --neko-radius: var(--neko-md-shape-lg) !important;\n  --neko-shadow: var(--neko-md-elev-3) !important;\n  --neko-font: var(--neko-md-font) !important;\n}\n\n/* ------------------------------------------------------------\n   3. 基础\n   ------------------------------------------------------------ */\n#nm--,\n#nm-3,\n#nm-F,\n#nm-1G,\n#nm-1A,\n#nm-0,\n#nm-h,\n#nm-23,\n#nm-25,\n#nm-P,\n#nm-1X,\n#nm-Q,\n#nm-g,\n#neko-search-draggable,\n#neko-location-modal,\n#neko-location-dialog,\n.nmcf-overlay,\n.nmcd-container,\n.nmcd-overlay-backdrop {\n  font-family: var(--neko-md-font) !important;\n  -webkit-font-smoothing: antialiased;\n  text-rendering: optimizeLegibility;\n  color-scheme: dark;\n}\n\n:root[data-neko-theme="light"] #nm--,\n:root[data-neko-theme="light"] #nm-3,\n:root[data-neko-theme="light"] #nm-F,\n:root[data-neko-theme="light"] #nm-1G,\n:root[data-neko-theme="light"] #nm-1A,\n:root[data-neko-theme="light"] #nm-0,\n:root[data-neko-theme="light"] #nm-h,\n:root[data-neko-theme="light"] #nm-23,\n:root[data-neko-theme="light"] #nm-25,\n:root[data-neko-theme="light"] #nm-P,\n:root[data-neko-theme="light"] #nm-1X,\n:root[data-neko-theme="light"] #nm-Q,\n:root[data-neko-theme="light"] #nm-g,\n:root[data-neko-theme="light"] #neko-search-draggable,\n:root[data-neko-theme="light"] #neko-location-modal,\n:root[data-neko-theme="light"] #neko-location-dialog,\n:root[data-neko-theme="light"] .nmcf-overlay,\n:root[data-neko-theme="light"] .nmcd-container,\n:root[data-neko-theme="light"] .nmcd-overlay-backdrop {\n    color-scheme: light;\n  }\n\n#nm-- ::selection,\n#nm-3 ::selection,\n#nm-0 ::selection,\n.nmcf-overlay ::selection,\n#neko-search-draggable ::selection {\n  background: color-mix(in srgb, var(--neko-md-primary) 30%, transparent);\n  color: var(--neko-md-on-surface);\n}\n\n#nm-- :focus-visible,\n#nm-3 :focus-visible,\n#nm-F :focus-visible,\n#nm-1G :focus-visible,\n#nm-1A :focus-visible,\n#nm-0 :focus-visible,\n#nm-h :focus-visible,\n#neko-search-draggable :focus-visible,\n#neko-location-dialog :focus-visible,\n.nmcf-overlay :focus-visible,\n.nmcd-container :focus-visible {\n  outline: 3px solid color-mix(in srgb, var(--neko-md-primary) 55%, transparent) !important;\n  outline-offset: 2px;\n}\n\n#nm-- ::-webkit-scrollbar,\n#nm-3 ::-webkit-scrollbar,\n#nm-F ::-webkit-scrollbar,\n#nm-1G ::-webkit-scrollbar,\n#nm-1A ::-webkit-scrollbar,\n#nm-0 ::-webkit-scrollbar,\n#nm-h ::-webkit-scrollbar,\n#neko-search-draggable ::-webkit-scrollbar,\n#neko-search-results::-webkit-scrollbar,\n.nmcf-overlay ::-webkit-scrollbar {\n  width: 8px;\n  height: 8px;\n}\n#nm-- ::-webkit-scrollbar-thumb,\n#nm-3 ::-webkit-scrollbar-thumb,\n#nm-F ::-webkit-scrollbar-thumb,\n#nm-1G ::-webkit-scrollbar-thumb,\n#nm-1A ::-webkit-scrollbar-thumb,\n#nm-0 ::-webkit-scrollbar-thumb,\n#nm-h ::-webkit-scrollbar-thumb,\n#neko-search-draggable ::-webkit-scrollbar-thumb,\n.nmcf-overlay ::-webkit-scrollbar-thumb {\n  background: var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-- ::-webkit-scrollbar-thumb:hover,\n#nm-3 ::-webkit-scrollbar-thumb:hover,\n#nm-0 ::-webkit-scrollbar-thumb:hover,\n.nmcf-overlay ::-webkit-scrollbar-thumb:hover {\n  background: var(--neko-md-outline) !important;\n}\n#nm-- ::-webkit-scrollbar-track,\n#nm-3 ::-webkit-scrollbar-track,\n.nmcf-overlay ::-webkit-scrollbar-track,\n#neko-search-results::-webkit-scrollbar-track {\n  background: transparent !important;\n}\n\n/* 字体角色:模态/弹窗标题 = M3 title-large */\n#nm-- .nm-hdr h1,\n#nm-3 h3,\n#nm-F h3,\n#nm-1G h3,\n#nm-1A h3,\n#nm-0 h2,\n#neko-search-draggable .hdr h3,\n#neko-location-dialog h3,\n.nmcf-overlay h2,\n.nmcd-title {\n  font: 500 22px/28px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n  background: none !important;\n  -webkit-background-clip: border-box !important;\n  background-clip: border-box !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  color: var(--neko-md-on-surface) !important;\n  text-shadow: none !important;\n}\n\n/* ------------------------------------------------------------\n   4. 主面板 #nm--\n   ------------------------------------------------------------ */\n#nm-- {\n  width: 320px;\n  max-width: calc(100vw - 100px);\n  max-height: calc(100vh - 20px);\n  background: var(--neko-md-surface-container-low) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n  font-size: 13px;\n  line-height: 20px;\n  display: flex;\n  flex-direction: column;\n  overflow-x: hidden;\n  overflow-y: auto;\n  transition: width var(--neko-md-dur-med) var(--neko-md-ease), box-shadow var(--neko-md-dur-med) var(--neko-md-ease);\n}\n\n/* 面板自身滚动条 */\n#nm--::-webkit-scrollbar {\n  width: 8px;\n}\n#nm--::-webkit-scrollbar-thumb {\n  background: var(--neko-md-outline-variant);\n  border-radius: var(--neko-md-shape-full);\n}\n#nm--::-webkit-scrollbar-thumb:hover {\n  background: var(--neko-md-outline);\n}\n#nm--::-webkit-scrollbar-track {\n  background: transparent;\n}\n\n/* 标题栏 */\n#nm-- .nm-hdr {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  padding: 12px 8px 12px 14px;\n  cursor: move;\n  user-select: none;\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0;\n  flex-shrink: 0;\n  position: sticky;\n  top: 0;\n  z-index: 2;\n  backdrop-filter: none !important;\n}\n#nm-- .nm-hdr img {\n  width: 28px !important;\n  height: 28px !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  flex-shrink: 0;\n  cursor: pointer;\n  background: var(--neko-md-surface-container-highest);\n}\n#nm-- .nm-hdr h1 {\n  flex: 1 1 auto;\n  min-width: 0;\n  margin: 0 !important;\n  font: 500 15px/22px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  color: var(--neko-md-on-surface) !important;\n  background: none !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n}\n#nm-- .nm-version {\n  flex: 0 1 auto;\n  font: 500 10px/14px var(--neko-md-font);\n  letter-spacing: 0.3px;\n  color: var(--neko-md-on-surface-variant) !important;\n  white-space: nowrap;\n  padding: 1px 6px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-surface-container-highest);\n  overflow: hidden;\n  text-overflow: ellipsis;\n}\n#nm-- .nm-toggle {\n  background: transparent !important;\n  border: none !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  cursor: pointer;\n  font-size: 14px;\n  padding: 0;\n  width: 34px;\n  height: 34px;\n  border-radius: var(--neko-md-shape-full) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n  flex-shrink: 0;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n#nm-- .nm-toggle:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n#nm-- .nm-toggle:active {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 12%, transparent) !important;\n}\n\n/* 折叠态 */\n#nm--.nm-collapsed {\n  width: 72px !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n}\n#nm--.nm-collapsed .nm-version,\n#nm--.nm-collapsed .nm-toggle {\n  display: none;\n}\n#nm--.nm-collapsed .nm-hdr h1 {\n  display: none !important;\n}\n#nm--.nm-collapsed .nm-hdr {\n  justify-content: center;\n  padding: 12px 8px;\n  border-radius: var(--neko-md-shape-xl);\n  border-bottom: none !important;\n}\n#nm--.nm-collapsed .nm-hdr img {\n  width: 32px !important;\n  height: 32px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n\n#nm-v {\n  display: none;\n}\n\n/* 分区标题 */\n/* 分区标题(信息 / 模板)及其 SVG 图标已移除 */\n#nm-- #nm-T {\n  display: none !important;\n}\n\n/* 信息行 */\n#nm-s {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n  padding: 0 12px 8px;\n}\n#nm-s > div {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n  padding: 10px 12px;\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-md) !important;\n  font: 400 12px/16px var(--neko-md-font);\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-s > div svg {\n  width: 16px;\n  height: 16px;\n  color: var(--neko-md-on-surface-variant) !important;\n  flex-shrink: 0;\n  vertical-align: middle;\n  margin-right: 8px;\n}\n#nm-s b {\n  color: var(--neko-md-on-surface-variant) !important;\n  font-weight: 500;\n}\n#nm-s > div > div:last-child,\n#nm-s > div > p,\n#nm-s > div > span {\n  color: var(--neko-md-on-surface) !important;\n  font-weight: 500;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n}\n\n/* 模板区 */\n#nm-m {\n  padding: 0 12px 16px;\n  display: flex;\n  flex-direction: column;\n}\n#nm-A {\n  display: flex;\n  flex-direction: column;\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  padding: 12px;\n  gap: 10px;\n}\n#nm-M {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  padding-bottom: 12px;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n}\n#nm-M > div {\n  flex-shrink: 0;\n}\n#nm-M > div svg {\n  width: 32px;\n  height: 32px;\n  color: var(--neko-md-primary) !important;\n}\n#nm-M p {\n  flex: 1;\n  margin: 0;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 12px;\n  min-width: 0;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n#nm-H {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n  flex-shrink: 0;\n  height: 32px;\n  padding: 0 12px;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  white-space: nowrap;\n  cursor: pointer;\n  box-shadow: none !important;\n  transform: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-H:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n#nm-H svg {\n  width: 16px;\n  height: 16px;\n  flex-shrink: 0;\n}\n#nm-D {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  flex-wrap: nowrap;\n}\n#nm-D p {\n  margin: 0;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 11px !important;\n  flex-shrink: 0;\n}\n#nm-D input {\n  flex: 1 1 0;\n  min-width: 0;\n  width: auto;\n  height: 30px !important;\n  padding: 4px 6px !important;\n  font-size: 11px !important;\n  line-height: 16px !important;\n  text-align: center;\n}\n#nm-D input::placeholder {\n  font-size: 10px !important;\n  opacity: 0.85 !important;\n}\n#nm-D input::-webkit-outer-spin-button,\n#nm-D input::-webkit-inner-spin-button {\n  -webkit-appearance: none;\n  margin: 0;\n}\n#nm-D input[type="number"] {\n  appearance: textfield;\n  -moz-appearance: textfield;\n}\n\n/* 颜色菜单 */\n#nm-23 {\n  border: none !important;\n  background: var(--neko-md-surface-container-high) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  box-shadow: var(--neko-md-elev-2) !important;\n}\n#nm-23-resize-handle {\n  background: var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-25 .nm-27 {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-25 .nm-27:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 12%, var(--neko-md-surface-container-highest)) !important;\n}\n#nm-1P:hover {\n  background: var(--neko-md-surface-container-highest) !important;\n}\n#nm-1P:active {\n  background: color-mix(in srgb, var(--neko-md-primary) 16%, var(--neko-md-surface-container-highest)) !important;\n}\n\n/* ------------------------------------------------------------\n   5. 按钮与输入(M3 组件)\n   ------------------------------------------------------------ */\n#nm-- button,\n#nm-3 button,\n#nm-F button,\n#nm-1G button,\n#nm-1A button,\n#nm-0 button,\n#nm-h button,\n#nm-23 button,\n.nmcf-overlay button,\n.nmcd-container button,\n#neko-search-draggable button,\n#neko-location-dialog button,\n#neko-location-dialog input,\n.nmcf-input {\n  font-family: var(--neko-md-font) !important;\n}\n\n/* 文本输入框 / 文本框 */\n#nm-- input[type="number"],\n#nm-- input[type="text"],\n#nm-- input[type="search"],\n#nm-0 input[type="text"],\n#nm-0 input[type="number"],\n#nm-0 .nm-t,\n#nm-3 input[type="text"],\n#nm-3 input[type="number"],\n#nm-3 input[type="search"],\n#nm-F input,\n#nm-j,\n#nm-output-status,\n#neko-search-input,\n.neko-favorites-filter,\n#neko-location-dialog input,\n.nmcf-input,\n#nm-h input[type="text"],\n#nm-h input[type="number"],\n#nm-h input[type="search"],\n#nm-h select,\n#nm-24,\n#nm-O {\n  padding: 10px 12px !important;\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n  outline: none !important;\n  box-shadow: none !important;\n  box-sizing: border-box;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-- input[type="number"]:focus,\n#nm-- input[type="text"]:focus,\n#nm-- input[type="search"]:focus,\n#nm-0 input:focus,\n#nm-3 input:focus,\n#nm-j:focus,\n#nm-output-status:focus,\n#neko-search-input:focus,\n.neko-favorites-filter:focus,\n#neko-location-dialog input:focus,\n.nmcf-input:focus,\n#nm-h input:focus,\n#nm-h select:focus,\n#nm-O:focus,\n#nm-24:focus {\n  border-color: var(--neko-md-primary) !important;\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary) !important;\n}\n#nm-- input::placeholder,\n#nm-0 input::placeholder,\n#neko-search-input::placeholder,\n.neko-favorites-filter::placeholder,\n#neko-location-dialog input::placeholder,\n.nmcf-input::placeholder {\n  color: var(--neko-md-on-surface-variant) !important;\n  opacity: 0.8 !important;\n}\n#nm-G,\n#nm-output-status {\n  width: 100%;\n  min-height: 40px;\n  padding: 10px 12px !important;\n  background: var(--neko-md-log-surface) !important;\n  border: 1px solid transparent !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 12px/18px var(--neko-md-font-mono) !important;\n  resize: vertical;\n  outline: none !important;\n  box-shadow: none !important;\n  box-sizing: border-box;\n}\n#nm-G:focus,\n#nm-output-status:focus {\n  border-color: var(--neko-md-primary) !important;\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary) !important;\n}\n#nm-j {\n  text-align: left;\n  color: var(--neko-md-on-surface-variant) !important;\n  border-style: solid !important;\n  cursor: pointer;\n}\n#nm-j:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n\n/* 选择框 / 原生下拉项 */\n#nm-- select,\n#nm-3 select,\n#nm-h select,\n#nm-0 select,\n#neko-location-dialog select,\n.nmcf-overlay select {\n  padding: 8px 32px 8px 12px;\n  background-color: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n  appearance: none;\n  -webkit-appearance: none;\n  background-image: linear-gradient(45deg, transparent 50%, var(--neko-md-on-surface-variant) 50%), linear-gradient(135deg, var(--neko-md-on-surface-variant) 50%, transparent 50%);\n  background-position: calc(100% - 16px) 50%, calc(100% - 11px) 50%;\n  background-size: 5px 5px, 5px 5px;\n  background-repeat: no-repeat;\n  cursor: pointer;\n}\n#nm-24 option,\n#nm-h select option,\n#nm-- select option,\n#nm-3 select option,\n.nmcf-overlay select option {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 复选框 / 滑块 */\n#nm-h input[type="checkbox"],\n#nm-0 input[type="checkbox"],\n#neko-search-draggable input[type="checkbox"],\n#nm-- input[type="checkbox"],\n.nmcf-overlay input[type="checkbox"],\n#neko-location-dialog input[type="checkbox"] {\n  accent-color: var(--neko-md-primary) !important;\n  width: 18px;\n  height: 18px;\n  cursor: pointer;\n}\n#nm-0 input[type="range"],\n#nm-- input[type="range"],\n#nm-h input[type="range"] {\n  -webkit-appearance: none;\n  appearance: none;\n  height: 20px !important;\n  background: transparent !important;\n  border-radius: var(--neko-md-shape-full);\n  cursor: pointer;\n}\n#nm-0 input[type="range"]::-webkit-slider-runnable-track,\n#nm-- input[type="range"]::-webkit-slider-runnable-track,\n#nm-h input[type="range"]::-webkit-slider-runnable-track {\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: color-mix(in srgb, var(--neko-md-on-surface) 26%, transparent) !important;\n}\n#nm-0 input[type="range"]::-webkit-slider-thumb,\n#nm-- input[type="range"]::-webkit-slider-thumb,\n#nm-h input[type="range"]::-webkit-slider-thumb {\n  -webkit-appearance: none;\n  appearance: none;\n  width: 18px;\n  height: 18px;\n  margin-top: -7px;\n  border-radius: 50%;\n  background: var(--neko-md-primary) !important;\n  border: none !important;\n  box-shadow: none !important;\n}\n#nm-0 input[type="range"]::-moz-range-track,\n#nm-- input[type="range"]::-moz-range-track,\n#nm-h input[type="range"]::-moz-range-track {\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: color-mix(in srgb, var(--neko-md-on-surface) 26%, transparent);\n}\n#nm-0 input[type="range"]::-moz-range-progress,\n#nm-- input[type="range"]::-moz-range-progress,\n#nm-h input[type="range"]::-moz-range-progress {\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-primary);\n}\n#nm-0 input[type="range"]::-moz-range-thumb,\n#nm-- input[type="range"]::-moz-range-thumb,\n#nm-h input[type="range"]::-moz-range-thumb {\n  width: 18px;\n  height: 18px;\n  border-radius: 50%;\n  background: var(--neko-md-primary) !important;\n  border: none !important;\n}\n\n/* 底部操作按钮区 */\n#nm-1 {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: wrap;\n  gap: 8px;\n  margin-top: 8px;\n  padding-top: 12px;\n  border-top: none !important;\n}\n#nm-I,\n#nm-J,\n#nm-l,\n#nm-i {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  flex: 1 1 calc(50% - 4px);\n  min-height: 40px;\n  padding: 10px 16px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  cursor: pointer;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  letter-spacing: 0.1px;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n  box-sizing: border-box;\n  box-shadow: none !important;\n}\n#nm-I {\n  background: var(--neko-md-primary) !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#nm-I:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n}\n#nm-J {\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n#nm-J:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n#nm-l {\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n}\n#nm-l:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n#nm-l.paused {\n  background: var(--neko-md-warning-container) !important;\n  color: var(--neko-md-on-warning-container) !important;\n  border-color: transparent !important;\n}\n#nm-i {\n  background: var(--neko-md-tertiary-container) !important;\n  color: var(--neko-md-on-tertiary-container) !important;\n}\n#nm-i:hover {\n  background: color-mix(in srgb, var(--neko-md-tertiary-container) 92%, var(--neko-md-on-tertiary-container)) !important;\n}\n#nm-I svg,\n#nm-J svg,\n#nm-l svg,\n#nm-i svg {\n  width: 18px;\n  height: 18px;\n  flex-shrink: 0;\n}\n\n/* 上传模板控件(#nm-1 内由隐藏 file input + 按钮[图标+文件名]组成) */\n#nm-1 > div {\n  flex: 1 1 100%;\n  display: flex;\n  min-width: 0;\n}\n#nm-1 > div > button {\n  flex: 1;\n  width: 100%;\n  min-height: 40px;\n  padding: 10px 16px;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-1 > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n  transform: none !important;\n}\n#nm-1 > div > button > div {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  flex-shrink: 0;\n}\n#nm-1 > div > button svg {\n  width: 18px;\n  height: 18px;\n}\n#nm-1 > div > button > span {\n  min-width: 0;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n\n/* 设置弹窗(#nm-0)底部操作按钮 */\n#nm-0 > div:last-child > div > button {\n  min-height: 40px;\n  flex: 1;\n  padding: 10px 24px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  transform: none !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-0 > div:last-child > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n#nm-0 > div:last-child > div > button:last-child {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#nm-0 > div:last-child > div > button:last-child:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n\n/* 设置弹窗内的拖动模式分段按钮 */\n#nm-0 div[style*="--neko-slate-900"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 4px !important;\n  gap: 4px !important;\n}\n#nm-0 div[style*="--neko-slate-900"] button {\n  min-height: 36px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  transform: none !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-0 div[style*="--neko-slate-900"] button[style*="linear-gradient"] {\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n\n/* 颜色过滤 / 错误像素 / 导入弹窗中的旧渐变按钮 → M3 tonal 按钮 */\n#nm-h button[style*="linear-gradient"]:not(.nmcf-btn),\n#nm-1G button[style*="linear-gradient"],\n#nm-1A button[style*="linear-gradient"],\n#nm-F button[style*="linear-gradient"] {\n  background: var(--neko-md-secondary-container) !important;\n  border: 1px solid transparent !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: none !important;\n  font-family: var(--neko-md-font) !important;\n  font-weight: 500 !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-h button[style*="linear-gradient"]:not(.nmcf-btn):hover,\n#nm-1G button[style*="linear-gradient"]:hover,\n#nm-1A button[style*="linear-gradient"]:hover,\n#nm-F button[style*="linear-gradient"]:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n\n/* 颜色过滤:全部启用 / 全部禁用 —— 语义色 */\n#nm-h button[style*="var(--neko-success)"]:not(.nmcf-btn),\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-success-container)"] {\n  background: var(--neko-md-success-container) !important;\n  border: none !important;\n  color: var(--neko-md-on-success-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: none !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  padding: 10px 20px !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-h button[style*="var(--neko-success)"]:not(.nmcf-btn):hover,\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-success-container)"]:hover {\n  background: color-mix(in srgb, var(--neko-md-success-container) 90%, var(--neko-md-on-success-container)) !important;\n}\n#nm-h button[style*="var(--neko-error)"]:not(.nmcf-btn),\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-error-container)"] {\n  background: var(--neko-md-error-container) !important;\n  border: none !important;\n  color: var(--neko-md-on-error-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: none !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  padding: 10px 20px !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-h button[style*="var(--neko-error)"]:not(.nmcf-btn):hover,\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-error-container)"]:hover {\n  background: color-mix(in srgb, var(--neko-md-error-container) 90%, var(--neko-md-on-error-container)) !important;\n}\n\n/* 颜色过滤卡片里的“禁用 / 启用”小按钮 */\n#nm-h button[style*="#dc2626"],\n#nm-h button[style*="#16a34a"] {\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 2px 10px !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n}\n\n/* 状态输出 */\n#nm-output-status {\n  width: 100%;\n  box-sizing: border-box;\n}\n\n/* 底部快捷按钮 */\n#nm-5 {\n  position: relative;\n  padding-bottom: 26px;\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n  flex-shrink: 0;\n}\n#nm-5 > div:first-child {\n  display: flex;\n  gap: 8px;\n}\n/* 通用小图标按钮(帮助等) */\n.nm-12 {\n  flex: 0 0 auto;\n  width: 28px;\n  height: 28px;\n  padding: 0;\n  background: transparent !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 13px;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n.nm-12:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n  transform: none !important;\n}\n.nm-12 svg {\n  width: 16px;\n  height: 16px;\n}\n\n/* 主面板底部快捷按钮:等宽 M3 填充 tonal 图标按钮 */\n#nm-5 .nm-12 {\n  flex: 1 1 0;\n  width: auto;\n  min-width: 0;\n  height: 40px;\n  border-radius: var(--neko-md-shape-md) !important;\n  background: var(--neko-md-surface-container-highest) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-5 .nm-12:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 14%, var(--neko-md-surface-container-highest)) !important;\n  color: var(--neko-md-primary) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n}\n#nm-5 .nm-12 svg {\n  width: 20px;\n  height: 20px;\n}\n#nm-5 > div:last-child {\n  position: absolute;\n  left: 16px;\n  right: 16px;\n  bottom: 6px;\n  text-align: left;\n  padding: 0;\n  line-height: 14px;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 11px !important;\n  opacity: 0.7;\n  user-select: text;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n\n/* ------------------------------------------------------------\n   6. 迷你进度追踪器 / 顶部进度条\n   ------------------------------------------------------------ */\n#nm-P {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  box-shadow: var(--neko-md-elev-2) !important;\n  backdrop-filter: none !important;\n  padding: 12px 14px !important;\n  font-family: var(--neko-md-font) !important;\n}\n#nm-P .tracker-title {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 13px/18px var(--neko-md-font) !important;\n}\n#nm-P .tracker-pixels {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 12px/16px var(--neko-md-font) !important;\n}\n#nm-P .tracker-progress {\n  height: 4px !important;\n  background: var(--neko-md-surface-container-highest) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-P .tracker-bar {\n  background: var(--neko-md-primary) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-P .tracker-left {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n}\n\n#nm-1X {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: var(--neko-md-elev-2) !important;\n  backdrop-filter: none !important;\n  color: var(--neko-md-on-surface) !important;\n  font-family: var(--neko-md-font) !important;\n}\n\n/* ------------------------------------------------------------\n   7. 模态框(模板管理 / 导入 / 错误像素 / 缺失像素)\n   ------------------------------------------------------------ */\n#nm-3,\n#nm-F,\n#nm-1G,\n#nm-1A {\n  background: var(--neko-md-scrim) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n#nm-3 > div,\n#nm-F > div,\n#nm-1G > div,\n#nm-1A > div {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n  overflow: hidden;\n}\n\n/* 模态头部 */\n#nm-3 > div > div:first-child,\n#nm-F > div > div:first-child,\n#nm-1G > div > div:first-child,\n#nm-1A > div > div:first-child {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 16px 20px !important;\n}\n#nm-1G > div > div:first-child h3 {\n  -webkit-text-fill-color: var(--neko-md-error) !important;\n  color: var(--neko-md-error) !important;\n}\n#nm-1A > div > div:first-child h3 {\n  -webkit-text-fill-color: var(--neko-md-warning) !important;\n  color: var(--neko-md-warning) !important;\n}\n\n/* 模态内容区 */\n#nm-3 > div > div:nth-child(2),\n#nm-F > div > div:nth-child(2),\n#nm-1G > div > div:nth-child(2),\n#nm-1A > div > div:nth-child(2) {\n  background: transparent !important;\n  padding: 16px 20px !important;\n}\n\n/* 模态底部操作条 */\n#nm-3 > div > div:last-child,\n#nm-F > div > div:last-child,\n#nm-1G > div > div:last-child,\n#nm-1A > div > div:last-child {\n  background: var(--neko-md-surface-container) !important;\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 12px 20px !important;\n  gap: 8px !important;\n}\n\n/* 关闭按钮 → 图标按钮 */\n#nm-3 .nm-2n,\n#nm-1G .nm-2n,\n#nm-1A .nm-2n {\n  color: var(--neko-md-on-surface-variant) !important;\n  background: transparent !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  width: 40px !important;\n  height: 40px !important;\n  padding: 0 !important;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .nm-2n:hover,\n#nm-1G .nm-2n:hover,\n#nm-1A .nm-2n:hover {\n  color: var(--neko-md-on-surface) !important;\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n}\n\n/* 模板卡片 */\n#nm-3 .nm-27 {\n  background: var(--neko-md-card-surface) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-md) !important;\n  box-shadow: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), border-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .nm-27:hover {\n  background: var(--neko-md-card-surface-hover) !important;\n  border-color: var(--neko-md-primary) !important;\n}\n#nm-3 .nm-27 button,\n#nm-3 .nm-27 input {\n  font-family: var(--neko-md-font);\n}\n\n/* 模板卡片内的操作按钮 */\n#nm-3 .templateInfoControls button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n  padding: 8px 16px;\n  min-height: 36px;\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .templateInfoControls button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n}\n#nm-3 .templateInfoControls button[style*="linear-gradient"],\n#nm-3 button[style*="linear-gradient"] {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#nm-3 .templateInfoControls button[style*="linear-gradient"]:hover,\n#nm-3 button[style*="linear-gradient"]:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n\n/* ------------------------------------------------------------\n   管理模板面板(#nm-3)补全:文字色 / 图标按钮 / 状态切换\n   ------------------------------------------------------------ */\n#nm-3 > div,\n#nm-3 .nm-27 {\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 旧内联文字色 → MD3 角色色 */\n#nm-3 [style*="color: #f9fafb"],\n#nm-3 [style*="color: #e2e8f0"],\n#nm-3 [style*="color: #d1d5db"] {\n  color: var(--neko-md-on-surface) !important;\n}\n#nm-3 [style*="color: #94a3b8"],\n#nm-3 [style*="color: #6b7280"] {\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-3 [style*="color: #60a5fa"] {\n  color: var(--neko-md-primary) !important;\n}\n#nm-3 [style*="color: #ef4444"] {\n  color: var(--neko-md-error) !important;\n}\n\n/* 卡片图标按钮(导出 / 飞行 / 删除) → M3 圆形 tonal 按钮 */\n#nm-3 .nm-27 button[style*="width: 40px"] {\n  width: 40px !important;\n  height: 40px !important;\n  padding: 0 !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  box-shadow: none !important;\n  transform: none !important;\n  transition: box-shadow var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .nm-27 button[style*="width: 40px"]:hover {\n  box-shadow: var(--neko-md-elev-1) !important;\n  transform: none !important;\n}\n#nm-3 .nm-27 button[style*="width: 40px"] svg {\n  width: 20px;\n  height: 20px;\n}\n#nm-3 .nm-27 button[data-nm-action="export"] {\n  background: var(--neko-md-success-container) !important;\n  color: var(--neko-md-on-success-container) !important;\n}\n#nm-3 .nm-27 button[data-nm-action="fly"] {\n  background: var(--neko-md-primary-container) !important;\n  color: var(--neko-md-on-primary-container) !important;\n}\n#nm-3 .nm-27 button[data-nm-action="delete"] {\n  background: var(--neko-md-error-container) !important;\n  color: var(--neko-md-on-error-container) !important;\n}\n\n/* 卡片左上角的重命名按钮 */\n#nm-3 .nm-27 button[style*="width: 32px"] {\n  width: 32px !important;\n  height: 32px !important;\n  padding: 0 !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  box-shadow: none !important;\n  transform: none !important;\n}\n#nm-3 .nm-27 button[style*="width: 32px"]:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 每张模板卡片的 已启用 / 已禁用 切换按钮 */\n#nm-3 .nm-27 button[style*="padding: 0 16px"] {\n  min-height: 40px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  transform: none !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#10b981"],\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#059669"] {\n  background: var(--neko-md-success-container) !important;\n  color: var(--neko-md-on-success-container) !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#4b5563"],\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#374151"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="var(--neko-md-success-container)"] {\n  background: var(--neko-md-success-container) !important;\n  color: var(--neko-md-on-success-container) !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="var(--neko-md-surface-container-highest)"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n\n/* 错误 / 缺失像素条目 */\n#nm-1G > div > div:nth-child(2) > div > div,\n#nm-1A > div > div:nth-child(2) > div > div {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid transparent !important;\n  border-radius: var(--neko-md-shape-md) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-1G > div > div:nth-child(2) > div > div:hover,\n#nm-1A > div > div:nth-child(2) > div > div:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, var(--neko-md-surface-container-highest)) !important;\n}\n\n/* 导入模板拖放区 */\n#nm-F > div > div:nth-child(3) {\n  border: 2px dashed var(--neko-md-outline-variant) !important;\n  background: var(--neko-md-surface-container-lowest) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-F > div > div:nth-child(3):hover {\n  border-color: var(--neko-md-primary) !important;\n  background: color-mix(in srgb, var(--neko-md-primary) 5%, var(--neko-md-surface-container-lowest)) !important;\n}\n#nm-F > div > div:nth-child(3) p {\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-F > div > button {\n  color: var(--neko-md-on-surface-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-F > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 模态内的通用按钮 → M3 outlined / filled */\n#nm-3 > div > div:last-child > button,\n#nm-F > div > div:last-child > button,\n#nm-1G > div > div:last-child > button,\n#nm-1A > div > div:last-child > button,\n#nm-3 > div > button {\n  min-height: 40px;\n  padding: 10px 24px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 > div > div:last-child > button:hover,\n#nm-F > div > div:last-child > button:hover,\n#nm-1G > div > div:last-child > button:hover,\n#nm-1A > div > div:last-child > button:hover,\n#nm-3 > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n\n/* ------------------------------------------------------------\n   8. 地点搜索窗口\n   ------------------------------------------------------------ */\n#neko-search-draggable {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n#neko-search-draggable .drag-handle {\n  background: transparent !important;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0 !important;\n  height: 24px;\n  opacity: 1;\n}\n#neko-search-draggable .drag-handle::before {\n  width: 32px;\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-outline-variant) !important;\n  opacity: 1;\n}\n#neko-search-draggable .hdr h3 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 20px/26px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n}\n#neko-search-draggable .hdr h3 img,\n#neko-search-draggable .neko-icon {\n  width: 24px !important;\n  height: 24px !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  margin-right: 0 !important;\n}\n#neko-search-draggable .hdr button {\n  width: auto !important;\n  height: 36px !important;\n  padding: 0 16px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n  transform: none !important;\n}\n#neko-search-draggable .hdr button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  color: var(--neko-md-primary) !important;\n  transform: none !important;\n}\n#neko-search-draggable #neko-location-btn {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#neko-search-draggable #neko-location-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#neko-search-draggable #neko-search-close {\n  background: transparent !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#neko-search-draggable #neko-search-close:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n.neko-search-result {\n  border-radius: var(--neko-md-shape-md) !important;\n  border: 1px solid transparent !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-search-result:hover {\n  background: var(--neko-md-surface-container-highest) !important;\n  border-color: transparent !important;\n  transform: none !important;\n}\n.neko-result-name {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 14px/20px var(--neko-md-font) !important;\n}\n.neko-result-address {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 12px/16px var(--neko-md-font) !important;\n}\n.neko-result-address.secondary {\n  color: var(--neko-md-on-surface) !important;\n}\n.neko-favorite-star {\n  color: var(--neko-md-on-surface-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  transition: color var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-favorite-star:hover {\n  color: var(--neko-md-warning) !important;\n  background: color-mix(in srgb, var(--neko-md-warning) 12%, transparent) !important;\n  transform: none !important;\n}\n.neko-favorite-star.favorited {\n  color: var(--neko-md-warning) !important;\n}\n.neko-loading,\n.neko-no-results {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n}\n\n#neko-favorites-menu {\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n}\n#neko-favorites-title {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  letter-spacing: 0.5px;\n}\n#neko-favorites-title:hover {\n  color: var(--neko-md-on-surface) !important;\n}\n#neko-favorites-count {\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 2px 8px !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n}\n#neko-clear-favorites {\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  color: var(--neko-md-primary) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 4px 12px !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-clear-favorites:hover {\n  color: var(--neko-md-error) !important;\n  background: color-mix(in srgb, var(--neko-md-error) 10%, transparent) !important;\n}\n.neko-favorite-item {\n  border-radius: var(--neko-md-shape-md) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-favorite-item:hover {\n  background: var(--neko-md-surface-container-highest) !important;\n}\n.neko-favorite-remove {\n  color: var(--neko-md-on-surface-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n.neko-favorite-remove:hover {\n  color: var(--neko-md-error) !important;\n  background: color-mix(in srgb, var(--neko-md-error) 10%, transparent) !important;\n}\n\n/* 自定义地点弹窗 */\n#neko-location-modal {\n  background: var(--neko-md-scrim) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n#neko-location-dialog {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n  padding: 24px !important;\n}\n#neko-location-dialog h3 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 22px/28px var(--neko-md-font) !important;\n  margin-bottom: 20px !important;\n}\n#neko-location-dialog label {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  letter-spacing: 0.5px;\n  margin-bottom: 6px !important;\n}\n#neko-location-dialog input[readonly] {\n  background: var(--neko-md-surface-container) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  cursor: not-allowed;\n}\n#neko-location-dialog .button-group {\n  gap: 8px !important;\n  margin-top: 24px !important;\n}\n#neko-location-dialog button {\n  min-height: 40px;\n  padding: 10px 24px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-location-dialog button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n#neko-location-dialog .btn-primary {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#neko-location-dialog .btn-primary:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n#neko-location-dialog .btn-secondary {\n  background: var(--neko-md-secondary-container) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n#neko-location-dialog .btn-secondary:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n\n/* ------------------------------------------------------------\n   9. 准星设置弹窗 #nm-0\n   ------------------------------------------------------------ */\n#nm-0 {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n#nm-0 > div:first-child {\n  background: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n}\n#nm-0 > div[style*="cursor: move"] {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0 !important;\n}\n#nm-0 h2 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 22px/28px var(--neko-md-font) !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  background: none !important;\n  letter-spacing: 0 !important;\n}\n#nm-0 > div[style*="cursor: move"] button {\n  background: transparent !important;\n  border: none !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  width: 40px !important;\n  height: 40px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  font-size: 18px !important;\n  box-shadow: none !important;\n  transform: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-0 > div[style*="cursor: move"] button:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n#nm-0 p {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n}\n/* 设置内的分区卡片:去掉旧渐变,改为 M3 表面容器 */\n#nm-0 div[style*="linear-gradient"]:not([style*="cursor: move"]):not([style*="inset: 0"]) {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  box-shadow: none !important;\n}\n#nm-0 div[style*="text-align: center"][style*="border"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-md) !important;\n}\n#nm-o {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 16px/24px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n}\n#nm-c {\n  border-radius: var(--neko-md-shape-md) !important;\n  border: 2px solid var(--neko-md-outline) !important;\n  box-shadow: none !important;\n  transform: none !important;\n}\n#nm-0 .nm-t {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* ------------------------------------------------------------\n   10. 颜色过滤弹窗\n   ------------------------------------------------------------ */\n.nmcf-overlay {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n.nmcf-overlay::before {\n  display: none !important;\n}\n.nmcf-header {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n}\n.nmcf-footer {\n  background: var(--neko-md-surface-container) !important;\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n}\n.nmcf-overlay h2 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 22px/28px var(--neko-md-font) !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  background: none !important;\n}\n.nmcf-card {\n  border-radius: var(--neko-md-shape-md) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n  transition: box-shadow var(--neko-md-dur-short) var(--neko-md-ease), transform var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.nmcf-card:hover {\n  box-shadow: var(--neko-md-elev-2) !important;\n  transform: translateY(-1px);\n}\n.nmcf-btn {\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  box-shadow: none !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  transform: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.nmcf-btn::before {\n  display: none !important;\n}\n.nmcf-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n.nmcf-btn.primary {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n.nmcf-btn.primary:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n.nmcf-btn.success {\n  background: var(--neko-md-success) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-success) !important;\n}\n.nmcf-btn.success:hover {\n  background: color-mix(in srgb, var(--neko-md-success) 92%, var(--neko-md-on-success)) !important;\n}\n.nmcf-input {\n  border-radius: var(--neko-md-shape-xs) !important;\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  color: var(--neko-md-on-surface) !important;\n  font-family: var(--neko-md-font) !important;\n}\n.nmcf-input:focus {\n  border-color: var(--neko-md-primary) !important;\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary) !important;\n}\n/* 颜色过滤搜索框:左侧搜索图标、右侧清除按钮各留出内边距,避免与提示文字重叠 */\n.nmcf-overlay input#nm-O[type="text"] {\n  padding: 12px 48px 12px 46px !important;\n  font-size: 13px !important;\n}\n.nmcf-color-name,\n.nmcf-compact-name {\n  font-family: var(--neko-md-font) !important;\n}\n.nmcf-muted,\n.no-results-msg {\n  color: var(--neko-md-on-surface-variant) !important;\n}\n\n/* ------------------------------------------------------------\n   11. 确认对话框 nmcd-*\n   ------------------------------------------------------------ */\n.nmcd-overlay-backdrop {\n  background: var(--neko-md-scrim) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n.nmcd-container {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n.nmcd-container::before {\n  display: none !important;\n}\n.nmcd-header {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 24px 24px 8px !important;\n}\n.nmcd-title {\n  color: var(--neko-md-on-surface) !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  background: none !important;\n  text-align: center;\n}\n.nmcd-content {\n  padding: 8px 24px 16px !important;\n}\n.nmcd-message {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 14px/20px var(--neko-md-font) !important;\n}\n.nmcd-footer {\n  background: var(--neko-md-surface-container) !important;\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 16px 24px 20px !important;\n  gap: 8px !important;\n}\n.nmcd-btn {\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  transform: none !important;\n  box-shadow: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.nmcd-btn::before {\n  display: none !important;\n}\n.nmcd-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n.nmcd-btn-danger {\n  background: var(--neko-md-error) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-error) !important;\n}\n.nmcd-btn-danger:hover {\n  background: color-mix(in srgb, var(--neko-md-error) 88%, var(--neko-md-on-error)) !important;\n}\n.nmcd-btn-secondary {\n  background: var(--neko-md-secondary-container) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n.nmcd-btn-secondary:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n\n/* ------------------------------------------------------------\n   12. 站点附加按钮 / 角标 / 残余渐变文字\n   ------------------------------------------------------------ */\n#nm-Q {\n  border: none !important;\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  padding: 8px 16px !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-Q:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n#nm-1L,\n#nm-1E {\n  color: var(--neko-md-on-surface) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-1L:hover,\n#nm-1E:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n}\n#nm-y {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  font-family: var(--neko-md-font) !important;\n}\n#nm-g {\n  gap: 10px !important;\n}\n\n/* 残留的渐变文字(background-clip: text)统一改为角色色 */\n#nm-0 [style*="background-clip: text"],\n#nm-3 [style*="background-clip: text"],\n#nm-1G [style*="background-clip: text"],\n#nm-1A [style*="background-clip: text"],\n.nmcf-overlay [style*="background-clip: text"],\n.nmcd-container [style*="background-clip: text"],\n#nm-- [style*="background-clip: text"],\n#neko-search-draggable [style*="background-clip: text"] {\n  background: none !important;\n  -webkit-background-clip: border-box !important;\n  background-clip: border-box !important;\n  -webkit-text-fill-color: inherit !important;\n  color: inherit !important;\n}\n\n/* ------------------------------------------------------------\n   12.4 移动端模式:仅保留主操作按钮与模板模块\n   ------------------------------------------------------------ */\n#nm--.nm-mobile #nm-s,\n#nm--.nm-mobile #nm-T,\n#nm--.nm-mobile #nm-G,\n#nm--.nm-mobile #nm-23 {\n  display: none !important;\n}\n#nm--.nm-mobile #nm-5 > div:last-child {\n  display: none !important;\n}\n/* 移动端模式:隐藏页面右下角的瓦片/像素坐标角标 */\nhtml.nm-mobile #nm-y {\n  display: none !important;\n}\n#nm--.nm-mobile #nm-m {\n  padding-bottom: 8px;\n}\n#nm--.nm-mobile #nm-A {\n  padding: 10px;\n  gap: 8px;\n}\n#nm--.nm-mobile #nm-M {\n  padding-bottom: 10px;\n}\n#nm--.nm-mobile #nm-1 {\n  margin-top: 4px;\n  padding-top: 8px;\n}\n\n/* ------------------------------------------------------------\n   12.5 面板内 SVG 图标对齐\n   ------------------------------------------------------------ */\n.nmcf-btn,\n#nm-clear-storage {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n}\n.nmcf-btn svg,\n#nm-clear-storage svg,\n#nm-1P svg,\n#nm-1L svg,\n#nm-1E svg,\n#nm-a svg,\n#neko-favorites-toggle svg,\n.neko-favorite-star svg,\n#neko-favorites-title > svg {\n  flex-shrink: 0;\n  vertical-align: middle;\n}\n#neko-favorites-toggle {\n  display: inline-flex;\n  align-items: center;\n}\n.neko-favorite-star {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n.neko-favorite-star.favorited svg {\n  fill: currentColor;\n}\n/* 色块上的水滴/眼睛徽标统一白色,适配任意底色 */\n.nmcf-overlay .nmcf-card svg {\n  color: #fff;\n  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45));\n}\n\n/* ------------------------------------------------------------\n   13. 响应式 / 无障碍\n   ------------------------------------------------------------ */\n@media (max-width: 520px) {\n  #nm-- {\n    width: min(320px, calc(100vw - 100px));\n    max-width: calc(100vw - 100px);\n  }\n  #nm-D {\n    flex-wrap: wrap;\n  }\n  #nm-D p {\n    width: 100%;\n  }\n  #nm-3 > div,\n  #nm-F > div,\n  #nm-1G > div,\n  #nm-1A > div,\n  #neko-location-dialog {\n    border-radius: var(--neko-md-shape-lg) !important;\n  }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  #nm-- *,\n  #nm-3 *,\n  #nm-F *,\n  #nm-1G *,\n  #nm-1A *,\n  #nm-0 *,\n  #nm-h *,\n  #neko-search-draggable *,\n  #neko-location-dialog *,\n  .nmcf-overlay *,\n  .nmcd-container * {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count: 1 !important;\n    transition-duration: 0.01ms !important;\n  }\n}\n'
+      '/* @md3-theme */\n/* ============================================================\n   Neko Marble · Material Design 3\n   ------------------------------------------------------------\n   蓝色种子色的 MD3 配色 / 形状 / 海拔 / 字体阶梯。\n   默认深色;未手动设置时跟随系统(prefers-color-scheme),可在设置中\n   切换到浅色/深色并记忆,或恢复为跟随系统。\n   旧的 --neko-* / --neko-slate-* / --neko-blue-* / --neko-cf-* 全部桥接到\n   MD3 角色色,保证既有标记与内联样式继续生效。\n   ============================================================ */\n\n/* ------------------------------------------------------------\n   1. 设计令牌\n   ------------------------------------------------------------ */\n:root {\n  /* 字体 */\n  --neko-md-font: Roboto, "Google Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, -apple-system, sans-serif;\n  --neko-md-font-mono: "Roboto Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;\n\n  /* 形状 */\n  --neko-md-shape-xs: 4px;\n  --neko-md-shape-sm: 8px;\n  --neko-md-shape-md: 12px;\n  --neko-md-shape-lg: 16px;\n  --neko-md-shape-xl: 28px;\n  --neko-md-shape-full: 999px;\n\n  /* 海拔 */\n  --neko-md-elev-1: 0 1px 2px 0 rgba(0, 0, 0, 0.30), 0 1px 3px 1px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-2: 0 1px 2px 0 rgba(0, 0, 0, 0.30), 0 2px 6px 2px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-3: 0 1px 3px 0 rgba(0, 0, 0, 0.30), 0 4px 8px 3px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-4: 0 2px 3px 0 rgba(0, 0, 0, 0.30), 0 6px 10px 4px rgba(0, 0, 0, 0.15);\n  --neko-md-elev-5: 0 4px 4px 0 rgba(0, 0, 0, 0.30), 0 8px 12px 6px rgba(0, 0, 0, 0.15);\n\n  /* 状态层透明度 */\n  --neko-md-hover: 0.08;\n  --neko-md-focus: 0.10;\n  --neko-md-pressed: 0.10;\n\n  /* 动效 */\n  --neko-md-ease: cubic-bezier(0.2, 0, 0, 1);\n  --neko-md-ease-emph: cubic-bezier(0.05, 0.7, 0.1, 1);\n  --neko-md-dur-short: 150ms;\n  --neko-md-dur-med: 250ms;\n\n  /* ---- 颜色角色:深色 ---- */\n  --neko-md-primary: #A3C9FF;\n  --neko-md-on-primary: #002E5A;\n  --neko-md-primary-container: #00457C;\n  --neko-md-on-primary-container: #D3E3FF;\n  --neko-md-inverse-primary: #0056A4;\n\n  --neko-md-secondary: #B4C8E2;\n  --neko-md-on-secondary: #1F3145;\n  --neko-md-secondary-container: #36495E;\n  --neko-md-on-secondary-container: #D0E4FF;\n\n  --neko-md-tertiary: #86D2DC;\n  --neko-md-on-tertiary: #00363D;\n  --neko-md-tertiary-container: #004F58;\n  --neko-md-on-tertiary-container: #A1EFFA;\n\n  --neko-md-error: #FFB4AB;\n  --neko-md-on-error: #690005;\n  --neko-md-error-container: #93000A;\n  --neko-md-on-error-container: #FFDAD6;\n\n  --neko-md-success: #7BDFA0;\n  --neko-md-on-success: #00391C;\n  --neko-md-success-container: #00522B;\n  --neko-md-on-success-container: #97F7BC;\n\n  --neko-md-warning: #F4BF4F;\n  --neko-md-on-warning: #3F2E00;\n  --neko-md-warning-container: #5C4200;\n  --neko-md-on-warning-container: #FFDF9C;\n\n  --neko-md-surface: #0F1418;\n  --neko-md-surface-dim: #0F1418;\n  --neko-md-surface-bright: #383A40;\n  --neko-md-surface-container-lowest: #0A0F14;\n  --neko-md-surface-container-low: #191C20;\n  --neko-md-surface-container: #1E2126;\n  --neko-md-surface-container-high: #282B30;\n  --neko-md-surface-container-highest: #34373C;\n  --neko-md-card-surface: #1E2126;\n  --neko-md-card-surface-hover: #262A30;\n\n  /* 日志/状态栏专用表面:深色模式略亮,浅色模式比卡片更深 */\n  --neko-md-log-surface: #34373C;\n\n  --neko-md-on-surface: #E3E2E8;\n  --neko-md-on-surface-variant: #C5C6CD;\n  --neko-md-outline: #8F9197;\n  --neko-md-outline-variant: #44474D;\n\n  --neko-md-inverse-surface: #E3E2E8;\n  --neko-md-inverse-on-surface: #303136;\n  --neko-md-scrim: rgba(0, 0, 0, 0.32);\n\n  /* ---- 中性色阶(旧 slate 变量用) ---- */\n  --neko-md-n50: #F4F6FA;\n  --neko-md-n100: #E3E2E8;\n  --neko-md-n200: #D4D5DC;\n  --neko-md-n300: #C5C6CD;\n  --neko-md-n400: #A7A9B1;\n  --neko-md-n500: #8F9197;\n  --neko-md-n550: #7C7F86;\n  --neko-md-n600: #6B6E75;\n  --neko-md-n700: #4A4D54;\n  --neko-md-n750: #3B3E45;\n  --neko-md-n800: #2A2D33;\n  --neko-md-n900: #202329;\n  --neko-md-n950: #121519;\n  --neko-md-blue-400: #A3C9FF;\n  --neko-md-blue-500: #8AB6F5;\n  --neko-md-blue-600: #6AA1E6;\n  --neko-md-blue-700: #4C8BD6;\n  --neko-md-green-400: #8FE3B0;\n  --neko-md-green-500: #6BD79A;\n  --neko-md-green-600: #4CC98A;\n  --neko-md-green-700: #33B478;\n  --neko-md-red-400: #FFB4AB;\n  --neko-md-red-500: #FF897D;\n  --neko-md-red-600: #DE3730;\n  --neko-md-red-700: #BA1A1A;\n}\n\n:root[data-neko-theme="light"] {\n    --neko-md-primary: #0056A4;\n    --neko-md-on-primary: #FFFFFF;\n    --neko-md-primary-container: #D3E3FF;\n    --neko-md-on-primary-container: #001A41;\n    --neko-md-inverse-primary: #A3C9FF;\n\n    --neko-md-secondary: #4D6076;\n    --neko-md-on-secondary: #FFFFFF;\n    --neko-md-secondary-container: #D0E4FF;\n    --neko-md-on-secondary-container: #0B1B2B;\n\n    --neko-md-tertiary: #006975;\n    --neko-md-on-tertiary: #FFFFFF;\n    --neko-md-tertiary-container: #A1EFFA;\n    --neko-md-on-tertiary-container: #001F24;\n\n    --neko-md-error: #BA1A1A;\n    --neko-md-on-error: #FFFFFF;\n    --neko-md-error-container: #FFDAD6;\n    --neko-md-on-error-container: #410002;\n\n    --neko-md-success: #1F7A46;\n    --neko-md-on-success: #FFFFFF;\n    --neko-md-success-container: #B1F3C6;\n    --neko-md-on-success-container: #00210F;\n\n    --neko-md-warning: #7A5900;\n    --neko-md-on-warning: #FFFFFF;\n    --neko-md-warning-container: #FFDF9C;\n    --neko-md-on-warning-container: #241A00;\n\n    --neko-md-surface: #FAF8FF;\n    --neko-md-surface-dim: #DAD9E0;\n    --neko-md-surface-bright: #FAF8FF;\n    --neko-md-surface-container-lowest: #FFFFFF;\n    --neko-md-surface-container-low: #F4F2FA;\n    --neko-md-surface-container: #EEEDF4;\n    --neko-md-surface-container-high: #E9E7EE;\n    --neko-md-surface-container-highest: #E3E2E8;\n    --neko-md-card-surface: #E2E0EA;\n    --neko-md-card-surface-hover: #D9D7E3;\n\n    --neko-md-log-surface: #DEDDE5;\n\n    --neko-md-on-surface: #191C20;\n    --neko-md-on-surface-variant: #44474D;\n    --neko-md-outline: #75777D;\n    --neko-md-outline-variant: #C5C6CD;\n\n    --neko-md-inverse-surface: #2E3136;\n    --neko-md-inverse-on-surface: #F1EFF7;\n    --neko-md-scrim: rgba(0, 0, 0, 0.32);\n\n    --neko-md-n50: #FFFFFF;\n    --neko-md-n100: #191C20;\n    --neko-md-n200: #2E3136;\n    --neko-md-n300: #44474D;\n    --neko-md-n400: #5C5F65;\n    --neko-md-n500: #75777D;\n    --neko-md-n550: #8A8C92;\n    --neko-md-n600: #B9BBC1;\n    --neko-md-n700: #D3D4DA;\n    --neko-md-n750: #DEDFE5;\n    --neko-md-n800: #EEEDF4;\n    --neko-md-n900: #FAF8FF;\n    --neko-md-n950: #FFFFFF;\n    --neko-md-blue-400: #0056A4;\n    --neko-md-blue-500: #2C6DB8;\n    --neko-md-blue-600: #1B5FA0;\n    --neko-md-blue-700: #00437F;\n    --neko-md-green-400: #1F7A46;\n    --neko-md-green-500: #166B3D;\n    --neko-md-green-600: #0F5C33;\n    --neko-md-green-700: #0A4D2A;\n    --neko-md-red-400: #BA1A1A;\n    --neko-md-red-500: #A31515;\n    --neko-md-red-600: #8C1010;\n    --neko-md-red-700: #6E0B0B;\n}\n\n/* ------------------------------------------------------------\n   2. 旧令牌桥接(颜色过滤/准星设置等运行期注入的 :root 会覆盖,\n      故统一加 !important)\n   ------------------------------------------------------------ */\n:root {\n  --neko-slate-50: var(--neko-md-n50) !important;\n  --neko-slate-100: var(--neko-md-n100) !important;\n  --neko-slate-200: var(--neko-md-n200) !important;\n  --neko-slate-300: var(--neko-md-n300) !important;\n  --neko-slate-400: var(--neko-md-n400) !important;\n  --neko-slate-500: var(--neko-md-n500) !important;\n  --neko-slate-550: var(--neko-md-n550) !important;\n  --neko-slate-600: var(--neko-md-n600) !important;\n  --neko-slate-700: var(--neko-md-n700) !important;\n  --neko-slate-750: var(--neko-md-n750) !important;\n  --neko-slate-800: var(--neko-md-n800) !important;\n  --neko-slate-900: var(--neko-md-n900) !important;\n  --neko-slate-950: var(--neko-md-n950) !important;\n\n  --neko-blue-400: var(--neko-md-blue-400) !important;\n  --neko-blue-500: var(--neko-md-blue-500) !important;\n  --neko-blue-600: var(--neko-md-blue-600) !important;\n  --neko-blue-700: var(--neko-md-blue-700) !important;\n\n  --neko-emerald-400: var(--neko-md-green-400) !important;\n  --neko-emerald-500: var(--neko-md-green-500) !important;\n  --neko-emerald-600: var(--neko-md-green-600) !important;\n  --neko-emerald-700: var(--neko-md-green-700) !important;\n\n  --neko-red-400: var(--neko-md-red-400) !important;\n  --neko-red-500: var(--neko-md-red-500) !important;\n  --neko-red-600: var(--neko-md-red-600) !important;\n  --neko-red-700: var(--neko-md-red-700) !important;\n\n  --neko-text-primary: var(--neko-md-on-surface) !important;\n  --neko-text-secondary: var(--neko-md-on-surface-variant) !important;\n  --neko-radius-box: var(--neko-md-shape-md) !important;\n\n  --neko-cf-bg: var(--neko-md-surface-container) !important;\n  --neko-cf-card: var(--neko-md-surface-container-high) !important;\n  --neko-cf-border: var(--neko-md-outline-variant) !important;\n  --neko-cf-muted: var(--neko-md-on-surface-variant) !important;\n  --neko-cf-text: var(--neko-md-on-surface) !important;\n  --neko-cf-text-muted: var(--neko-md-on-surface-variant) !important;\n\n  --neko-bg: var(--neko-md-surface-container) !important;\n  --neko-card: var(--neko-md-surface-container-high) !important;\n  --neko-card-hover: var(--neko-md-surface-container-highest) !important;\n  --neko-border: var(--neko-md-outline-variant) !important;\n  --neko-text: var(--neko-md-on-surface) !important;\n  --neko-text-muted: var(--neko-md-on-surface-variant) !important;\n  --neko-accent: var(--neko-md-primary) !important;\n  --neko-accent-hover: var(--neko-md-primary) !important;\n  --neko-success: var(--neko-md-success) !important;\n  --neko-warn: var(--neko-md-warning) !important;\n  --neko-error: var(--neko-md-error) !important;\n  --neko-radius: var(--neko-md-shape-lg) !important;\n  --neko-shadow: var(--neko-md-elev-3) !important;\n  --neko-font: var(--neko-md-font) !important;\n}\n\n/* ------------------------------------------------------------\n   3. 基础\n   ------------------------------------------------------------ */\n#nm--,\n#nm-3,\n#nm-F,\n#nm-1G,\n#nm-1A,\n#nm-0,\n#nm-h,\n#nm-23,\n#nm-25,\n#nm-P,\n#nm-1X,\n#nm-Q,\n#nm-g,\n#neko-search-draggable,\n#neko-location-modal,\n#neko-location-dialog,\n.nmcf-overlay,\n.nmcd-container,\n.nmcd-overlay-backdrop {\n  font-family: var(--neko-md-font) !important;\n  -webkit-font-smoothing: antialiased;\n  text-rendering: optimizeLegibility;\n  color-scheme: dark;\n}\n\n:root[data-neko-theme="light"] #nm--,\n:root[data-neko-theme="light"] #nm-3,\n:root[data-neko-theme="light"] #nm-F,\n:root[data-neko-theme="light"] #nm-1G,\n:root[data-neko-theme="light"] #nm-1A,\n:root[data-neko-theme="light"] #nm-0,\n:root[data-neko-theme="light"] #nm-h,\n:root[data-neko-theme="light"] #nm-23,\n:root[data-neko-theme="light"] #nm-25,\n:root[data-neko-theme="light"] #nm-P,\n:root[data-neko-theme="light"] #nm-1X,\n:root[data-neko-theme="light"] #nm-Q,\n:root[data-neko-theme="light"] #nm-g,\n:root[data-neko-theme="light"] #neko-search-draggable,\n:root[data-neko-theme="light"] #neko-location-modal,\n:root[data-neko-theme="light"] #neko-location-dialog,\n:root[data-neko-theme="light"] .nmcf-overlay,\n:root[data-neko-theme="light"] .nmcd-container,\n:root[data-neko-theme="light"] .nmcd-overlay-backdrop {\n    color-scheme: light;\n  }\n\n#nm-- ::selection,\n#nm-3 ::selection,\n#nm-0 ::selection,\n.nmcf-overlay ::selection,\n#neko-search-draggable ::selection {\n  background: color-mix(in srgb, var(--neko-md-primary) 30%, transparent);\n  color: var(--neko-md-on-surface);\n}\n\n#nm-- :focus-visible,\n#nm-3 :focus-visible,\n#nm-F :focus-visible,\n#nm-1G :focus-visible,\n#nm-1A :focus-visible,\n#nm-0 :focus-visible,\n#nm-h :focus-visible,\n#neko-search-draggable :focus-visible,\n#neko-location-dialog :focus-visible,\n.nmcf-overlay :focus-visible,\n.nmcd-container :focus-visible {\n  outline: 3px solid color-mix(in srgb, var(--neko-md-primary) 55%, transparent) !important;\n  outline-offset: 2px;\n}\n\n#nm-- ::-webkit-scrollbar,\n#nm-3 ::-webkit-scrollbar,\n#nm-F ::-webkit-scrollbar,\n#nm-1G ::-webkit-scrollbar,\n#nm-1A ::-webkit-scrollbar,\n#nm-0 ::-webkit-scrollbar,\n#nm-h ::-webkit-scrollbar,\n#neko-search-draggable ::-webkit-scrollbar,\n#neko-search-results::-webkit-scrollbar,\n.nmcf-overlay ::-webkit-scrollbar {\n  width: 8px;\n  height: 8px;\n}\n#nm-- ::-webkit-scrollbar-thumb,\n#nm-3 ::-webkit-scrollbar-thumb,\n#nm-F ::-webkit-scrollbar-thumb,\n#nm-1G ::-webkit-scrollbar-thumb,\n#nm-1A ::-webkit-scrollbar-thumb,\n#nm-0 ::-webkit-scrollbar-thumb,\n#nm-h ::-webkit-scrollbar-thumb,\n#neko-search-draggable ::-webkit-scrollbar-thumb,\n.nmcf-overlay ::-webkit-scrollbar-thumb {\n  background: var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-- ::-webkit-scrollbar-thumb:hover,\n#nm-3 ::-webkit-scrollbar-thumb:hover,\n#nm-0 ::-webkit-scrollbar-thumb:hover,\n.nmcf-overlay ::-webkit-scrollbar-thumb:hover {\n  background: var(--neko-md-outline) !important;\n}\n#nm-- ::-webkit-scrollbar-track,\n#nm-3 ::-webkit-scrollbar-track,\n.nmcf-overlay ::-webkit-scrollbar-track,\n#neko-search-results::-webkit-scrollbar-track {\n  background: transparent !important;\n}\n\n/* 字体角色:模态/弹窗标题 = M3 title-large */\n#nm-- .nm-hdr h1,\n#nm-3 h3,\n#nm-F h3,\n#nm-1G h3,\n#nm-1A h3,\n#nm-0 h2,\n#neko-search-draggable .hdr h3,\n#neko-location-dialog h3,\n.nmcf-overlay h2,\n.nmcd-title {\n  font: 500 22px/28px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n  background: none !important;\n  -webkit-background-clip: border-box !important;\n  background-clip: border-box !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  color: var(--neko-md-on-surface) !important;\n  text-shadow: none !important;\n}\n\n/* ------------------------------------------------------------\n   4. 主面板 #nm--\n   ------------------------------------------------------------ */\n#nm-- {\n  width: 320px;\n  max-width: calc(100vw - 100px);\n  max-height: calc(100vh - 20px);\n  background: var(--neko-md-surface-container-low) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n  font-size: 13px;\n  line-height: 20px;\n  display: flex;\n  flex-direction: column;\n  overflow-x: hidden;\n  overflow-y: auto;\n  transition: width var(--neko-md-dur-med) var(--neko-md-ease), box-shadow var(--neko-md-dur-med) var(--neko-md-ease);\n}\n\n/* 面板自身滚动条 */\n#nm--::-webkit-scrollbar {\n  width: 8px;\n}\n#nm--::-webkit-scrollbar-thumb {\n  background: var(--neko-md-outline-variant);\n  border-radius: var(--neko-md-shape-full);\n}\n#nm--::-webkit-scrollbar-thumb:hover {\n  background: var(--neko-md-outline);\n}\n#nm--::-webkit-scrollbar-track {\n  background: transparent;\n}\n\n/* 标题栏 */\n#nm-- .nm-hdr {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  padding: 12px 8px 12px 14px;\n  cursor: move;\n  user-select: none;\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0;\n  flex-shrink: 0;\n  position: sticky;\n  top: 0;\n  z-index: 2;\n  backdrop-filter: none !important;\n}\n#nm-- .nm-hdr img {\n  width: 28px !important;\n  height: 28px !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  flex-shrink: 0;\n  cursor: pointer;\n  background: var(--neko-md-surface-container-highest);\n}\n#nm-- .nm-hdr h1 {\n  flex: 1 1 auto;\n  min-width: 0;\n  margin: 0 !important;\n  font: 500 15px/22px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  color: var(--neko-md-on-surface) !important;\n  background: none !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n}\n#nm-- .nm-version {\n  flex: 0 1 auto;\n  font: 500 10px/14px var(--neko-md-font);\n  letter-spacing: 0.3px;\n  color: var(--neko-md-on-surface-variant) !important;\n  white-space: nowrap;\n  padding: 1px 6px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-surface-container-highest);\n  overflow: hidden;\n  text-overflow: ellipsis;\n}\n#nm-- .nm-toggle {\n  background: transparent !important;\n  border: none !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  cursor: pointer;\n  font-size: 14px;\n  padding: 0;\n  width: 34px;\n  height: 34px;\n  border-radius: var(--neko-md-shape-full) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n  flex-shrink: 0;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n#nm-- .nm-toggle:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n#nm-- .nm-toggle:active {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 12%, transparent) !important;\n}\n\n/* 折叠态 */\n#nm--.nm-collapsed {\n  width: 72px !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n}\n#nm--.nm-collapsed .nm-version,\n#nm--.nm-collapsed .nm-toggle {\n  display: none;\n}\n#nm--.nm-collapsed .nm-hdr h1 {\n  display: none !important;\n}\n#nm--.nm-collapsed .nm-hdr {\n  justify-content: center;\n  padding: 12px 8px;\n  border-radius: var(--neko-md-shape-xl);\n  border-bottom: none !important;\n}\n#nm--.nm-collapsed .nm-hdr img {\n  width: 32px !important;\n  height: 32px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n\n#nm-v {\n  display: none;\n}\n\n/* 分区标题 */\n/* 分区标题(信息 / 模板)及其 SVG 图标已移除 */\n#nm-- #nm-T {\n  display: none !important;\n}\n\n/* 信息行 */\n#nm-s {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n  padding: 0 12px 8px;\n}\n#nm-s > div {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n  padding: 10px 12px;\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-md) !important;\n  font: 400 12px/16px var(--neko-md-font);\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-s > div svg {\n  width: 16px;\n  height: 16px;\n  color: var(--neko-md-on-surface-variant) !important;\n  flex-shrink: 0;\n  vertical-align: middle;\n  margin-right: 8px;\n}\n#nm-s b {\n  color: var(--neko-md-on-surface-variant) !important;\n  font-weight: 500;\n}\n#nm-s > div > div:last-child,\n#nm-s > div > p,\n#nm-s > div > span {\n  color: var(--neko-md-on-surface) !important;\n  font-weight: 500;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n}\n\n/* 模板区 */\n#nm-m {\n  padding: 0 12px 4px;\n  display: flex;\n  flex-direction: column;\n}\n#nm-A {\n  display: flex;\n  flex-direction: column;\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  padding: 12px;\n  gap: 10px;\n}\n#nm-M {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  padding-bottom: 12px;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n}\n#nm-M > div {\n  flex-shrink: 0;\n}\n#nm-M > div svg {\n  width: 32px;\n  height: 32px;\n  color: var(--neko-md-primary) !important;\n}\n#nm-M p {\n  flex: 1;\n  margin: 0;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 12px;\n  min-width: 0;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n#nm-H {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n  flex-shrink: 0;\n  height: 32px;\n  padding: 0 12px;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  white-space: nowrap;\n  cursor: pointer;\n  box-shadow: none !important;\n  transform: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-H:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n#nm-H svg {\n  width: 16px;\n  height: 16px;\n  flex-shrink: 0;\n}\n#nm-D {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  flex-wrap: nowrap;\n}\n#nm-D p {\n  margin: 0;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 11px !important;\n  flex-shrink: 0;\n}\n#nm-D input {\n  flex: 1 1 0;\n  min-width: 0;\n  width: auto;\n  height: 30px !important;\n  padding: 4px 6px !important;\n  font-size: 11px !important;\n  line-height: 16px !important;\n  text-align: center;\n}\n#nm-D input::placeholder {\n  font-size: 10px !important;\n  opacity: 0.85 !important;\n}\n#nm-D input::-webkit-outer-spin-button,\n#nm-D input::-webkit-inner-spin-button {\n  -webkit-appearance: none;\n  margin: 0;\n}\n#nm-D input[type="number"] {\n  appearance: textfield;\n  -moz-appearance: textfield;\n}\n\n/* 颜色菜单 */\n#nm-23 {\n  border: none !important;\n  background: var(--neko-md-surface-container-high) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  box-shadow: var(--neko-md-elev-2) !important;\n}\n#nm-23-resize-handle {\n  background: var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-25 .nm-27 {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-25 .nm-27:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 12%, var(--neko-md-surface-container-highest)) !important;\n}\n#nm-1P:hover {\n  background: var(--neko-md-surface-container-highest) !important;\n}\n#nm-1P:active {\n  background: color-mix(in srgb, var(--neko-md-primary) 16%, var(--neko-md-surface-container-highest)) !important;\n}\n\n/* ------------------------------------------------------------\n   5. 按钮与输入(M3 组件)\n   ------------------------------------------------------------ */\n#nm-- button,\n#nm-3 button,\n#nm-F button,\n#nm-1G button,\n#nm-1A button,\n#nm-0 button,\n#nm-h button,\n#nm-23 button,\n.nmcf-overlay button,\n.nmcd-container button,\n#neko-search-draggable button,\n#neko-location-dialog button,\n#neko-location-dialog input,\n.nmcf-input {\n  font-family: var(--neko-md-font) !important;\n}\n\n/* 文本输入框 / 文本框 */\n#nm-- input[type="number"],\n#nm-- input[type="text"],\n#nm-- input[type="search"],\n#nm-0 input[type="text"],\n#nm-0 input[type="number"],\n#nm-0 .nm-t,\n#nm-3 input[type="text"],\n#nm-3 input[type="number"],\n#nm-3 input[type="search"],\n#nm-F input,\n#nm-j,\n#nm-output-status,\n#neko-search-input,\n.neko-favorites-filter,\n#neko-location-dialog input,\n.nmcf-input,\n#nm-h input[type="text"],\n#nm-h input[type="number"],\n#nm-h input[type="search"],\n#nm-h select,\n#nm-24,\n#nm-O {\n  padding: 10px 12px !important;\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n  outline: none !important;\n  box-shadow: none !important;\n  box-sizing: border-box;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-- input[type="number"]:focus,\n#nm-- input[type="text"]:focus,\n#nm-- input[type="search"]:focus,\n#nm-0 input:focus,\n#nm-3 input:focus,\n#nm-j:focus,\n#nm-output-status:focus,\n#neko-search-input:focus,\n.neko-favorites-filter:focus,\n#neko-location-dialog input:focus,\n.nmcf-input:focus,\n#nm-h input:focus,\n#nm-h select:focus,\n#nm-O:focus,\n#nm-24:focus {\n  border-color: var(--neko-md-primary) !important;\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary) !important;\n}\n#nm-- input::placeholder,\n#nm-0 input::placeholder,\n#neko-search-input::placeholder,\n.neko-favorites-filter::placeholder,\n#neko-location-dialog input::placeholder,\n.nmcf-input::placeholder {\n  color: var(--neko-md-on-surface-variant) !important;\n  opacity: 0.8 !important;\n}\n#nm-G,\n#nm-output-status {\n  width: 100%;\n  min-height: 40px;\n  padding: 10px 12px !important;\n  background: var(--neko-md-log-surface) !important;\n  border: 1px solid transparent !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 12px/18px var(--neko-md-font-mono) !important;\n  resize: vertical;\n  outline: none !important;\n  box-shadow: none !important;\n  box-sizing: border-box;\n}\n#nm-G:focus,\n#nm-output-status:focus {\n  border-color: var(--neko-md-primary) !important;\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary) !important;\n}\n#nm-j {\n  text-align: left;\n  color: var(--neko-md-on-surface-variant) !important;\n  border-style: solid !important;\n  cursor: pointer;\n}\n#nm-j:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n\n/* 选择框 / 原生下拉项 */\n#nm-- select,\n#nm-3 select,\n#nm-h select,\n#nm-0 select,\n#neko-location-dialog select,\n.nmcf-overlay select {\n  padding: 8px 32px 8px 12px;\n  background-color: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n  appearance: none;\n  -webkit-appearance: none;\n  background-image: linear-gradient(45deg, transparent 50%, var(--neko-md-on-surface-variant) 50%), linear-gradient(135deg, var(--neko-md-on-surface-variant) 50%, transparent 50%);\n  background-position: calc(100% - 16px) 50%, calc(100% - 11px) 50%;\n  background-size: 5px 5px, 5px 5px;\n  background-repeat: no-repeat;\n  cursor: pointer;\n}\n#nm-24 option,\n#nm-h select option,\n#nm-- select option,\n#nm-3 select option,\n.nmcf-overlay select option {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 复选框 / 滑块 */\n#nm-h input[type="checkbox"],\n#nm-0 input[type="checkbox"],\n#neko-search-draggable input[type="checkbox"],\n#nm-- input[type="checkbox"],\n.nmcf-overlay input[type="checkbox"],\n#neko-location-dialog input[type="checkbox"] {\n  accent-color: var(--neko-md-primary) !important;\n  width: 18px;\n  height: 18px;\n  cursor: pointer;\n}\n#nm-0 input[type="range"],\n#nm-- input[type="range"],\n#nm-h input[type="range"] {\n  -webkit-appearance: none;\n  appearance: none;\n  height: 20px !important;\n  background: transparent !important;\n  border-radius: var(--neko-md-shape-full);\n  cursor: pointer;\n}\n#nm-0 input[type="range"]::-webkit-slider-runnable-track,\n#nm-- input[type="range"]::-webkit-slider-runnable-track,\n#nm-h input[type="range"]::-webkit-slider-runnable-track {\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: color-mix(in srgb, var(--neko-md-on-surface) 26%, transparent) !important;\n}\n#nm-0 input[type="range"]::-webkit-slider-thumb,\n#nm-- input[type="range"]::-webkit-slider-thumb,\n#nm-h input[type="range"]::-webkit-slider-thumb {\n  -webkit-appearance: none;\n  appearance: none;\n  width: 18px;\n  height: 18px;\n  margin-top: -7px;\n  border-radius: 50%;\n  background: var(--neko-md-primary) !important;\n  border: none !important;\n  box-shadow: none !important;\n}\n#nm-0 input[type="range"]::-moz-range-track,\n#nm-- input[type="range"]::-moz-range-track,\n#nm-h input[type="range"]::-moz-range-track {\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: color-mix(in srgb, var(--neko-md-on-surface) 26%, transparent);\n}\n#nm-0 input[type="range"]::-moz-range-progress,\n#nm-- input[type="range"]::-moz-range-progress,\n#nm-h input[type="range"]::-moz-range-progress {\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-primary);\n}\n#nm-0 input[type="range"]::-moz-range-thumb,\n#nm-- input[type="range"]::-moz-range-thumb,\n#nm-h input[type="range"]::-moz-range-thumb {\n  width: 18px;\n  height: 18px;\n  border-radius: 50%;\n  background: var(--neko-md-primary) !important;\n  border: none !important;\n}\n\n/* 底部操作按钮区 */\n#nm-1 {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: wrap;\n  gap: 8px;\n  margin-top: 2px;\n  padding-top: 4px;\n  border-top: none !important;\n}\n#nm-I,\n#nm-J,\n#nm-l,\n#nm-i {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  flex: 1 1 calc(50% - 4px);\n  min-height: 40px;\n  padding: 10px 16px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  cursor: pointer;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  letter-spacing: 0.1px;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n  box-sizing: border-box;\n  box-shadow: none !important;\n}\n#nm-I {\n  background: var(--neko-md-primary) !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#nm-I:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 84%, #ffffff) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n}\n#nm-J {\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n#nm-J:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n#nm-l {\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n}\n#nm-l:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n#nm-l.paused {\n  background: var(--neko-md-warning-container) !important;\n  color: var(--neko-md-on-warning-container) !important;\n  border-color: transparent !important;\n}\n#nm-i {\n  background: var(--neko-md-tertiary-container) !important;\n  color: var(--neko-md-on-tertiary-container) !important;\n}\n#nm-i:hover {\n  background: color-mix(in srgb, var(--neko-md-tertiary-container) 92%, var(--neko-md-on-tertiary-container)) !important;\n}\n#nm-I svg,\n#nm-J svg,\n#nm-l svg,\n#nm-i svg {\n  width: 18px;\n  height: 18px;\n  flex-shrink: 0;\n}\n\n/* 模板栏：统一背景容器（坐标卡 + 上传/创建/管理按钮） */\n#nm-- #nm-template-section {\n  margin: 0 0 4px;\n  padding: 12px;\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n  background: var(--neko-md-surface-container-high) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n}\n#nm-- #nm-template-section #nm-A {\n  background: transparent !important;\n  border: none !important;\n  padding: 0 !important;\n}\n#nm-- #nm-template-actions {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 8px;\n}\n/* 上传模板控件(#nm-1 内由隐藏 file input + 按钮[图标+文件名]组成) */\n#nm-1 > div, #nm-template-actions > div {\n  flex: 1 1 100%;\n  display: flex;\n  min-width: 0;\n}\n#nm-1 > div > button, #nm-template-actions > div > button {\n  flex: 1;\n  width: 100%;\n  min-height: 40px;\n  padding: 10px 16px;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 8px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-1 > div > button:hover, #nm-template-actions > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n  transform: none !important;\n}\n#nm-1 > div > button > div, #nm-template-actions > div > button > div {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  flex-shrink: 0;\n}\n#nm-1 > div > button svg, #nm-template-actions > div > button svg {\n  width: 18px;\n  height: 18px;\n}\n#nm-1 > div > button > span, #nm-template-actions > div > button > span {\n  min-width: 0;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n\n/* 设置弹窗(#nm-0)底部操作按钮 */\n#nm-0 > div:last-child > div > button {\n  min-height: 40px;\n  flex: 1;\n  padding: 10px 24px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  transform: none !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-0 > div:last-child > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n#nm-0 > div:last-child > div > button:last-child {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#nm-0 > div:last-child > div > button:last-child:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n\n/* 设置弹窗内的拖动模式分段按钮 */\n#nm-0 div[style*="--neko-slate-900"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 4px !important;\n  gap: 4px !important;\n}\n#nm-0 div[style*="--neko-slate-900"] button {\n  min-height: 36px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  transform: none !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-0 div[style*="--neko-slate-900"] button[style*="linear-gradient"] {\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n\n/* 颜色过滤 / 错误像素 / 导入弹窗中的旧渐变按钮 → M3 tonal 按钮 */\n#nm-h button[style*="linear-gradient"]:not(.nmcf-btn),\n#nm-1G button[style*="linear-gradient"],\n#nm-1A button[style*="linear-gradient"],\n#nm-F button[style*="linear-gradient"] {\n  background: var(--neko-md-secondary-container) !important;\n  border: 1px solid transparent !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: none !important;\n  font-family: var(--neko-md-font) !important;\n  font-weight: 500 !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-h button[style*="linear-gradient"]:not(.nmcf-btn):hover,\n#nm-1G button[style*="linear-gradient"]:hover,\n#nm-1A button[style*="linear-gradient"]:hover,\n#nm-F button[style*="linear-gradient"]:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n\n/* 颜色过滤:全部启用 / 全部禁用 —— 语义色 */\n#nm-h button[style*="var(--neko-success)"]:not(.nmcf-btn),\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-success-container)"] {\n  background: var(--neko-md-success-container) !important;\n  border: none !important;\n  color: var(--neko-md-on-success-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: none !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  padding: 10px 20px !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-h button[style*="var(--neko-success)"]:not(.nmcf-btn):hover,\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-success-container)"]:hover {\n  background: color-mix(in srgb, var(--neko-md-success-container) 90%, var(--neko-md-on-success-container)) !important;\n}\n#nm-h button[style*="var(--neko-error)"]:not(.nmcf-btn),\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-error-container)"] {\n  background: var(--neko-md-error-container) !important;\n  border: none !important;\n  color: var(--neko-md-on-error-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: none !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  padding: 10px 20px !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-h button[style*="var(--neko-error)"]:not(.nmcf-btn):hover,\n#nm-3 > div > div:last-child > button[style*="var(--neko-md-error-container)"]:hover {\n  background: color-mix(in srgb, var(--neko-md-error-container) 90%, var(--neko-md-on-error-container)) !important;\n}\n\n/* 颜色过滤卡片里的“禁用 / 启用”小按钮 */\n#nm-h button[style*="#dc2626"],\n#nm-h button[style*="#16a34a"] {\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 2px 10px !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n}\n\n/* 状态输出 */\n#nm-output-status {\n  width: 100%;\n  box-sizing: border-box;\n}\n\n/* 底部快捷按钮 */\n#nm-5 {\n  position: relative;\n  margin-top: 14px;\n  padding-bottom: 16px;\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n  flex-shrink: 0;\n}\n#nm-5 > div:first-child {\n  display: flex;\n  gap: 8px;\n}\n/* 通用小图标按钮(帮助等) */\n.nm-12 {\n  flex: 0 0 auto;\n  width: 28px;\n  height: 28px;\n  padding: 0;\n  background: transparent !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 13px;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n.nm-12:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n  transform: none !important;\n}\n.nm-12 svg {\n  width: 16px;\n  height: 16px;\n}\n\n/* 主面板底部快捷按钮:等宽 M3 填充 tonal 图标按钮 */\n#nm-5 .nm-12 {\n  flex: 1 1 0;\n  width: auto;\n  min-width: 0;\n  height: 40px;\n  border-radius: var(--neko-md-shape-md) !important;\n  background: var(--neko-md-surface-container-highest) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-5 .nm-12:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 14%, var(--neko-md-surface-container-highest)) !important;\n  color: var(--neko-md-primary) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n}\n#nm-5 .nm-12 svg {\n  width: 20px;\n  height: 20px;\n}\n#nm-5 > div:last-child {\n  position: absolute;\n  left: 16px;\n  right: 16px;\n  bottom: 3px;\n  text-align: left;\n  padding: 0;\n  line-height: 12px;\n  color: var(--neko-md-on-surface-variant) !important;\n  font-size: 11px !important;\n  opacity: 0.7;\n  user-select: text;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n\n/* ------------------------------------------------------------\n   6. 迷你进度追踪器 / 顶部进度条\n   ------------------------------------------------------------ */\n#nm-P {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  box-shadow: var(--neko-md-elev-2) !important;\n  backdrop-filter: none !important;\n  padding: 12px 14px !important;\n  font-family: var(--neko-md-font) !important;\n}\n#nm-P .tracker-title {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 13px/18px var(--neko-md-font) !important;\n}\n#nm-P .tracker-pixels {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 12px/16px var(--neko-md-font) !important;\n}\n#nm-P .tracker-progress {\n  height: 4px !important;\n  background: var(--neko-md-surface-container-highest) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-P .tracker-bar {\n  background: var(--neko-md-primary) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-P .tracker-left {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n}\n\n#nm-1X {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  box-shadow: var(--neko-md-elev-2) !important;\n  backdrop-filter: none !important;\n  color: var(--neko-md-on-surface) !important;\n  font-family: var(--neko-md-font) !important;\n}\n\n/* ------------------------------------------------------------\n   7. 模态框(模板管理 / 导入 / 错误像素 / 缺失像素)\n   ------------------------------------------------------------ */\n#nm-3,\n#nm-F,\n#nm-1G,\n#nm-1A {\n  background: var(--neko-md-scrim) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n#nm-3 > div,\n#nm-F > div,\n#nm-1G > div,\n#nm-1A > div {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n  overflow: hidden;\n}\n\n/* 模态头部 */\n#nm-3 > div > div:first-child,\n#nm-F > div > div:first-child,\n#nm-1G > div > div:first-child,\n#nm-1A > div > div:first-child {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 16px 20px !important;\n}\n#nm-1G > div > div:first-child h3 {\n  -webkit-text-fill-color: var(--neko-md-error) !important;\n  color: var(--neko-md-error) !important;\n}\n#nm-1A > div > div:first-child h3 {\n  -webkit-text-fill-color: var(--neko-md-warning) !important;\n  color: var(--neko-md-warning) !important;\n}\n\n/* 模态内容区 */\n#nm-3 > div > div:nth-child(2),\n#nm-F > div > div:nth-child(2),\n#nm-1G > div > div:nth-child(2),\n#nm-1A > div > div:nth-child(2) {\n  background: transparent !important;\n  padding: 16px 20px !important;\n}\n\n/* 模态底部操作条 */\n#nm-3 > div > div:last-child,\n#nm-F > div > div:last-child,\n#nm-1G > div > div:last-child,\n#nm-1A > div > div:last-child {\n  background: var(--neko-md-surface-container) !important;\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 12px 20px !important;\n  gap: 8px !important;\n}\n\n/* 关闭按钮 → 图标按钮 */\n#nm-3 .nm-2n,\n#nm-1G .nm-2n,\n#nm-1A .nm-2n {\n  color: var(--neko-md-on-surface-variant) !important;\n  background: transparent !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  width: 40px !important;\n  height: 40px !important;\n  padding: 0 !important;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .nm-2n:hover,\n#nm-1G .nm-2n:hover,\n#nm-1A .nm-2n:hover {\n  color: var(--neko-md-on-surface) !important;\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n}\n\n/* 模板卡片 */\n#nm-3 .nm-27 {\n  background: var(--neko-md-card-surface) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-md) !important;\n  box-shadow: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), border-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .nm-27:hover {\n  background: var(--neko-md-card-surface-hover) !important;\n  border-color: var(--neko-md-primary) !important;\n}\n#nm-3 .nm-27 button,\n#nm-3 .nm-27 input {\n  font-family: var(--neko-md-font);\n}\n\n/* 模板卡片内的操作按钮 */\n#nm-3 .templateInfoControls button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n  padding: 8px 16px;\n  min-height: 36px;\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .templateInfoControls button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n}\n#nm-3 .templateInfoControls button[style*="linear-gradient"],\n#nm-3 button[style*="linear-gradient"] {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#nm-3 .templateInfoControls button[style*="linear-gradient"]:hover,\n#nm-3 button[style*="linear-gradient"]:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n\n/* ------------------------------------------------------------\n   管理模板面板(#nm-3)补全:文字色 / 图标按钮 / 状态切换\n   ------------------------------------------------------------ */\n#nm-3 > div,\n#nm-3 .nm-27 {\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 旧内联文字色 → MD3 角色色 */\n#nm-3 [style*="color: #f9fafb"],\n#nm-3 [style*="color: #e2e8f0"],\n#nm-3 [style*="color: #d1d5db"] {\n  color: var(--neko-md-on-surface) !important;\n}\n#nm-3 [style*="color: #94a3b8"],\n#nm-3 [style*="color: #6b7280"] {\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-3 [style*="color: #60a5fa"] {\n  color: var(--neko-md-primary) !important;\n}\n#nm-3 [style*="color: #ef4444"] {\n  color: var(--neko-md-error) !important;\n}\n\n/* 卡片图标按钮(导出 / 飞行 / 删除) → M3 圆形 tonal 按钮 */\n#nm-3 .nm-27 button[style*="width: 40px"] {\n  width: 40px !important;\n  height: 40px !important;\n  padding: 0 !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  box-shadow: none !important;\n  transform: none !important;\n  transition: box-shadow var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 .nm-27 button[style*="width: 40px"]:hover {\n  box-shadow: var(--neko-md-elev-1) !important;\n  transform: none !important;\n}\n#nm-3 .nm-27 button[style*="width: 40px"] svg {\n  width: 20px;\n  height: 20px;\n}\n#nm-3 .nm-27 button[data-nm-action="export"] {\n  background: var(--neko-md-success-container) !important;\n  color: var(--neko-md-on-success-container) !important;\n}\n#nm-3 .nm-27 button[data-nm-action="fly"] {\n  background: var(--neko-md-primary-container) !important;\n  color: var(--neko-md-on-primary-container) !important;\n}\n#nm-3 .nm-27 button[data-nm-action="delete"] {\n  background: var(--neko-md-error-container) !important;\n  color: var(--neko-md-on-error-container) !important;\n}\n\n/* 卡片左上角的重命名按钮 */\n#nm-3 .nm-27 button[style*="width: 32px"] {\n  width: 32px !important;\n  height: 32px !important;\n  padding: 0 !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  background: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  box-shadow: none !important;\n  transform: none !important;\n}\n#nm-3 .nm-27 button[style*="width: 32px"]:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 每张模板卡片的 已启用 / 已禁用 切换按钮 */\n#nm-3 .nm-27 button[style*="padding: 0 16px"] {\n  min-height: 40px;\n  border: none !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  box-shadow: none !important;\n  transform: none !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#10b981"],\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#059669"] {\n  background: var(--neko-md-success-container) !important;\n  color: var(--neko-md-on-success-container) !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#4b5563"],\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="#374151"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="var(--neko-md-success-container)"] {\n  background: var(--neko-md-success-container) !important;\n  color: var(--neko-md-on-success-container) !important;\n}\n#nm-3 .nm-27 button[style*="padding: 0 16px"][style*="var(--neko-md-surface-container-highest)"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n\n/* 错误 / 缺失像素条目 */\n#nm-1G > div > div:nth-child(2) > div > div,\n#nm-1A > div > div:nth-child(2) > div > div {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid transparent !important;\n  border-radius: var(--neko-md-shape-md) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-1G > div > div:nth-child(2) > div > div:hover,\n#nm-1A > div > div:nth-child(2) > div > div:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, var(--neko-md-surface-container-highest)) !important;\n}\n\n/* 导入模板拖放区 */\n#nm-F > div > div:nth-child(3) {\n  border: 2px dashed var(--neko-md-outline-variant) !important;\n  background: var(--neko-md-surface-container-lowest) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-F > div > div:nth-child(3):hover {\n  border-color: var(--neko-md-primary) !important;\n  background: color-mix(in srgb, var(--neko-md-primary) 5%, var(--neko-md-surface-container-lowest)) !important;\n}\n#nm-F > div > div:nth-child(3) p {\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#nm-F > div > button {\n  color: var(--neko-md-on-surface-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-F > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* 模态内的通用按钮 → M3 outlined / filled */\n#nm-3 > div > div:last-child > button,\n#nm-F > div > div:last-child > button,\n#nm-1G > div > div:last-child > button,\n#nm-1A > div > div:last-child > button,\n#nm-3 > div > button {\n  min-height: 40px;\n  padding: 10px 24px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-3 > div > div:last-child > button:hover,\n#nm-F > div > div:last-child > button:hover,\n#nm-1G > div > div:last-child > button:hover,\n#nm-1A > div > div:last-child > button:hover,\n#nm-3 > div > button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n\n/* ------------------------------------------------------------\n   8. 地点搜索窗口\n   ------------------------------------------------------------ */\n#neko-search-draggable {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n#neko-search-draggable .drag-handle {\n  background: transparent !important;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0 !important;\n  height: 24px;\n  opacity: 1;\n}\n#neko-search-draggable .drag-handle::before {\n  width: 32px;\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-outline-variant) !important;\n  opacity: 1;\n}\n#neko-search-draggable .hdr h3 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 20px/26px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n}\n#neko-search-draggable .hdr h3 img,\n#neko-search-draggable .neko-icon {\n  width: 24px !important;\n  height: 24px !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  margin-right: 0 !important;\n}\n#neko-search-draggable .hdr button {\n  width: auto !important;\n  height: 36px !important;\n  padding: 0 16px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n  transform: none !important;\n}\n#neko-search-draggable .hdr button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  color: var(--neko-md-primary) !important;\n  transform: none !important;\n}\n#neko-search-draggable #neko-location-btn {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#neko-search-draggable #neko-location-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#neko-search-draggable #neko-search-close {\n  background: transparent !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n}\n#neko-search-draggable #neko-search-close:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n.neko-search-result {\n  border-radius: var(--neko-md-shape-md) !important;\n  border: 1px solid transparent !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-search-result:hover {\n  background: var(--neko-md-surface-container-highest) !important;\n  border-color: transparent !important;\n  transform: none !important;\n}\n.neko-result-name {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 14px/20px var(--neko-md-font) !important;\n}\n.neko-result-address {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 12px/16px var(--neko-md-font) !important;\n}\n.neko-result-address.secondary {\n  color: var(--neko-md-on-surface) !important;\n}\n.neko-favorite-star {\n  color: var(--neko-md-on-surface-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  transition: color var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-favorite-star:hover {\n  color: var(--neko-md-warning) !important;\n  background: color-mix(in srgb, var(--neko-md-warning) 12%, transparent) !important;\n  transform: none !important;\n}\n.neko-favorite-star.favorited {\n  color: var(--neko-md-warning) !important;\n}\n.neko-loading,\n.neko-no-results {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n}\n\n#neko-favorites-menu {\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n}\n#neko-favorites-title {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  letter-spacing: 0.5px;\n}\n#neko-favorites-title:hover {\n  color: var(--neko-md-on-surface) !important;\n}\n#neko-favorites-count {\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 2px 8px !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n}\n#neko-clear-favorites {\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  color: var(--neko-md-primary) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  padding: 4px 12px !important;\n  font: 500 11px/16px var(--neko-md-font) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-clear-favorites:hover {\n  color: var(--neko-md-error) !important;\n  background: color-mix(in srgb, var(--neko-md-error) 10%, transparent) !important;\n}\n.neko-favorite-item {\n  border-radius: var(--neko-md-shape-md) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-favorite-item:hover {\n  background: var(--neko-md-surface-container-highest) !important;\n}\n.neko-favorite-remove {\n  color: var(--neko-md-on-surface-variant) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n.neko-favorite-remove:hover {\n  color: var(--neko-md-error) !important;\n  background: color-mix(in srgb, var(--neko-md-error) 10%, transparent) !important;\n}\n\n/* 自定义地点弹窗 */\n#neko-location-modal {\n  background: var(--neko-md-scrim) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n#neko-location-dialog {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n  padding: 24px !important;\n}\n#neko-location-dialog h3 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 22px/28px var(--neko-md-font) !important;\n  margin-bottom: 20px !important;\n}\n#neko-location-dialog label {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  letter-spacing: 0.5px;\n  margin-bottom: 6px !important;\n}\n#neko-location-dialog input[readonly] {\n  background: var(--neko-md-surface-container) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  cursor: not-allowed;\n}\n#neko-location-dialog .button-group {\n  gap: 8px !important;\n  margin-top: 24px !important;\n}\n#neko-location-dialog button {\n  min-height: 40px;\n  padding: 10px 24px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-location-dialog button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n}\n#neko-location-dialog .btn-primary {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n#neko-location-dialog .btn-primary:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n#neko-location-dialog .btn-secondary {\n  background: var(--neko-md-secondary-container) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n#neko-location-dialog .btn-secondary:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n\n/* ------------------------------------------------------------\n   9. 准星设置弹窗 #nm-0\n   ------------------------------------------------------------ */\n#nm-0 {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n#nm-0 > div:first-child {\n  background: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n}\n#nm-0 > div[style*="cursor: move"] {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0 !important;\n}\n#nm-0 h2 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 22px/28px var(--neko-md-font) !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  background: none !important;\n  letter-spacing: 0 !important;\n}\n#nm-0 > div[style*="cursor: move"] button {\n  background: transparent !important;\n  border: none !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  width: 40px !important;\n  height: 40px !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  font-size: 18px !important;\n  box-shadow: none !important;\n  transform: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-0 > div[style*="cursor: move"] button:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n#nm-0 p {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 13px/20px var(--neko-md-font) !important;\n}\n/* 设置内的分区卡片:去掉旧渐变,改为 M3 表面容器 */\n#nm-0 div[style*="linear-gradient"]:not([style*="cursor: move"]):not([style*="inset: 0"]) {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-lg) !important;\n  box-shadow: none !important;\n}\n#nm-0 div[style*="text-align: center"][style*="border"] {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline-variant) !important;\n  border-radius: var(--neko-md-shape-md) !important;\n}\n#nm-o {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 16px/24px var(--neko-md-font) !important;\n  letter-spacing: 0 !important;\n}\n#nm-c {\n  border-radius: var(--neko-md-shape-md) !important;\n  border: 2px solid var(--neko-md-outline) !important;\n  box-shadow: none !important;\n  transform: none !important;\n}\n#nm-0 .nm-t {\n  background: var(--neko-md-surface-container-highest) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  border-radius: var(--neko-md-shape-xs) !important;\n  color: var(--neko-md-on-surface) !important;\n}\n\n/* ------------------------------------------------------------\n   10. 颜色过滤弹窗\n   ------------------------------------------------------------ */\n.nmcf-overlay {\n  background: var(--neko-md-surface-container-high) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n.nmcf-overlay::before {\n  display: none !important;\n}\n.nmcf-header {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n}\n.nmcf-footer {\n  background: var(--neko-md-surface-container) !important;\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n}\n.nmcf-overlay h2 {\n  color: var(--neko-md-on-surface) !important;\n  font: 500 22px/28px var(--neko-md-font) !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  background: none !important;\n}\n.nmcf-card {\n  border-radius: var(--neko-md-shape-md) !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n  transition: box-shadow var(--neko-md-dur-short) var(--neko-md-ease), transform var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.nmcf-card:hover {\n  box-shadow: var(--neko-md-elev-2) !important;\n  transform: translateY(-1px);\n}\n.nmcf-btn {\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  box-shadow: none !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  transform: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.nmcf-btn::before {\n  display: none !important;\n}\n.nmcf-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n.nmcf-btn.primary {\n  background: var(--neko-md-primary) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-primary) !important;\n}\n.nmcf-btn.primary:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary)) !important;\n}\n.nmcf-btn.success {\n  background: var(--neko-md-success) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-success) !important;\n}\n.nmcf-btn.success:hover {\n  background: color-mix(in srgb, var(--neko-md-success) 92%, var(--neko-md-on-success)) !important;\n}\n.nmcf-input {\n  border-radius: var(--neko-md-shape-xs) !important;\n  background: transparent !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  color: var(--neko-md-on-surface) !important;\n  font-family: var(--neko-md-font) !important;\n}\n.nmcf-input:focus {\n  border-color: var(--neko-md-primary) !important;\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary) !important;\n}\n/* 颜色过滤搜索框:左侧搜索图标、右侧清除按钮各留出内边距,避免与提示文字重叠 */\n.nmcf-overlay input#nm-O[type="text"] {\n  padding: 12px 48px 12px 46px !important;\n  font-size: 13px !important;\n}\n.nmcf-color-name,\n.nmcf-compact-name {\n  font-family: var(--neko-md-font) !important;\n}\n.nmcf-muted,\n.no-results-msg {\n  color: var(--neko-md-on-surface-variant) !important;\n}\n\n/* ------------------------------------------------------------\n   11. 确认对话框 nmcd-*\n   ------------------------------------------------------------ */\n.nmcd-overlay-backdrop {\n  background: var(--neko-md-scrim) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n  font-family: var(--neko-md-font) !important;\n}\n.nmcd-container {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-xl) !important;\n  box-shadow: var(--neko-md-elev-3) !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n.nmcd-container::before {\n  display: none !important;\n}\n.nmcd-header {\n  background: var(--neko-md-surface-container-high) !important;\n  border-bottom: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 24px 24px 8px !important;\n}\n.nmcd-title {\n  color: var(--neko-md-on-surface) !important;\n  -webkit-text-fill-color: var(--neko-md-on-surface) !important;\n  background: none !important;\n  text-align: center;\n}\n.nmcd-content {\n  padding: 8px 24px 16px !important;\n}\n.nmcd-message {\n  color: var(--neko-md-on-surface-variant) !important;\n  font: 400 14px/20px var(--neko-md-font) !important;\n}\n.nmcd-footer {\n  background: var(--neko-md-surface-container) !important;\n  border-top: 1px solid var(--neko-md-outline-variant) !important;\n  padding: 16px 24px 20px !important;\n  gap: 8px !important;\n}\n.nmcd-btn {\n  border-radius: var(--neko-md-shape-full) !important;\n  border: 1px solid var(--neko-md-outline) !important;\n  background: transparent !important;\n  color: var(--neko-md-primary) !important;\n  font: 500 13px/20px var(--neko-md-font) !important;\n  transform: none !important;\n  box-shadow: none !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.nmcd-btn::before {\n  display: none !important;\n}\n.nmcd-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent) !important;\n  transform: none !important;\n  box-shadow: none !important;\n}\n.nmcd-btn-danger {\n  background: var(--neko-md-error) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-error) !important;\n}\n.nmcd-btn-danger:hover {\n  background: color-mix(in srgb, var(--neko-md-error) 88%, var(--neko-md-on-error)) !important;\n}\n.nmcd-btn-secondary {\n  background: var(--neko-md-secondary-container) !important;\n  border-color: transparent !important;\n  color: var(--neko-md-on-secondary-container) !important;\n}\n.nmcd-btn-secondary:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n\n/* ------------------------------------------------------------\n   12. 站点附加按钮 / 角标 / 残余渐变文字\n   ------------------------------------------------------------ */\n#nm-Q {\n  border: none !important;\n  background: var(--neko-md-secondary-container) !important;\n  color: var(--neko-md-on-secondary-container) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n  font: 500 12px/16px var(--neko-md-font) !important;\n  padding: 8px 16px !important;\n  box-shadow: var(--neko-md-elev-1) !important;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#nm-Q:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container)) !important;\n}\n#nm-1L,\n#nm-1E {\n  color: var(--neko-md-on-surface) !important;\n  border-radius: var(--neko-md-shape-full) !important;\n}\n#nm-1L:hover,\n#nm-1E:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent) !important;\n}\n#nm-y {\n  background: var(--neko-md-surface-container-high) !important;\n  color: var(--neko-md-on-surface-variant) !important;\n  border: none !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  font-family: var(--neko-md-font) !important;\n}\n#nm-g {\n  gap: 10px !important;\n}\n\n/* 残留的渐变文字(background-clip: text)统一改为角色色 */\n#nm-0 [style*="background-clip: text"],\n#nm-3 [style*="background-clip: text"],\n#nm-1G [style*="background-clip: text"],\n#nm-1A [style*="background-clip: text"],\n.nmcf-overlay [style*="background-clip: text"],\n.nmcd-container [style*="background-clip: text"],\n#nm-- [style*="background-clip: text"],\n#neko-search-draggable [style*="background-clip: text"] {\n  background: none !important;\n  -webkit-background-clip: border-box !important;\n  background-clip: border-box !important;\n  -webkit-text-fill-color: inherit !important;\n  color: inherit !important;\n}\n\n/* ------------------------------------------------------------\n   12.4 移动端模式:仅保留主操作按钮与模板模块\n   ------------------------------------------------------------ */\n#nm--.nm-mobile #nm-s,\n#nm--.nm-mobile #nm-T,\n#nm--.nm-mobile #nm-G,\n#nm--.nm-mobile #nm-23 {\n  display: none !important;\n}\n#nm--.nm-mobile #nm-5 > div:last-child {\n  display: none !important;\n}\n/* 移动端模式:隐藏页面右下角的瓦片/像素坐标角标 */\nhtml.nm-mobile #nm-y {\n  display: none !important;\n}\n#nm--.nm-mobile #nm-m {\n  padding-bottom: 8px;\n}\n#nm--.nm-mobile #nm-A {\n  padding: 10px;\n  gap: 8px;\n}\n#nm--.nm-mobile #nm-M {\n  padding-bottom: 10px;\n}\n#nm--.nm-mobile #nm-1 {\n  margin-top: 4px;\n  padding-top: 8px;\n}\n\n/* ------------------------------------------------------------\n   12.5 面板内 SVG 图标对齐\n   ------------------------------------------------------------ */\n.nmcf-btn,\n#nm-clear-storage {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n}\n.nmcf-btn svg,\n#nm-clear-storage svg,\n#nm-1P svg,\n#nm-1L svg,\n#nm-1E svg,\n#nm-a svg,\n#neko-favorites-toggle svg,\n.neko-favorite-star svg,\n#neko-favorites-title > svg {\n  flex-shrink: 0;\n  vertical-align: middle;\n}\n#neko-favorites-toggle {\n  display: inline-flex;\n  align-items: center;\n}\n.neko-favorite-star {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n}\n.neko-favorite-star.favorited svg {\n  fill: currentColor;\n}\n/* 色块上的水滴/眼睛徽标统一白色,适配任意底色 */\n.nmcf-overlay .nmcf-card svg {\n  color: #fff;\n  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.45));\n}\n\n/* ------------------------------------------------------------\n   13. 响应式 / 无障碍\n   ------------------------------------------------------------ */\n@media (max-width: 520px) {\n  #nm-- {\n    width: min(320px, calc(100vw - 100px));\n    max-width: calc(100vw - 100px);\n  }\n  #nm-D {\n    flex-wrap: wrap;\n  }\n  #nm-D p {\n    width: 100%;\n  }\n  #nm-3 > div,\n  #nm-F > div,\n  #nm-1G > div,\n  #nm-1A > div,\n  #neko-location-dialog {\n    border-radius: var(--neko-md-shape-lg) !important;\n  }\n}\n\n@media (prefers-reduced-motion: reduce) {\n  #nm-- *,\n  #nm-3 *,\n  #nm-F *,\n  #nm-1G *,\n  #nm-1A *,\n  #nm-0 *,\n  #nm-h *,\n  #neko-search-draggable *,\n  #neko-location-dialog *,\n  .nmcf-overlay *,\n  .nmcd-container * {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count: 1 !important;\n    transition-duration: 0.01ms !important;\n  }\n}\n'
     ),
     GM_addStyle(
       "/* @md3-search */\n/* ============================================================\n   Neko Marble · 地点搜索窗口 / 收藏夹 / 自定义地点\n   Material Design 3(布局沿用原实现,视觉令牌统一)\n   ============================================================ */\n#neko-search-draggable {\n  position: fixed; z-index: 2147483646;\n  top: 50%; left: 50%; transform: translate(-50%, -50%);\n  width: min(480px, 94vw); max-height: min(70vh, 600px);\n  background: var(--neko-md-surface-container-high);\n  color: var(--neko-md-on-surface);\n  border-radius: var(--neko-md-shape-xl);\n  box-shadow: var(--neko-md-elev-3);\n  border: none;\n  font: 400 14px/20px var(--neko-md-font);\n  display: none;\n  flex-direction: column;\n  min-width: 300px;\n  will-change: transform;\n  overflow: hidden;\n}\n#neko-search-draggable .drag-handle {\n  margin-bottom: 0.25em;\n  background: transparent;\n  cursor: grab;\n  width: 100%;\n  height: 24px;\n  border-radius: var(--neko-md-shape-xl) var(--neko-md-shape-xl) 0 0;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n#neko-search-draggable.dragging .drag-handle {\n  cursor: grabbing;\n}\n#neko-search-draggable .drag-handle::before {\n  content: '';\n  width: 32px;\n  height: 4px;\n  border-radius: var(--neko-md-shape-full);\n  background: var(--neko-md-outline-variant);\n}\n#neko-search-draggable .hdr {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  padding: 0 16px 12px 20px;\n}\n#neko-search-draggable .hdr h3 {\n  margin: 0;\n  min-width: 0;\n  font: 500 20px/26px var(--neko-md-font);\n  letter-spacing: 0;\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  color: var(--neko-md-on-surface);\n  white-space: nowrap;\n  overflow: hidden;\n}\n#neko-search-draggable .hdr h3 img,\n#neko-search-draggable .neko-icon {\n  width: 24px !important;\n  height: 24px !important;\n  border-radius: var(--neko-md-shape-sm) !important;\n  margin-right: 0 !important;\n  flex-shrink: 0;\n  vertical-align: middle;\n}\n#neko-search-draggable .hdr .actions {\n  display: flex;\n  gap: 8px;\n  flex-shrink: 0;\n}\n#neko-search-draggable .hdr button {\n  width: auto;\n  height: 36px;\n  padding: 0 16px;\n  border-radius: var(--neko-md-shape-full);\n  border: 1px solid var(--neko-md-outline);\n  background: transparent;\n  color: var(--neko-md-primary);\n  font: 500 13px/20px var(--neko-md-font);\n  cursor: pointer;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  white-space: nowrap;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-search-draggable .hdr button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent);\n  color: var(--neko-md-primary);\n}\n#neko-search-draggable #neko-location-btn {\n  background: var(--neko-md-primary);\n  border-color: transparent;\n  color: var(--neko-md-on-primary);\n}\n#neko-search-draggable #neko-location-btn:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary));\n  color: var(--neko-md-on-primary);\n}\n#neko-search-draggable #neko-search-close {\n  border-color: transparent;\n  color: var(--neko-md-on-surface-variant);\n}\n#neko-search-draggable #neko-search-close:hover {\n  background: color-mix(in srgb, var(--neko-md-on-surface) 8%, transparent);\n  color: var(--neko-md-on-surface);\n}\n#neko-search-draggable .body {\n  padding: 0 24px 24px 24px;\n  overflow: hidden;\n  display: flex;\n  flex-direction: column;\n}\n#neko-search-input {\n  width: 100%;\n  padding: 12px 14px;\n  border-radius: var(--neko-md-shape-xs);\n  border: 1px solid var(--neko-md-outline);\n  background: transparent;\n  color: var(--neko-md-on-surface);\n  font: 400 14px/20px var(--neko-md-font);\n  margin-bottom: 12px;\n  box-sizing: border-box;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-search-input:focus {\n  outline: none;\n  border-color: var(--neko-md-primary);\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary);\n}\n#neko-search-input::placeholder { color: var(--neko-md-on-surface-variant); opacity: 0.8; }\n#neko-search-results {\n  max-height: 360px; overflow-y: auto; overflow-x: hidden;\n  display: flex;\n  flex-direction: column;\n  gap: 2px;\n}\n#neko-search-results::-webkit-scrollbar { width: 8px; }\n#neko-search-results::-webkit-scrollbar-track { background: transparent; }\n#neko-search-results::-webkit-scrollbar-thumb {\n  background: var(--neko-md-outline-variant);\n  border-radius: var(--neko-md-shape-full);\n}\n#neko-search-results::-webkit-scrollbar-thumb:hover {\n  background: var(--neko-md-outline);\n}\n.neko-search-result {\n  padding: 12px;\n  cursor: pointer;\n  border: none;\n  border-radius: var(--neko-md-shape-md);\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n  position: relative;\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  gap: 8px;\n  overflow: hidden;\n}\n.neko-search-result:hover {\n  background-color: var(--neko-md-surface-container-highest);\n}\n.neko-result-content {\n  flex: 1; min-width: 0; overflow: hidden;\n}\n.neko-result-name {\n  font: 500 14px/20px var(--neko-md-font);\n  color: var(--neko-md-on-surface);\n  margin-bottom: 2px;\n}\n.neko-result-address {\n  font: 400 12px/16px var(--neko-md-font);\n  color: var(--neko-md-on-surface-variant);\n  overflow-wrap: anywhere; word-break: break-word;\n}\n.neko-result-address.secondary {\n  color: var(--neko-md-on-surface);\n  font-weight: 500;\n}\n.neko-favorite-star {\n  color: var(--neko-md-on-surface-variant);\n  font-size: 18px;\n  cursor: pointer;\n  width: 40px; height: 40px;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  border-radius: var(--neko-md-shape-full);\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n  user-select: none;\n  flex-shrink: 0;\n}\n.neko-favorite-star:hover {\n  color: var(--neko-md-warning);\n  background: color-mix(in srgb, var(--neko-md-warning) 12%, transparent);\n}\n.neko-favorite-star.favorited {\n  color: var(--neko-md-warning);\n}\n.neko-loading, .neko-no-results {\n  padding: 20px;\n  text-align: center;\n  color: var(--neko-md-on-surface-variant);\n  font: 400 13px/20px var(--neko-md-font);\n}\n.neko-icon {\n  display: inline-block; height: 2em; margin-right: 1ch; vertical-align: middle;\n}\n\n/* 收藏夹 */\n#neko-favorites-menu {\n  border-top: 1px solid var(--neko-md-outline-variant);\n  margin-top: 12px;\n  padding-top: 12px;\n}\n#neko-favorites-header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  margin-bottom: 8px;\n  padding: 0 2px;\n}\n#neko-favorites-title {\n  font: 500 12px/16px var(--neko-md-font);\n  letter-spacing: 0.5px;\n  color: var(--neko-md-on-surface-variant);\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  transition: color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-favorites-title:hover { color: var(--neko-md-on-surface); }\n#neko-favorites-toggle {\n  font-size: 10px;\n  transition: transform var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-favorites-toggle.collapsed { transform: rotate(-90deg); }\n#neko-favorites-count {\n  background: var(--neko-md-secondary-container);\n  color: var(--neko-md-on-secondary-container);\n  border-radius: var(--neko-md-shape-full);\n  padding: 2px 8px;\n  font: 500 11px/16px var(--neko-md-font);\n}\n#neko-clear-favorites {\n  background: transparent;\n  border: 1px solid var(--neko-md-outline);\n  color: var(--neko-md-primary);\n  cursor: pointer;\n  font: 500 11px/16px var(--neko-md-font);\n  padding: 4px 12px;\n  border-radius: var(--neko-md-shape-full);\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-clear-favorites:hover {\n  color: var(--neko-md-error);\n  background: color-mix(in srgb, var(--neko-md-error) 10%, transparent);\n}\n#neko-favorites-list {\n  max-height: 200px;\n  overflow-y: auto;\n}\n.neko-favorites-filter {\n  width: 100%;\n  padding: 10px 12px;\n  border-radius: var(--neko-md-shape-xs);\n  border: 1px solid var(--neko-md-outline);\n  background: transparent;\n  color: var(--neko-md-on-surface);\n  font: 400 13px/18px var(--neko-md-font);\n  margin: 8px 0 6px 0;\n  box-sizing: border-box;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-favorites-filter:focus {\n  outline: none;\n  border-color: var(--neko-md-primary);\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary);\n}\n.neko-favorite-item {\n  padding: 10px 12px;\n  cursor: pointer;\n  border-radius: var(--neko-md-shape-md);\n  margin-bottom: 2px;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n.neko-favorite-item:hover {\n  background: var(--neko-md-surface-container-highest);\n}\n.neko-favorite-item .neko-result-content { flex: 1; }\n.neko-favorite-item .neko-result-name {\n  font-size: 13px;\n  margin-bottom: 2px;\n}\n.neko-favorite-item .neko-result-address { font-size: 11px; }\n.neko-favorite-remove {\n  color: var(--neko-md-on-surface-variant);\n  font-size: 14px;\n  cursor: pointer;\n  width: 36px; height: 36px;\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  border-radius: var(--neko-md-shape-full);\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n.neko-favorite-remove:hover {\n  color: var(--neko-md-error);\n  background: color-mix(in srgb, var(--neko-md-error) 10%, transparent);\n}\n\n/* 自定义地点弹窗 */\n#neko-location-modal {\n  position: fixed;\n  top: 0; left: 0; right: 0; bottom: 0;\n  background: var(--neko-md-scrim);\n  z-index: 2147483647;\n  display: none;\n  align-items: center;\n  justify-content: center;\n}\n#neko-location-dialog {\n  background: var(--neko-md-surface-container-high);\n  color: var(--neko-md-on-surface);\n  border-radius: var(--neko-md-shape-xl);\n  border: none;\n  padding: 24px;\n  min-width: 420px;\n  max-width: 90vw;\n  box-shadow: var(--neko-md-elev-3);\n  font-family: var(--neko-md-font);\n}\n#neko-location-dialog h3 {\n  margin: 0 0 20px 0;\n  color: var(--neko-md-on-surface);\n  font: 500 22px/28px var(--neko-md-font);\n}\n#neko-location-dialog .form-group { margin-bottom: 16px; }\n#neko-location-dialog label {\n  display: block;\n  margin-bottom: 6px;\n  color: var(--neko-md-on-surface-variant);\n  font: 500 12px/16px var(--neko-md-font);\n  letter-spacing: 0.5px;\n}\n#neko-location-dialog input {\n  width: 100%;\n  padding: 10px 12px;\n  border: 1px solid var(--neko-md-outline);\n  background: transparent;\n  color: var(--neko-md-on-surface);\n  border-radius: var(--neko-md-shape-xs);\n  font: 400 14px/20px var(--neko-md-font);\n  box-sizing: border-box;\n  transition: border-color var(--neko-md-dur-short) var(--neko-md-ease), box-shadow var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-location-dialog input:focus {\n  outline: none;\n  border-color: var(--neko-md-primary);\n  box-shadow: inset 0 0 0 1px var(--neko-md-primary);\n}\n#neko-location-dialog input[readonly] {\n  background: var(--neko-md-surface-container);\n  border-color: transparent;\n  color: var(--neko-md-on-surface-variant);\n  cursor: not-allowed;\n}\n#neko-location-dialog input[readonly]:focus {\n  border-color: transparent;\n  box-shadow: none;\n}\n#neko-location-dialog .button-group {\n  display: flex;\n  gap: 8px;\n  justify-content: flex-end;\n  margin-top: 24px;\n}\n#neko-location-dialog button {\n  min-height: 40px;\n  padding: 10px 24px;\n  border: 1px solid var(--neko-md-outline);\n  border-radius: var(--neko-md-shape-full);\n  background: transparent;\n  color: var(--neko-md-primary);\n  font: 500 13px/20px var(--neko-md-font);\n  cursor: pointer;\n  transition: background-color var(--neko-md-dur-short) var(--neko-md-ease);\n}\n#neko-location-dialog button:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 8%, transparent);\n}\n#neko-location-dialog .btn-primary {\n  background: var(--neko-md-primary);\n  border-color: transparent;\n  color: var(--neko-md-on-primary);\n}\n#neko-location-dialog .btn-primary:hover {\n  background: color-mix(in srgb, var(--neko-md-primary) 92%, var(--neko-md-on-primary));\n}\n#neko-location-dialog .btn-secondary {\n  background: var(--neko-md-secondary-container);\n  border-color: transparent;\n  color: var(--neko-md-on-secondary-container);\n}\n#neko-location-dialog .btn-secondary:hover {\n  background: color-mix(in srgb, var(--neko-md-secondary-container) 92%, var(--neko-md-on-secondary-container));\n}\n"
@@ -2045,7 +2045,7 @@
   box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55) !important;
 }
 #nm-0.nm-settings-v2 .nm-set-swatch[aria-pressed="true"] {
-  box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px rgba(0, 0, 0, 0.35) !important;
+  box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px #000 !important;
 }
 #nm-0.nm-settings-v2 .nm-set-swatch-name {
   max-width: 100%;
@@ -2065,7 +2065,7 @@
 #nm-0.nm-settings-v2 .nm-set-swatch--light .nm-set-swatch-name,
 #nm-0.nm-settings-v2 .nm-set-swatch--light .nm-set-swatch-rgb { text-shadow: none; }
 #nm-0.nm-settings-v2 .nm-set-swatch--light[aria-pressed="true"] {
-  box-shadow: inset 0 0 0 2px #15171a, inset 0 0 0 4px rgba(255, 255, 255, 0.65) !important;
+  box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px #000 !important;
 }
 #nm-0.nm-settings-v2 .nm-set-rgb-row {
   display: grid;
@@ -2208,6 +2208,14 @@
   color: var(--neko-md-on-surface-variant);
   opacity: 0.7;
   white-space: nowrap;
+}
+#nm-0.nm-settings-v2 .nm-set-credit:hover,
+#nm-0.nm-settings-v2 .nm-set-credit:focus-visible,
+#nm-0.nm-settings-v2 .nm-set-link:hover,
+#nm-0.nm-settings-v2 .nm-set-link:focus-visible {
+  color: var(--neko-md-primary);
+  opacity: 1;
+  text-decoration: underline;
 }
 #nm-0.nm-settings-v2 .nm-set-footer-actions {
   display: flex;
@@ -2532,7 +2540,7 @@
             (this.name = e),
             (this.version = n),
             (this.Y = t),
-            (this.cn = "1.0.0"),
+            (this.cn = "1.0.1"),
             (this.dn = null),
             (this.pn = "!#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_`abcdefghijklmnopqrstuvwxyz{|}~"),
             (this.Ie = 1e3),
@@ -2640,6 +2648,14 @@
           if (!e || !this.nn?.templates) return (console.warn("⚠️ Invalid template key or no templates available"), !1);
           try {
             p(` Starting complete deletion of template: ${e}`);
+            /* 删除的正是当前过滤模板时，清掉保存的选择并关闭面板，避免继续编辑已删除对象。 */
+            if (nmReadFilterTemplateKey() === e) {
+              nmSetFilterTemplate(null);
+              const nmOpenPanel = document.getElementById("nm-h");
+              nmOpenPanel && nmOpenPanel.remove();
+              const nmOpenCompact = document.getElementById("nmcf-compact-list");
+              nmOpenCompact && nmOpenCompact.remove();
+            }
             const n = this.F.find((n) => `${n.C} ${n.Ne}` === e);
             if (n && (n.Ee && n.Ee.clear(), n.Oe))
               for (const [t, r] of Object.entries(n.Oe))
@@ -2980,8 +2996,13 @@
                 h = m.width,
                 g = m.height;
               p(` [Real Tile Analysis] Using actual tile data from server: ${t}x${t}`);
-              const b = {};
+              const b = {},
+                nmTplStats = {};
               for (const e of o) {
+                /* 逐模板累计同一瓦片内的颜色统计：面板按模板显示时不再混入其他模板的像素。 */
+                const nmTplKey = `${e.tpl.C} ${e.tpl.Ne}`;
+                nmTplStats[nmTplKey] || (nmTplStats[nmTplKey] = {});
+                const nmTplColors = nmTplStats[nmTplKey];
                 const n = e.In.width,
                   o = e.In.height,
                   s = document.createElement("canvas");
@@ -3004,6 +3025,7 @@
                     if (222 === f && 250 === x && 206 === v) continue;
                     const y = De(f, x, v);
                     (b[y] || (b[y] = { Ln: 0, required: 0, _n: 0, Pn: 0, jn: null, Bn: null }), b[y].required++, i++);
+                    (nmTplColors[y] || (nmTplColors[y] = { Ln: 0, required: 0, _n: 0 }), nmTplColors[y].required++);
                     const w = Math.floor((s * h) / t),
                       k = 4 * (Math.floor((l * g) / t) * h + w),
                       C = u[k],
@@ -3015,8 +3037,8 @@
                           n = Math.floor(l / this.un);
                         b[y].Bn = [e, n];
                       }
-                    } else if ((C === f && S === x && $ === v) || je(C, S, $) === je(f, x, v)) (r++, b[y].Ln++);
-                    else if ((a++, b[y]._n++, !b[y].jn)) {
+                    } else if ((C === f && S === x && $ === v) || je(C, S, $) === je(f, x, v)) (r++, b[y].Ln++, nmTplColors[y].Ln++);
+                    else if ((a++, b[y]._n++, nmTplColors[y]._n++, !b[y].jn)) {
                       const e = Math.floor(s / this.un),
                         n = Math.floor(l / this.un);
                       b[y].jn = [e, n];
@@ -3024,7 +3046,7 @@
                   }
               }
               const f = i - r - a;
-              this.mn.set(n, { Ln: r, required: i, _n: a, Pn: f, Fn: b });
+              this.mn.set(n, { Ln: r, required: i, _n: a, Pn: f, Fn: b, Tpl: nmTplStats });
               // 进度缓存按瓦片无限增长；超出上限时按 Map 插入顺序淘汰最旧条目（命中后重新计算即可）。
               while (this.mn.size > 500) this.mn.delete(this.mn.keys().next().value);
               const x = `lastProgress_${l}_${d}`,
@@ -3061,6 +3083,8 @@
                 const r = [],
                   a = [];
                 for (const i of o) {
+                  /* 错误地图必须跟随当前瓦片区域对应的模板，不能再固定第一个模板。 */
+                  const nmErrTpl = i.tpl;
                   const o = i.In.width,
                     s = i.In.height,
                     nmTplCtx = new OffscreenCanvas(o, s).getContext("2d", { willReadFrequently: !0 });
@@ -3082,7 +3106,7 @@
                         f = d[u + 3];
                       if (f < 64) {
                         try {
-                          const e = this.F?.[0],
+                          const e = nmErrTpl,
                             o = 4 * (p * t + l),
                             a = n[o],
                             i = n[o + 1],
@@ -3095,7 +3119,7 @@
                         continue;
                       }
                       try {
-                        const e = this.F?.[0];
+                        const e = nmErrTpl;
                         if (e?.Jn && !e.Jn.has(`${h},${g},${b}`)) continue;
                       } catch (e) {}
                       const x = 4 * (p * t + l),
@@ -3111,9 +3135,9 @@
                 }
                 // 标记必须画在最终输出的合成画布上；旧实现画在每模板临时 OffscreenCanvas 上，结果被丢弃。
                 l.globalCompositeOperation = "source-over";
-                const i = this.F?.[0],
-                  s = i?.Vn || {},
-                  d = (e) => !((!i?.Jn || i.Jn.has(e)) && !1 !== s?.[e]?.enabled);
+                const nmErrVnTpl = o[0]?.tpl || null,
+                  nmErrVn = nmErrVnTpl?.Vn || {},
+                  d = (e) => !((!nmErrVnTpl?.Jn || nmErrVnTpl.Jn.has(e)) && !1 !== nmErrVn?.[e]?.enabled);
                 if (this.vn) {
                   l.fillStyle = "rgba(255, 0, 0, 0.8)";
                   for (const { x: e, y: n, color: t, Rn: o } of r)
@@ -3254,20 +3278,28 @@
         On(e) {
           return this.nn?.templates?.[e]?.enabled ?? !0;
         }
-        async nt(e = 0) {
-          if (!this.F || !this.F[e]) return void console.warn("No template available for color filter update");
-          const n = this.F[e];
+        async nt(e) {
+          const targets =
+            void 0 === e
+              ? this.F || []
+              : e && "object" === typeof e
+                ? [e]
+                : this.F && this.F[e]
+                  ? [this.F[e]]
+                  : [];
+          if (0 === targets.length) return void console.warn("No template available for color filter update");
           try {
-            if (
-              (p("Updating template color filter settings, disabled colors:", n.Re()), this.nn && this.nn.templates)
-            ) {
-              const e = `${n.C} ${n.Ne}`;
-              this.nn.templates[e] &&
-                ((this.nn.templates[e].disabledColors = n.Re()),
-                (this.nn.templates[e].enhancedColors = n.qe()),
-                p("JSON updated with new filter settings (settings only, tiles unchanged)"));
+            for (const n of targets) {
+              p("Updating template color filter settings, disabled colors:", n.Re());
+              const key = `${n.C} ${n.Ne}`;
+              if (this.nn && this.nn.templates && this.nn.templates[key]) {
+                this.nn.templates[key].disabledColors = n.Re();
+                this.nn.templates[key].enhancedColors = n.qe();
+                p("JSON updated with new filter settings (settings only, tiles unchanged)");
+              }
             }
-            (await s(this, ce, me).call(this), p("Template color filter settings updated successfully"));
+            (await s(this, ce, me).call(this),
+              p(`Template color filter settings updated (${targets.length} template(s))`));
           } catch (e) {
             throw (
               console.error("Error updating template color filter settings:", e),
@@ -3284,11 +3316,14 @@
         ot(e = 0) {
           return this.F && this.F[e] ? this.F[e].Re() : [];
         }
-        rt(e = 0, n = !0) {
-          p("[Enhanced Pixel Analysis] Starting calculation for template index:", e);
+        rt(e = 0, n = !0, nmTplKeyArg = null) {
+          p("[Enhanced Pixel Analysis] Starting calculation for template index:", e, "per-template:", nmTplKeyArg);
           let t = !1,
             r = new Set();
-          if (this.fn && 1 === this.bn && 1 === this.gn.size) {
+          if (nmTplKeyArg) {
+            /* 颜色过滤面板/紧凑列表要的是“当前模板”的统计：只累计该模板自己的像素。 */
+            ((t = !0), (r = new Set([nmTplKeyArg])), p("[Enhanced Pixel Analysis] Per-template stats:", nmTplKeyArg));
+          } else if (this.fn && 1 === this.bn && 1 === this.gn.size) {
             ((t = !0),
               (r = new Set(this.gn)),
               p("[Smart Detection] Using smart detection - showing progress for actively displayed template only"));
@@ -3361,12 +3396,19 @@
                   const t = e.split(",");
                   if (!nmTileKeys.has(`${parseInt(t[0])},${parseInt(t[1])}`)) continue;
                 }
-                (d++, (i += n.Ln || 0), (s += n.required || 0), (l += n._n || 0));
-                for (const [e, t] of Object.entries(n.Fn || {}))
-                  (r[e] || (r[e] = { Ln: 0, required: 0, _n: 0 }),
-                    (r[e].Ln += t.Ln || 0),
-                    (r[e].required += t.required || 0),
-                    (r[e]._n += t._n || 0));
+                /* 按模板取数：面板统计只累计选中模板在这块瓦片里的像素。 */
+                const nmTplEntry = nmTplKeyArg ? (n.Tpl && n.Tpl[nmTplKeyArg]) || null : null;
+                if (nmTplKeyArg && !nmTplEntry) continue;
+                d++;
+                if (nmTplKeyArg)
+                  for (const v of Object.values(nmTplEntry))
+                    ((i += v.Ln || 0), (s += v.required || 0), (l += v._n || 0));
+                else (i += n.Ln || 0), (s += n.required || 0), (l += n._n || 0);
+                for (const [c2, t2] of Object.entries(nmTplKeyArg ? nmTplEntry : n.Fn || {}))
+                  (r[c2] || (r[c2] = { Ln: 0, required: 0, _n: 0 }),
+                    (r[c2].Ln += t2.Ln || 0),
+                    (r[c2].required += t2.required || 0),
+                    (r[c2]._n += t2._n || 0));
               }
               const c = {},
                 m = new Set([...Object.keys(t), ...Object.keys(r)]);
@@ -3378,7 +3420,7 @@
                   i = this.wn ? o + a : o,
                   s = Math.max(0, n - o - a),
                   l = Math.min(100, n > 0 ? Math.round((i / n) * 100) : 0);
-                c[e] = { st: n, Ln: i, lt: s, ct: l, dt: s };
+                c[e] = { st: n, Ln: i, lt: s, ct: l, dt: s, _n: a };
               }
               return (
                 p(
@@ -5313,7 +5355,7 @@
                     S.style.cssText = "\n      display: flex;\n      gap: 8px;\n      flex-wrap: wrap;\n    ";
                     const $ = document.createElement("button");
                     (($.innerHTML =
-                      '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-download"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>'),
+                      '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>'),
                       ($.title = __nekoT("导出此模板为 JSON")),
                       $.setAttribute("data-nm-action", "export"),
                       ($.style.cssText =
@@ -5579,7 +5621,7 @@
         .Z()
         .ge({ id: ye.W, placeholder: __nekoT("状态: 待机...\n版本: {0}", [ge]), readOnly: !0 })
         .Z()
-        .ne({ id: "nm-5", style: "position: relative; padding-bottom: 0px;" })
+        .ne({ id: "nm-5", style: "position: relative;" })
         .ne({ style: "display: flex; gap: 6px; align-items: center;" })
         .ce(
           {
@@ -5846,6 +5888,7 @@
         }
       }
     })(),
+    applyOverlayVisibility(),
     U(we),
     setTimeout(() => {
       Xe();
@@ -6219,7 +6262,7 @@
         if (!r) return void console.warn(`🎹 [X-Mode] Unknown color ID: ${t}`);
         if ("color-0" === t) return void (void 0 !== ye && ye.ze && ye.ze(__nekoT("🎹 X 模式:无法增强透明颜色")));
         p(`🎹 [X-Mode] Processing color: ${t} -> RGB(${r.join(", ")})`);
-        const o = we.F?.[0];
+        const o = nmFilterTemplate();
         if (o)
           try {
             (o.enhancedColors.clear(),
@@ -6263,7 +6306,7 @@
     const e = document.createElement("style");
     ((e.id = "nm-tune"),
       (e.textContent =
-        "\n    #nm-s > div {\n      justify-content: flex-start !important;\n    }\n    #nm-s > div > p,\n    #nm-s > div > span,\n    #nm-s > div > div:last-child {\n      text-align: left !important;\n    }\n    #nm-M > div svg {\n      width: 24px !important;\n      height: 24px !important;\n    }\n    #nm-1 > div:first-child > button,\n    #nm-I,\n    #nm-J,\n    #nm-l,\n    #nm-i,\n    #nm-E,\n    #nm-11,\n    #nm-q,\n    #nm-L,\n    #nm-6 {\n      min-height: 40px !important;\n    }\n    /* ===== 折叠态：插件图标 + 颜色过滤 + 展开按钮，一行横向排布 ===== */\n    #nm--.nm-collapsed {\n      width: auto !important;\n      max-width: none !important;\n      min-width: 0 !important;\n      height: auto !important;\n      padding: 4px !important;\n    }\n    #nm--.nm-collapsed > *:not(.nm-hdr) {\n      display: none !important;\n    }\n    #nm--.nm-collapsed .nm-hdr {\n      display: flex !important;\n      align-items: center;\n      justify-content: center;\n      gap: 6px;\n      padding: 6px 8px !important;\n      border-bottom: none !important;\n      position: static !important;\n    }\n    #nm--.nm-collapsed .nm-version {\n      display: none !important;\n    }\n    #nm--.nm-collapsed .nm-toggle {\n      display: inline-flex !important;\n    }\n    #nm--.nm-collapsed .nm-toggle svg {\n      transform: rotate(180deg);\n    }\n    #nm--.nm-collapsed #nm-i,\n    #nm--.nm-collapsed > #nm-i {\n      position: static !important;\n      left: auto !important;\n      top: auto !important;\n      transform: none !important;\n      width: 34px !important;\n      height: 34px !important;\n      min-width: 0 !important;\n      min-height: 0 !important;\n      margin: 0 !important;\n      padding: 0 !important;\n      gap: 0 !important;\n      display: inline-flex !important;\n      align-items: center;\n      justify-content: center;\n      border-radius: 8px !important;\n      z-index: auto !important;\n      flex: 0 0 auto;\n    }\n    #nm--.nm-collapsed #nm-i svg {\n      width: 16px !important;\n      height: 16px !important;\n      margin: 0 !important;\n    }\n    #nm-g {\n      z-index: 30;\n    }\n    #nm-g > button {\n      width: 44px !important;\n      height: 44px !important;\n      min-width: 44px !important;\n      display: inline-flex !important;\n      align-items: center;\n      justify-content: center;\n      font-size: 18px !important;\n      line-height: 1 !important;\n      border-radius: 12px !important;\n      border: 1px solid var(--neko-border) !important;\n      background: var(--neko-card) !important;\n      color: var(--neko-text) !important;\n      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);\n      cursor: pointer;\n      transition: all 0.15s ease;\n    }\n    #nm-g > button:hover {\n      background: var(--neko-card-hover) !important;\n      transform: translateY(-1px);\n    }\n  "),
+        "\n    #nm-s > div {\n      justify-content: flex-start !important;\n    }\n    #nm-s > div > p,\n    #nm-s > div > span,\n    #nm-s > div > div:last-child {\n      text-align: left !important;\n    }\n    #nm-M > div svg {\n      width: 24px !important;\n      height: 24px !important;\n    }\n    #nm-1 > div:first-child > button, #nm-template-actions > div > button,\n    #nm-I,\n    #nm-J,\n    #nm-l,\n    #nm-i,\n    #nm-E,\n    #nm-11,\n    #nm-q,\n    #nm-L,\n    #nm-6 {\n      min-height: 40px !important;\n    }\n    /* ===== 折叠态：插件图标 + 颜色过滤 + 展开按钮，一行横向排布 ===== */\n    #nm--.nm-collapsed {\n      width: auto !important;\n      max-width: none !important;\n      min-width: 0 !important;\n      height: auto !important;\n      padding: 4px !important;\n    }\n    #nm--.nm-collapsed > *:not(.nm-hdr) {\n      display: none !important;\n    }\n    #nm--.nm-collapsed .nm-hdr {\n      display: flex !important;\n      align-items: center;\n      justify-content: center;\n      gap: 6px;\n      padding: 6px 8px !important;\n      border-bottom: none !important;\n      position: static !important;\n    }\n    #nm--.nm-collapsed .nm-version {\n      display: none !important;\n    }\n    #nm--.nm-collapsed .nm-toggle {\n      display: inline-flex !important;\n    }\n    #nm--.nm-collapsed .nm-toggle svg {\n      transform: rotate(180deg);\n    }\n    #nm--.nm-collapsed #nm-i,\n    #nm--.nm-collapsed > #nm-i {\n      position: static !important;\n      left: auto !important;\n      top: auto !important;\n      transform: none !important;\n      width: 34px !important;\n      height: 34px !important;\n      min-width: 0 !important;\n      min-height: 0 !important;\n      margin: 0 !important;\n      padding: 0 !important;\n      gap: 0 !important;\n      display: inline-flex !important;\n      align-items: center;\n      justify-content: center;\n      border-radius: 8px !important;\n      z-index: auto !important;\n      flex: 0 0 auto;\n    }\n    #nm--.nm-collapsed #nm-i svg {\n      width: 16px !important;\n      height: 16px !important;\n      margin: 0 !important;\n    }\n    #nm-g {\n      z-index: 30;\n    }\n    #nm-g > button {\n      width: 44px !important;\n      height: 44px !important;\n      min-width: 44px !important;\n      display: inline-flex !important;\n      align-items: center;\n      justify-content: center;\n      font-size: 18px !important;\n      line-height: 1 !important;\n      border-radius: 12px !important;\n      border: 1px solid var(--neko-border) !important;\n      background: var(--neko-card) !important;\n      color: var(--neko-text) !important;\n      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);\n      cursor: pointer;\n      transition: all 0.15s ease;\n    }\n    #nm-g > button:hover {\n      background: var(--neko-card-hover) !important;\n      transform: translateY(-1px);\n    }\n  "),
       document.head.appendChild(e));
   }
   function Me(e, n, t, r = null) {
@@ -6355,8 +6398,77 @@
     if (o > 0) return __nekoT("{0}分{1}秒", [o, a]);
     return __nekoT("{0}秒", [a]);
   }
+  /* nm-filter-template:start */
+  /* 颜色过滤的“当前模板”选择状态：只存稳定 key（与 nn.templates 的键一致），不放模板 JSON。 */
+  const NM_FILTER_TPL_KEY = "nmcf-filter-template";
+  /* 面板重建令牌：快速切换选择器/批量操作时，丢弃过期的异步构建结果，避免出现两个 #nm-h。 */
+  let nmcfBuildToken = 0;
+
+  function nmTemplateKey(tpl) {
+    return tpl ? `${tpl.C} ${tpl.Ne}` : "";
+  }
+
+  /** 已启用模板，按 C 升序（与 D() 的排序一致）；禁用模板不参与渲染，也不列进选择器。 */
+  function nmFilterTemplateList() {
+    return ((we && we.F) || [])
+      .filter((tpl) => we.On(nmTemplateKey(tpl)))
+      .slice()
+      .sort((a, b) => (a.C || 0) - (b.C || 0));
+  }
+
+  function nmReadFilterTemplateKey() {
+    try {
+      return localStorage.getItem(NM_FILTER_TPL_KEY) || "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  /** 当前过滤模板：保存值 → 智能检测单模板 → 第一个启用模板。不写回 localStorage。 */
+  function nmFilterTemplate() {
+    const list = nmFilterTemplateList();
+    if (0 === list.length) return null;
+
+    const savedKey = nmReadFilterTemplateKey();
+    const saved = savedKey && list.find((tpl) => nmTemplateKey(tpl) === savedKey);
+    if (saved) return saved;
+
+    if (we && we.fn && we.gn && 1 === we.gn.size) {
+      const only = Array.from(we.gn)[0];
+      const smart = list.find((tpl) => nmTemplateKey(tpl) === only);
+      if (smart) return smart;
+    }
+
+    return list[0];
+  }
+
+  function nmSetFilterTemplate(tpl) {
+    try {
+      if (tpl) localStorage.setItem(NM_FILTER_TPL_KEY, nmTemplateKey(tpl));
+      else localStorage.removeItem(NM_FILTER_TPL_KEY);
+    } catch (e) {}
+  }
+
+  /** 确保 Vn 已构建（模板位图里出现过的颜色），返回 { "r,g,b": {count, enabled} } 或 null。 */
+  function nmEnsureTemplatePalette(tpl) {
+    if (!tpl) return null;
+    if (!tpl.Vn || 0 === Object.keys(tpl.Vn).length) {
+      try {
+        tpl.Vn = we.it(tpl);
+      } catch (e) {
+        console.warn("[Filter Template] Failed to build palette for", tpl.displayName, e);
+        return null;
+      }
+    }
+    return tpl.Vn || null;
+  }
+  /* nm-filter-template:end */
+
   function Ie() {
     if (!we.F || 0 === we.F.length) return void ye.Te(__nekoT("没有可用于颜色过滤的模板!"));
+    const Q = nmFilterTemplate();
+    if (!Q) return void ye.Te(__nekoT("没有可用于颜色过滤的模板!"));
+    const nmcfToken = ++nmcfBuildToken;
     const e = document.getElementById("nm-h");
     (e && e.remove(), p("[Color Filter] Starting color filter overlay build..."));
     const n = Ue();
@@ -6364,12 +6476,15 @@
       Promise.resolve()
         .then(() => (f(), l))
         .then((e) => {
+          if (nmcfToken !== nmcfBuildToken) return;
           const t = e.l;
           p("[Color Filter] Calculating pixel statistics...");
-          const r = we.rt(0, !0);
+          /* 只算选中模板自己的像素：卡片数字/进度概览不再混入其他模板。 */
+          const r = we.rt(0, !0, nmTemplateKey(Q));
           p("[Color Filter] Pixel statistics received:", r);
           try {
-            Ae(r);
+            /* 主面板调色板左侧的剩余数徽标仍按全部启用模板统计。 */
+            Ae(nmCachedProgressStats());
           } catch (e) {
             console.warn("Failed to update palette left badges:", e);
           }
@@ -6378,38 +6493,9 @@
             i = 0,
             s = 0;
           const l = JSON.parse(localStorage.getItem("nmcf-excluded-colors") || "[]");
-          if (we.mn && we.mn.size > 0) {
-            const e = new Set();
-            if (we.F)
-              for (const n of we.F) {
-                const t = `${n.C} ${n.Ne}`;
-                we.On(t) && e.add(t);
-              }
-            for (const [n, t] of we.mn.entries()) {
-              let r = !0;
-              if (e.size > 0) {
-                r = !1;
-                const [t, o] = n.split(",").map((e) => parseInt(e));
-                for (const n of we.F) {
-                  const a = `${n.C} ${n.Ne}`;
-                  if (e.has(a)) {
-                    if (n.Oe)
-                      for (const e of Object.keys(n.Oe)) {
-                        const [n, a] = e.split(",").map((e) => parseInt(e));
-                        if (n === t && a === o) {
-                          r = !0;
-                          break;
-                        }
-                      }
-                    if (r) break;
-                  }
-                }
-              }
-              if (r && t.Fn) for (const [e, n] of Object.entries(t.Fn)) l.includes(e) || (s += n._n || 0);
-            }
+          for (const [e, n] of Object.entries(r)) {
+            l.includes(e) || ((o += n.st || 0), (a += n.Ln || 0), (i += n.lt || 0), (s += n._n || 0));
           }
-          for (const [e, n] of Object.entries(r))
-            l.includes(e) || ((o += n.st || 0), (a += n.Ln || 0), (i += n.lt || 0));
           let d, c, m;
           if (we.kt())
             if (((c = a), (m = o), m > 0))
@@ -6430,7 +6516,7 @@
             const e = document.createElement("style");
             ((e.id = "nmcf-styles"),
               (e.textContent =
-                "\n        :root { \n          --neko-slate-50: #f8fafc; --neko-slate-100: #f1f5f9; --neko-slate-200: #e2e8f0; --neko-slate-300: #cbd5e1; \n          --neko-slate-400: #94a3b8; --neko-slate-500: #64748b; --neko-slate-600: #475569; --neko-slate-700: #334155; \n          --neko-slate-750: #293548; --neko-slate-800: #1e293b; --neko-slate-900: #0f172a; --neko-slate-950: #020617;\n          --neko-blue-400: #60a5fa; --neko-blue-500: #3b82f6; --neko-blue-600: #2563eb; --neko-blue-700: #1d4ed8;\n          --neko-emerald-400: #34d399; --neko-emerald-500: #10b981; --neko-emerald-600: #059669; --neko-emerald-700: #047857;\n          --neko-cf-bg: var(--neko-slate-900); --neko-cf-card: var(--neko-slate-800); --neko-cf-border: var(--neko-slate-700); \n          --neko-cf-muted: var(--neko-slate-400); --neko-cf-text: var(--neko-slate-100); --neko-cf-text-muted: var(--neko-slate-300);\n        }\n        .nmcf-overlay { \n          width: min(94vw, 670px); max-height: 88vh; background: var(--neko-cf-bg); color: var(--neko-cf-text); \n          border-radius: 20px; border: 1px solid var(--neko-cf-border); \n          box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.05); \n          display: flex; flex-direction: column; overflow: hidden; \n          font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; \n          backdrop-filter: blur(16px); position: relative;\n        }\n        .nmcf-overlay::before {\n          content: ''; position: absolute; inset: 0; border-radius: 20px; \n          background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(16, 185, 129, 0.05)); \n          pointer-events: none;\n        }\n        .nmcf-header { \n          display: flex; flex-direction: column; padding: 16px 20px 12px 20px; \n          border-bottom: 1px solid var(--neko-cf-border); \n          background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750)); \n          position: relative; z-index: 1;\n        }\n        .nmcf-content { padding: 20px; overflow: auto; position: relative; z-index: 1; }\n        .nmcf-footer { \n          display: flex; gap: 12px; justify-content: center; align-items: center; padding: 16px 20px; \n          border-top: 1px solid var(--neko-cf-border); \n          background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750)); \n          position: relative; z-index: 1;\n        }\n        .nmcf-btn { \n          display: inline-flex; align-items: center; justify-content: center; height: 40px; \n          padding: 0 18px; min-width: 120px; border-radius: 12px; border: 1px solid var(--neko-cf-border); \n          font-size: 0.9em; font-weight: 600; white-space: nowrap; cursor: pointer; \n          transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden;\n          background: var(--neko-slate-700); color: var(--neko-cf-text);\n        }\n        .nmcf-btn::before {\n          content: ''; position: absolute; inset: 0; border-radius: 12px; \n          background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05)); \n          opacity: 0; transition: opacity 0.2s ease;\n        }\n        .nmcf-btn:hover::before { opacity: 1; }\n        .nmcf-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }\n        .nmcf-btn.success { \n          background: linear-gradient(135deg, var(--neko-emerald-500), var(--neko-emerald-600)); \n          color: white; border-color: var(--neko-emerald-600);\n        }\n        .nmcf-btn.success:hover { \n          background: linear-gradient(135deg, var(--neko-emerald-600), var(--neko-emerald-700)); \n          box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);\n        }\n        .nmcf-btn.primary { \n          background: linear-gradient(135deg, var(--neko-blue-500), var(--neko-blue-600)); \n          color: white; border-color: var(--neko-blue-600);\n        }\n        .nmcf-btn.primary:hover { \n          background: linear-gradient(135deg, var(--neko-blue-600), var(--neko-blue-700)); \n          box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);\n        }\n        .nmcf-input { \n          width: 100%; height: 44px; padding: 12px 16px; border-radius: 12px; \n          border: 1px solid var(--neko-cf-border); background: var(--neko-slate-800); color: var(--neko-cf-text); \n          outline: none; font-size: 0.95em; transition: all 0.2s ease;\n        }\n        .nmcf-input:focus { \n          border-color: var(--neko-blue-500); \n          box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2), 0 4px 12px rgba(59, 130, 246, 0.15); \n        }\n        @media (max-width: 520px) { .nmcf-btn { min-width: 100px; height: 36px; font-size: 0.85em; } }\n        \n        /* View toggle guards - prevent grid/list overlap */\n        .nmcf-view-container .nmcf-grid { display: grid; }\n        .nmcf-view-container .nmcf-list { display: none; }\n        .nmcf-view-container.list-mode .nmcf-grid { display: none !important; }\n        .nmcf-view-container.list-mode .nmcf-list { display: flex !important; }\n        \n        /* Mobile Mode will be applied dynamically via applyMobileModeToColorFilter() */\n      "),
+                "\n        :root { \n          --neko-slate-50: #f8fafc; --neko-slate-100: #f1f5f9; --neko-slate-200: #e2e8f0; --neko-slate-300: #cbd5e1; \n          --neko-slate-400: #94a3b8; --neko-slate-500: #64748b; --neko-slate-600: #475569; --neko-slate-700: #334155; \n          --neko-slate-750: #293548; --neko-slate-800: #1e293b; --neko-slate-900: #0f172a; --neko-slate-950: #020617;\n          --neko-blue-400: #60a5fa; --neko-blue-500: #3b82f6; --neko-blue-600: #2563eb; --neko-blue-700: #1d4ed8;\n          --neko-emerald-400: #34d399; --neko-emerald-500: #10b981; --neko-emerald-600: #059669; --neko-emerald-700: #047857;\n          --neko-cf-bg: var(--neko-slate-900); --neko-cf-card: var(--neko-slate-800); --neko-cf-border: var(--neko-slate-700); \n          --neko-cf-muted: var(--neko-slate-400); --neko-cf-text: var(--neko-slate-100); --neko-cf-text-muted: var(--neko-slate-300);\n        }\n        .nmcf-overlay { \n          width: min(94vw, 1810px); max-height: 92vh; background: var(--neko-cf-bg); color: var(--neko-cf-text); \n          border-radius: 20px; border: 1px solid var(--neko-cf-border); \n          box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.05); \n          display: flex; flex-direction: column; overflow: hidden; \n          font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; \n          backdrop-filter: blur(16px); position: relative;\n        }\n        .nmcf-overlay::before {\n          content: ''; position: absolute; inset: 0; border-radius: 20px; \n          background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(16, 185, 129, 0.05)); \n          pointer-events: none;\n        }\n        .nmcf-header { \n          display: flex; flex-direction: column; padding: 16px 20px 12px 20px; \n          border-bottom: 1px solid var(--neko-cf-border); \n          background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750)); \n          position: relative; z-index: 1;\n        }\n        .nmcf-content { padding: 20px; overflow: auto; position: relative; z-index: 1; }\n        .nmcf-footer { \n          display: flex; gap: 12px; justify-content: center; align-items: center; padding: 16px 20px; \n          border-top: 1px solid var(--neko-cf-border); \n          background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750)); \n          position: relative; z-index: 1;\n        }\n        .nmcf-btn { \n          display: inline-flex; align-items: center; justify-content: center; height: 40px; \n          padding: 0 18px; min-width: 120px; border-radius: 12px; border: 1px solid var(--neko-cf-border); \n          font-size: 0.9em; font-weight: 600; white-space: nowrap; cursor: pointer; \n          transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden;\n          background: var(--neko-slate-700); color: var(--neko-cf-text);\n        }\n        .nmcf-btn::before {\n          content: ''; position: absolute; inset: 0; border-radius: 12px; \n          background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05)); \n          opacity: 0; transition: opacity 0.2s ease;\n        }\n        .nmcf-btn:hover::before { opacity: 1; }\n        .nmcf-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }\n        .nmcf-btn.success { \n          background: linear-gradient(135deg, var(--neko-emerald-500), var(--neko-emerald-600)); \n          color: white; border-color: var(--neko-emerald-600);\n        }\n        .nmcf-btn.success:hover { \n          background: linear-gradient(135deg, var(--neko-emerald-600), var(--neko-emerald-700)); \n          box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);\n        }\n        .nmcf-btn.primary { \n          background: linear-gradient(135deg, var(--neko-blue-500), var(--neko-blue-600)); \n          color: white; border-color: var(--neko-blue-600);\n        }\n        .nmcf-btn.primary:hover { \n          background: linear-gradient(135deg, var(--neko-blue-600), var(--neko-blue-700)); \n          box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);\n        }\n        .nmcf-input { \n          width: 100%; height: 44px; padding: 12px 16px; border-radius: 12px; \n          border: 1px solid var(--neko-cf-border); background: var(--neko-slate-800); color: var(--neko-cf-text); \n          outline: none; font-size: 0.95em; transition: all 0.2s ease;\n        }\n        .nmcf-input:focus { \n          border-color: var(--neko-blue-500); \n          box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2), 0 4px 12px rgba(59, 130, 246, 0.15); \n        }\n        @media (max-width: 520px) { .nmcf-btn { min-width: 100px; height: 36px; font-size: 0.85em; } }\n        \n        /* View toggle guards - prevent grid/list overlap */\n        .nmcf-view-container .nmcf-grid { display: grid; }\n        .nmcf-view-container .nmcf-list { display: none; }\n        .nmcf-view-container.list-mode .nmcf-grid { display: none !important; }\n        .nmcf-view-container.list-mode .nmcf-list { display: flex !important; }\n        \n        /* Mobile Mode will be applied dynamically via applyMobileModeToColorFilter() */\n      "),
               document.head.appendChild(e));
           }
           if (!localStorage.getItem("nmcf-excluded-colors-pending")) {
@@ -6593,49 +6679,48 @@
             b.appendChild(v),
             h.appendChild(g),
             h.appendChild(b));
+          let nmcfWrongNoteEl = null,
+            nmcfWrongTotal = 0;
           const E = document.createElement("div");
           ((E.style.cssText =
             "\n      background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750));\n      border: 1px solid var(--neko-cf-border);\n      border-radius: 16px;\n      padding: 20px;\n      margin-bottom: 24px;\n      color: var(--neko-cf-text);\n      text-align: center;\n      position: relative;\n      overflow: hidden;\n    "),
-            (E.innerHTML = __nekoT("\n      <div style=\"\n        position: absolute; inset: 0; \n        background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.1), transparent 50%),\n                    radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.08), transparent 50%);\n        pointer-events: none;\n      \"></div>\n      <div style=\"position: relative; z-index: 1;\">\n        <div style=\"\n          font-size: 1.2em; font-weight: 700; margin-bottom: 12px; \n          color: var(--neko-cf-text);\n        \">\n          <span style=\"margin-right: 8px;display:inline-flex;align-items:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 20v-8\"/><path d=\"M11 20V5\"/><path d=\"M17 20v-6\"/><path d=\"M2 20h20\"/></svg></span>\n          <span style=\"\n            background: linear-gradient(135deg, var(--neko-blue-400), var(--neko-emerald-400));\n            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;\n          \">{0}</span>\n        </div>\n        <div style=\"font-size: 0.95em; color: var(--neko-cf-text-muted); margin-bottom: 16px; line-height: 1.5;\">\n          {1}\n          {2}\n        </div>\n        <div style=\"\n          width: 100%; height: 12px; background: var(--neko-slate-700); \n          border-radius: 8px; overflow: hidden; position: relative;\n          box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);\n        \">\n          <div style=\"\n            width: {3}%; height: 100%; \n            background: linear-gradient(90deg, var(--neko-blue-500), var(--neko-emerald-500)); \n            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);\n            position: relative;\n          \">\n            <div style=\"\n              position: absolute; inset: 0; \n              background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);\n              animation: shimmer 2s infinite;\n            \"></div>\n          </div>\n        </div>\n        <div style=\"\n          display: flex; align-items: center; justify-content: center; flex-wrap: wrap;\n          gap: 8px; row-gap: 4px; margin-top: 12px;\n          font-size: 0.8em; color: var(--neko-cf-text-muted); font-weight: 600;\n          letter-spacing: -0.01em;\n        \">\n          <span style=\"white-space: nowrap;\">剩余 {4} 像素</span>\n          <span aria-hidden=\"true\" style=\"width: 1px; height: 12px; background: currentColor; opacity: 0.35;\"></span>\n          <span style=\"white-space: nowrap;\">距完成还需 {5}</span>\n        </div>\n      </div>\n      <style>\n        @keyframes shimmer {\n          0% { transform: translateX(-100%); }\n          100% { transform: translateX(100%); }\n        }\n      </style>\n    ", [o > 0 ? __nekoT("模板进度： ") + d + "%" : __nekoT("模板进度：统计中…"), o > 0 ? c.toLocaleString() + " / " + m.toLocaleString() + __nekoT(" 像素已绘制") : __nekoT("正在加载瓦片统计，请轻微平移地图"), we.kt() && s > 0 ? __nekoT(" （包含 {0} 个错误）", [s.toLocaleString()]) : "", o > 0 ? d : 0, o > 0 ? i.toLocaleString() : "—", o > 0 ? formatDuration(i * SECONDS_PER_PIXEL) : "—"])));
-          const T = document.createElement("div");
-          ((T.style.cssText =
-            "\n      display: flex;\n      align-items: center;\n      gap: 12px;\n      padding: 12px 16px;\n      background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750));\n      border-radius: 12px;\n      border: 1px solid var(--neko-cf-border);\n      margin-bottom: 24px;\n      transition: all 0.2s ease;\n      cursor: pointer;\n    "),
-            (T.onmouseover = () => {
-              ((T.style.background = "linear-gradient(135deg, var(--neko-slate-750), var(--neko-slate-700))"),
-                (T.style.transform = "translateY(-1px)"));
-            }),
-            (T.onmouseout = () => {
-              ((T.style.background = "linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750))"),
-                (T.style.transform = ""));
-            }));
+            (E.innerHTML = __nekoT("\n      <div style=\"\n        position: absolute; inset: 0; \n        background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.1), transparent 50%),\n                    radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.08), transparent 50%);\n        pointer-events: none;\n      \"></div>\n      <div style=\"position: relative; z-index: 1;\">\n        <div style=\"\n          font-size: 1.2em; font-weight: 700; margin-bottom: 12px; \n          color: var(--neko-cf-text);\n        \">\n          <span style=\"margin-right: 8px;display:inline-flex;align-items:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 20v-8\"/><path d=\"M11 20V5\"/><path d=\"M17 20v-6\"/><path d=\"M2 20h20\"/></svg></span>\n          <span style=\"\n            background: linear-gradient(135deg, var(--neko-blue-400), var(--neko-emerald-400));\n            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;\n          \">{0}</span>\n        </div>\n        <div style=\"font-size: 0.95em; color: var(--neko-cf-text-muted); margin-bottom: 16px; line-height: 1.5;\">\n          {1}\n          <span class=\"nmcf-wrong-note\">{2}</span>\n        </div>\n        <div style=\"\n          width: 100%; height: 12px; background: var(--neko-slate-700); \n          border-radius: 8px; overflow: hidden; position: relative;\n          box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);\n        \">\n          <div style=\"\n            width: {3}%; height: 100%; \n            background: linear-gradient(90deg, var(--neko-blue-500), var(--neko-emerald-500)); \n            transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);\n            position: relative;\n          \">\n            <div style=\"\n              position: absolute; inset: 0; \n              background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);\n              animation: shimmer 2s infinite;\n            \"></div>\n          </div>\n        </div>\n        <div style=\"\n          display: flex; align-items: center; justify-content: center; flex-wrap: wrap;\n          gap: 8px; row-gap: 4px; margin-top: 12px;\n          font-size: 0.8em; color: var(--neko-cf-text-muted); font-weight: 600;\n          letter-spacing: -0.01em;\n        \">\n          <span style=\"white-space: nowrap;\">剩余 {4} 像素</span>\n          <span class=\"nmcf-stat-sep\" aria-hidden=\"true\" style=\"display: inline-block; flex: 0 0 auto; width: 1px; height: 12px; background: currentColor; opacity: 0.35; border-radius: 1px;\"></span>\n          <span style=\"white-space: nowrap;\">距完成还需 {5}</span>\n        </div>\n      </div>\n      <style>\n        @keyframes shimmer {\n          0% { transform: translateX(-100%); }\n          100% { transform: translateX(100%); }\n        }\n      </style>\n    ", [o > 0 ? __nekoT("模板进度： ") + d + "%" : __nekoT("模板进度：统计中…"), o > 0 ? c.toLocaleString() + " / " + m.toLocaleString() + __nekoT(" 像素已绘制") : __nekoT("正在加载瓦片统计，请轻微平移地图"), we.kt() && s > 0 ? __nekoT(" （包含 {0} 个错误）", [s.toLocaleString()]) : "", o > 0 ? d : 0, o > 0 ? i.toLocaleString() : "—", o > 0 ? formatDuration(i * SECONDS_PER_PIXEL) : "—"])));
+          ((nmcfWrongTotal = s), (nmcfWrongNoteEl = E.querySelector(".nmcf-wrong-note")));
+          const T = document.createElement("label");
+          T.className = "nmcf-switch-row";
+          const Ttext = document.createElement("span");
+          (Ttext.className = "nmcf-switch-label"), (Ttext.textContent = __nekoT("进度包含错误颜色像素"));
           const M = document.createElement("input");
-          ((M.type = "checkbox"),
-            (M.id = "nm-7"),
-            (M.checked = we.kt()),
-            (M.style.cssText =
-              "\n      width: 18px;\n      height: 18px;\n      cursor: pointer;\n      accent-color: var(--neko-blue-500);\n      border-radius: 4px;\n    "));
-          const I = document.createElement("label");
-          ((I.htmlFor = "nm-7"),
-            (I.textContent = __nekoT("进度包含错误颜色像素")),
-            (I.style.cssText =
-              "\n      color: var(--neko-cf-text);\n      font-size: 0.95em;\n      font-weight: 500;\n      cursor: pointer;\n      user-select: none;\n      flex: 1;\n      letter-spacing: -0.01em;\n    "),
+          ((M.type = "checkbox"), (M.id = "nm-7"), (M.checked = we.kt()));
+          const Tswitch = document.createElement("span"),
+            Ttrack = document.createElement("span"),
+            Tthumb = document.createElement("span");
+          (Tswitch.className = "nmcf-switch"),
+            (Ttrack.className = "nmcf-switch-track"),
+            (Tthumb.className = "nmcf-switch-thumb"),
+            Ttrack.appendChild(Tthumb),
+            Tswitch.appendChild(M),
+            Tswitch.appendChild(Ttrack),
             M.addEventListener("change", async () => {
               const e = M.checked;
-              (await we.yt(e), ye.ze(__nekoT("进度包含错误颜色已{0}!", [e ? __nekoT("启用") : __nekoT("禁用")])), Ie());
+              (await we.yt(e),
+                ye.ze(__nekoT("进度包含错误颜色已{0}!", [e ? __nekoT("启用") : __nekoT("禁用")])),
+                nmcfWrongNoteEl &&
+                  ((nmcfWrongNoteEl.textContent =
+                    e && nmcfWrongTotal > 0
+                      ? __nekoT(" （包含 {0} 个错误）", [nmcfWrongTotal.toLocaleString()])
+                      : ""),
+                  nmcfSyncListWrongNotes(e)));
             }),
-            T.appendChild(M),
-            T.appendChild(I));
-          const z = document.createElement("p");
-          ((z.textContent = __nekoT("仅显示已启用模板使用到的颜色；点击颜色可在模板中切换其可见性。")),
-            (z.style.cssText =
-              "\n      margin: 0 0 24px 0; \n      font-size: 0.95em; \n      color: var(--neko-cf-text-muted); \n      text-align: center; \n      font-weight: 500;\n      letter-spacing: -0.01em;\n      line-height: 1.4;\n    "));
+            T.appendChild(Ttext),
+            T.appendChild(Tswitch);
           const L = document.createElement("div");
           L.style.cssText = "\n      margin: 0 0 24px 0;\n      position: relative;\n    ";
           const F = document.createElement("input");
           ((F.className = "nmcf-input"),
             (F.type = "text"),
             (F.id = "nm-O"),
-            (F.placeholder = __nekoT("按名称或 RGB 搜索颜色（例如：“red”、“255,0,0”）……")),
+            (F.placeholder = __nekoT("按名称或 RGB 搜索颜色……")),
             (F.autocomplete = "off"),
             (F.spellcheck = !1),
             (F.style.cssText =
@@ -6701,14 +6786,22 @@
             }));
           const B = document.createElement("div");
           B.style.cssText =
-            "\n      margin-bottom: 20px;\n      display: flex;\n      align-items: center;\n      gap: 10px;\n    ";
+            "\n      margin-bottom: 20px;\n      display: flex;\n      flex-direction: column;\n      gap: 6px;\n    ";
           const j = document.createElement("label");
-          ((j.textContent = __nekoT("排序方式：")),
+          ((j.htmlFor = "nmcf-sort-select"),
+            (j.textContent = __nekoT("排序方式：")),
             (j.style.cssText =
-              "\n      color: var(--neko-text-muted);\n      font-size: 0.9em;\n      font-weight: 600;\n      min-width: 60px;\n    "));
+              "\n      color: var(--neko-md-on-surface-variant, var(--neko-text-muted));\n      font-size: 12px;\n      font-weight: 600;\n      letter-spacing: 0.1px;\n      white-space: nowrap;\n      flex: 0 0 auto;\n      min-width: 60px;\n    "));
+          const nmcfSortRow = document.createElement("div");
+          nmcfSortRow.style.cssText =
+            "\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      width: 100%;\n    ";
+          const nmcfSortWrap = document.createElement("div");
+          nmcfSortWrap.style.cssText =
+            "\n      position: relative;\n      display: flex;\n      align-items: center;\n      flex: 1;\n      min-width: 0;\n    ";
           const D = document.createElement("select");
-          ((D.style.cssText =
-            "\n      flex: 1;\n      padding: 7px 14px;\n      border: 1px solid var(--neko-border);\n      border-radius: 9px;\n      background: rgba(2, 6, 23, 0.55);\n      color: var(--neko-text);\n      font-size: 0.9em;\n      outline: none;\n      cursor: pointer;\n    "),
+          ((D.id = "nmcf-sort-select"),
+            (D.style.cssText =
+              "\n      width: 100%;\n      min-height: 38px;\n      padding: 8px 34px 8px 12px;\n      border: 1px solid var(--neko-md-outline, var(--neko-cf-border));\n      border-radius: 8px;\n      background: var(--neko-md-surface-container, rgba(2, 6, 23, 0.55));\n      color: var(--neko-md-on-surface, var(--neko-cf-text));\n      font-size: 13px;\n      font-weight: 500;\n      outline: none;\n      cursor: pointer;\n      appearance: none;\n      -webkit-appearance: none;\n      -moz-appearance: none;\n    "),
             [
               { value: "default", text: __nekoT("默认顺序") },
               { value: "premium", text: __nekoT("高级(缺失最多)") },
@@ -6727,20 +6820,29 @@
               const n = document.createElement("option");
               ((n.value = e.value),
                 (n.textContent = e.text),
-                (n.style.cssText = "\n        background: #0f172a;\n        color: var(--neko-text);\n      "),
+                (n.style.cssText =
+                  "\n        background: var(--neko-md-surface-container-high, #0f172a);\n        color: var(--neko-md-on-surface, var(--neko-cf-text));\n      "),
                 D.appendChild(n));
             }));
+          /* 原生下拉箭头在深色/浅色主题下都可能被站点样式隐藏，这里补一个受主题控制的自绘箭头 */
+          const nmcfSortChevron = document.createElement("span");
+          (nmcfSortChevron.setAttribute("aria-hidden", "true"),
+            (nmcfSortChevron.innerHTML =
+              '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'),
+            (nmcfSortChevron.style.cssText =
+              "\n      position: absolute;\n      right: 12px;\n      top: 50%;\n      transform: translateY(-50%);\n      display: flex;\n      align-items: center;\n      pointer-events: none;\n      color: var(--neko-md-on-surface-variant, var(--neko-cf-text-muted));\n      opacity: 0.85;\n    "));
           let _ = [],
             G = [];
-          (B.appendChild(j), B.appendChild(D));
+          (nmcfSortWrap.appendChild(D),
+            nmcfSortWrap.appendChild(nmcfSortChevron),
+            nmcfSortRow.appendChild(j),
+            nmcfSortRow.appendChild(nmcfSortWrap),
+            B.appendChild(nmcfSortRow));
           const H = document.createElement("div");
-          H.style.cssText = "\n      margin-bottom: 20px;\n    ";
-          const V = document.createElement("div");
-          ((V.textContent = __nekoT("增强：高亮显示像素。")),
-            (V.style.cssText =
-              "\n      background: rgba(59, 130, 246, 0.12);\n      color: var(--neko-text);\n      border: 1px solid rgba(59, 130, 246, 0.35);\n      padding: 6px 14px;\n      border-radius: 9px;\n      font-size: 0.9em;\n      font-weight: 600;\n      text-align: center;\n      margin-bottom: 10px;\n    "));
+          H.style.cssText =
+            "\n      margin-bottom: 20px;\n      display: flex;\n      flex-direction: column;\n      gap: 10px;\n    ";
           const P = document.createElement("div");
-          P.style.cssText = "\n      display: flex;\n      gap: 10px;\n      margin-bottom: 10px;\n    ";
+          P.style.cssText = "\n      display: flex;\n      gap: 10px;\n    ";
           const q = document.createElement("button");
           ((q.textContent = __nekoT("全部启用")),
             (q.style.cssText =
@@ -6755,34 +6857,68 @@
               "\n      background: linear-gradient(135deg, var(--neko-slate-500), var(--neko-slate-600));\n      color: var(--neko-text);\n      border: none;\n      padding: 6px 14px;\n      border-radius: 9px;\n      cursor: pointer;\n      width: 100%;\n      font-size: 0.9em;\n    "),
             P.appendChild(q),
             P.appendChild(J),
-            H.appendChild(V),
             H.appendChild(P),
             H.appendChild(R));
-          const Y = document.createElement("div");
-          Y.style.cssText =
-            "\n      display: flex;\n      align-items: center;\n      gap: 8px;\n      padding: 8px 14px;\n      background: var(--neko-card);\n      border-radius: 9px;\n      border: 1px solid var(--neko-border);\n      margin-top: 10px;\n    ";
+          const Y = document.createElement("label");
+          Y.className = "nmcf-switch-row";
+          const Ytext = document.createElement("span");
+          (Ytext.className = "nmcf-switch-label"), (Ytext.textContent = __nekoT("增强错误颜色（准星）"));
           const U = document.createElement("input");
-          ((U.type = "checkbox"),
-            (U.id = "nm-8"),
-            (U.checked = we.zt()),
-            (U.style.cssText =
-              "\n      width: 16px;\n      height: 16px;\n      cursor: pointer;\n      accent-color: var(--neko-accent);\n    "));
-          const W = document.createElement("label");
-          ((W.htmlFor = "nm-8"),
-            (W.textContent = __nekoT("增强错误颜色（准星）")),
-            (W.style.cssText =
-              "\n      color: var(--neko-text);\n      font-size: 0.9em;\n      cursor: pointer;\n      user-select: none;\n      flex: 1;\n    "),
+          ((U.type = "checkbox"), (U.id = "nm-8"), (U.checked = we.zt()));
+          const Yswitch = document.createElement("span"),
+            Ytrack = document.createElement("span"),
+            Ythumb = document.createElement("span");
+          (Yswitch.className = "nmcf-switch"),
+            (Ytrack.className = "nmcf-switch-track"),
+            (Ythumb.className = "nmcf-switch-thumb"),
+            Ytrack.appendChild(Ythumb),
+            Yswitch.appendChild(U),
+            Yswitch.appendChild(Ytrack),
             U.addEventListener("change", async () => {
               const e = U.checked;
               (await we.$t(e), ye.ze(__nekoT("错误颜色准星已{0}!", [e ? __nekoT("启用") : __nekoT("禁用")])), Fe());
             }),
-            Y.appendChild(U),
-            Y.appendChild(W),
-            H.appendChild(Y));
+            Y.appendChild(Ytext),
+            Y.appendChild(Yswitch),
+            H.insertBefore(Y, P);
+          /* 图例：说明卡片的三个交互（点击卡片 / 增强勾选 / 眼睛图标） */
+          const nmcfLegend = document.createElement("div");
+          nmcfLegend.style.cssText =
+            "\n      display: flex;\n      flex-direction: column;\n      gap: 4px;\n      padding: 10px 12px;\n      background: var(--neko-md-surface-container, rgba(15, 23, 42, 0.6));\n      border: 1px solid var(--neko-md-outline-variant, var(--neko-cf-border));\n      border-radius: 12px;\n      color: var(--neko-md-on-surface-variant, var(--neko-cf-text-muted));\n      font-size: 12px;\n      line-height: 1.5;\n      letter-spacing: -0.005em;\n    ";
+          [__nekoT("点击颜色切换可见性"), __nekoT("增强：高亮显示像素")].forEach((text) => {
+            const line = document.createElement("div");
+            (line.textContent = text, nmcfLegend.appendChild(line));
+          });
+          const nmcfLegendEyeRow = document.createElement("div"),
+            nmcfLegendEyeIcon = document.createElement("span");
+          (nmcfLegendEyeRow.style.cssText = "display: flex; align-items: center; gap: 6px;"),
+            (nmcfLegendEyeIcon.innerHTML =
+              '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>：'),
+            (nmcfLegendEyeIcon.style.cssText =
+              "display: inline-flex; align-items: center; flex: 0 0 auto; opacity: 0.9;");
+          const nmcfLegendEyeText = document.createElement("span");
+          (nmcfLegendEyeText.textContent = __nekoT("从进度计算中包含/排除"),
+            nmcfLegendEyeRow.appendChild(nmcfLegendEyeIcon),
+            nmcfLegendEyeRow.appendChild(nmcfLegendEyeText),
+            nmcfLegend.appendChild(nmcfLegendEyeRow));
+          /* 图例第 4 行：水滴图标说明「付费像素」（非免费颜色） */
+          const nmcfLegendDropRow = document.createElement("div"),
+            nmcfLegendDropIcon = document.createElement("span");
+          (nmcfLegendDropRow.style.cssText = "display: flex; align-items: center; gap: 6px;"),
+            (nmcfLegendDropIcon.innerHTML =
+              '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5S6.5 9.6 6.5 13.5a5.5 5.5 0 0 0 11 0C17.5 9.6 12 3.5 12 3.5z"/></svg>：'),
+            (nmcfLegendDropIcon.style.cssText =
+              "display: inline-flex; align-items: center; flex: 0 0 auto; opacity: 0.9;");
+          const nmcfLegendDropText = document.createElement("span");
+          (nmcfLegendDropText.textContent = __nekoT("付费像素"),
+            nmcfLegendDropRow.appendChild(nmcfLegendDropIcon),
+            nmcfLegendDropRow.appendChild(nmcfLegendDropText),
+            nmcfLegend.appendChild(nmcfLegendDropRow),
+            nmcfLegend.setAttribute("data-nmcf-legend", "1"));
           const Z = document.createElement("div");
           ((Z.className = "nmcf-grid"),
             (Z.style.cssText =
-              "\n      display: grid;\n      grid-template-columns: repeat(4, 1fr);\n      gap: 8px;\n      margin-bottom: 20px;\n      justify-content: center;\n    "));
+              "\n      display: grid;\n      grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));\n      gap: 4px;\n      margin-bottom: 20px;\n      justify-content: center;\n    "));
           const X = document.createElement("div");
           ((X.className = "nmcf-list"),
             (X.style.cssText =
@@ -6792,7 +6928,6 @@
             (K.style.cssText = "\n      position: relative;\n      width: 100%;\n    "),
             K.appendChild(Z),
             K.appendChild(X));
-          const Q = we.F[0];
           // 排除/待定颜色列表只读一次，供本轮所有卡片复用（旧实现每张卡解析两次 localStorage）。
           const nmExcludedList = readJSONArray("nmcf-excluded-colors"),
             nmPendingRaw = localStorage.getItem("nmcf-excluded-colors-pending") || null,
@@ -6802,29 +6937,21 @@
             const n = {};
             try {
               if (!we || !we.mn || 0 === we.mn.size) return n;
-              const t = new Set();
-              if (we.F)
-                for (const e of we.F) {
-                  const o = `${e.C} ${e.Ne}`;
-                  we.On(o) && t.add(o);
+              /* 只聚合当前过滤模板自己的错误像素，避免卡片上的 +N wrong 混入其他模板。 */
+              const nmSelKey = nmTemplateKey(Q);
+              const r = new Set();
+              if (Q && Q.Oe)
+                for (const k of Object.keys(Q.Oe)) {
+                  const p = String(k).split(",");
+                  r.add(`${parseInt(p[0])},${parseInt(p[1])}`);
                 }
-              let r = null;
-              if (t.size > 0) {
-                r = new Set();
-                for (const e of we.F)
-                  if (t.has(`${e.C} ${e.Ne}`) && e.Oe)
-                    for (const n of Object.keys(e.Oe)) {
-                      const o = String(n).split(",");
-                      r.add(`${parseInt(o[0])},${parseInt(o[1])}`);
-                    }
-              }
+              if (0 === r.size) return n;
               for (const [e, o] of we.mn.entries()) {
-                if (r) {
-                  const n = e.split(",");
-                  if (!r.has(`${parseInt(n[0])},${parseInt(n[1])}`)) continue;
-                }
-                if (!o || !o.Fn) continue;
-                for (const [e2, t2] of Object.entries(o.Fn)) {
+                const s = e.split(",");
+                if (!r.has(`${parseInt(s[0])},${parseInt(s[1])}`)) continue;
+                const t = (o && o.Tpl && o.Tpl[nmSelKey]) || null;
+                if (!t) continue;
+                for (const [e2, t2] of Object.entries(t)) {
                   const w = t2._n || 0;
                   w > 0 && (n[e2] = (n[e2] || 0) + w);
                 }
@@ -6834,11 +6961,101 @@
             }
             return n;
           })();
-          let ee = null;
+          let ee = new Set();
           const nmCardCtx = new Map();
+          /* ---- 颜色卡片状态同步：网格视图与列表视图共用同一套读写，避免引用到别的元素 ---- */
+          const nmEyeOnSvg =
+            '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+          const nmEyeOffSvg =
+            '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>';
+          const nmDisabledMaskCss =
+            "\n            position: absolute;\n            top: 0;\n            left: 0;\n            right: 0;\n            bottom: 0;\n            background: rgba(244, 67, 54, 0.3);\n            border-radius: 5px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-weight: bold;\n            font-size: 16px;\n          ";
+          const nmExcludedPending = () => {
+            const raw =
+              localStorage.getItem("nmcf-excluded-colors-pending") ??
+              localStorage.getItem("nmcf-excluded-colors");
+            try {
+              const list = JSON.parse(raw || "[]");
+              return Array.isArray(list) ? list : [];
+            } catch (e) {
+              return [];
+            }
+          };
+          const nmFindColorViews = (key) => ({
+            card: Z.querySelector(`.nmcf-card[data-color-rgb="${key}"]`),
+            item: X.querySelector(`.nmcf-list-item[data-color-rgb="${key}"]`),
+          });
+          const nmSyncExcludedEyes = (key) => {
+            const excluded = nmExcludedPending().includes(key),
+              views = nmFindColorViews(key);
+            [views.card && views.card.querySelector(".nmcf-eye"), views.item && views.item.querySelector(".nmcf-eye")].forEach(
+              (eye) => {
+                if (!eye) return;
+                (eye.setAttribute("data-nm-excluded", excluded ? "1" : "0"),
+                  (eye.innerHTML = excluded ? nmEyeOffSvg : nmEyeOnSvg),
+                  (eye.style.background = excluded ? "rgba(244, 67, 54, 0.8)" : "rgba(0,0,0,0.3)"),
+                  (eye.style.opacity = excluded ? "1" : "0.7"));
+              }
+            );
+          };
+          const nmSyncColorCards = (key) => {
+            const rgb = key.split(",").map(Number),
+              disabled = !!Q.Je(rgb),
+              enhanced = !!(Q.Ye && Q.Ye(rgb)),
+              views = nmFindColorViews(key),
+              syncToggle = (root) => {
+                const cb = root.querySelector('input[type="checkbox"]');
+                if (!cb) return;
+                ((cb.checked = enhanced && !disabled), (cb.disabled = disabled));
+              };
+            if (views.card) {
+              ((views.card.style.border = `3px solid ${disabled ? "#f44336" : "#4caf50"}`), syncToggle(views.card));
+              const area = views.card.querySelector(".nmcf-toggle-area"),
+                mask = area && area.querySelector('[data-nm-mask="1"]');
+              if (disabled) {
+                if (area && !mask) {
+                  const m = document.createElement("div");
+                  (m.setAttribute("data-nm-mask", "1"),
+                    (m.style.cssText = nmDisabledMaskCss),
+                    (m.textContent = "✕"),
+                    area.appendChild(m));
+                }
+              } else if (mask && mask.parentNode) mask.remove();
+            }
+            if (views.item) {
+              ((views.item.style.border = `2px solid ${disabled ? "#f44336" : "#4caf50"}`),
+                (views.item.style.opacity = disabled ? "0.7" : "1"),
+                syncToggle(views.item));
+              const label = views.item.querySelector(".nmcf-enh-label");
+              label &&
+                (label.style.color = disabled
+                  ? "rgba(255,255,255,0.6)"
+                  : enhanced
+                    ? "#ffd700"
+                    : "rgba(255,255,255,0.6)");
+            }
+          };
+          /* 切换“进度包含错误颜色像素”时只改文案，不重建整个面板（否则开关动画会被打断） */
+          const nmcfSyncListWrongNotes = (include) => {
+            X.querySelectorAll(".nmcf-list-item").forEach((item) => {
+              const span = item.querySelector("span");
+              if (!span) return;
+              const total = parseInt(item.getAttribute("data-total-count") || "0", 10);
+              if (!(total > 0)) return;
+              const painted = parseInt(item.getAttribute("data-painted-count") || "0", 10),
+                missing = parseInt(item.getAttribute("data-missing-count") || "0", 10),
+                wrong = parseInt(item.getAttribute("data-wrong-count") || "0", 10),
+                pct = Math.round(((total - missing) / total) * 100);
+              span.textContent =
+                `${painted.toLocaleString()}/${total.toLocaleString()} (${pct}%)` +
+                (include && wrong > 0 ? ` +${wrong.toLocaleString()} wrong` : "");
+            });
+          };
           const nmBuildListCard = (nmCtx) => {
-            const { e, i, d, c, l, g, u, a, v } = nmCtx,
-              s = `${i[0]},${i[1]},${i[2]}`;
+            const { e, i, l, g, u, a, v } = nmCtx,
+              s = `${i[0]},${i[1]},${i[2]}`,
+              d = !!Q.Je(i),
+              c = !!(Q.Ye && Q.Ye(i));
             let o = !1;
               const S = document.createElement("div");
               ((S.className = "nmcf-list-item"),
@@ -6905,7 +7122,8 @@
                   "\n        width: 16px;\n        height: 16px;\n        cursor: pointer;\n        accent-color: #ffd700;\n      "));
               const G = document.createElement("label");
               if (
-                ((G.textContent = __nekoT("增强")),
+                ((G.className = "nmcf-enh-label"),
+                (G.textContent = __nekoT("增强")),
                 (G.title = __nekoT("增强模式 —— 在画布上高亮此颜色")),
                 (G.style.cssText = `\n        font-size: 12px;\n        cursor: pointer;\n        color: ${c ? "#ffd700" : "rgba(255,255,255,0.6)"};\n        user-select: none;\n        transition: color 0.2s ease;\n        font-weight: 500;\n      `),
                 (G.onclick = (e) => {
@@ -6913,12 +7131,11 @@
                 }),
                 (_.onchange = (e) => {
                   (e.stopPropagation(),
-                    _.checked
-                      ? (Q.He(i), (G.style.color = "#ffd700"), (g.checked = !0))
-                      : (Q.We(i), (G.style.color = "rgba(255,255,255,0.6)"), (g.checked = !1)),
+                    _.checked ? Q.He(i) : Q.We(i),
+                    nmSyncColorCards(s),
                     Fe(),
-                    _e().catch((e) => {
-                      console.error("Error refreshing enhanced mode:", e);
+                    _e().catch((err) => {
+                      console.error("Error refreshing enhanced mode:", err);
                     }));
                 }),
                 !l)
@@ -6941,54 +7158,40 @@
                   D.appendChild(n));
               }
               const H = document.createElement("div");
-              ((H.innerHTML =
+              ((H.className = "nmcf-eye"),
+                (H.innerHTML =
                 '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'),
                 (H.title = __nekoT("点击将该颜色从进度计算中排除/包含")),
                 (H.style.cssText =
                   "\n        font-size: 14px;\n        cursor: pointer;\n        opacity: 0.7;\n        transition: all 0.2s ease;\n        background: rgba(0,0,0,0.3);\n        border-radius: 50%;\n        width: 18px;\n        height: 18px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n      "));
-              const P = nmPendingExcluded.includes(s);
+              const P = nmExcludedPending().includes(s);
               (P &&
-                ((H.innerHTML =
+                (H.setAttribute("data-nm-excluded", "1"),
+                (H.innerHTML =
                   '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>'),
                 (H.style.opacity = "1"),
                 (H.style.background = "rgba(244, 67, 54, 0.8)")),
+                P || H.setAttribute("data-nm-excluded", "0"),
                 (H.onmouseenter = () => {
                   ((H.style.opacity = "1"), (H.style.transform = "scale(1.1)"));
                 }),
                 (H.onmouseleave = () => {
-                  ((H.style.opacity = P ? "1" : "0.7"), (H.style.transform = "scale(1)"));
+                  ((H.style.opacity = "1" === H.getAttribute("data-nm-excluded") ? "1" : "0.7"),
+                    (H.style.transform = "scale(1)"));
                 }),
                 (H.onclick = (e) => {
                   e.stopPropagation();
-                  const n = JSON.parse(
-                    localStorage.getItem("nmcf-excluded-colors-pending") ||
-                      JSON.stringify(JSON.parse(localStorage.getItem("nmcf-excluded-colors") || "[]"))
-                  );
-                  if (n.includes(s)) {
-                    const e = n.filter((e) => e !== s);
-                    (localStorage.setItem("nmcf-excluded-colors-pending", JSON.stringify(e)),
-                      (H.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'),
-                      (H.style.background = "rgba(0,0,0,0.3)"),
-                      (H.style.opacity = "0.7"),
-                      (v.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'),
-                      (v.style.background = "rgba(0,0,0,0.3)"),
-                      (v.style.opacity = "0.7"));
-                  } else
-                    (n.push(s),
-                      localStorage.setItem("nmcf-excluded-colors-pending", JSON.stringify(n)),
-                      (H.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>'),
-                      (H.style.background = "rgba(244, 67, 54, 0.8)"),
-                      (H.style.opacity = "1"),
-                      (v.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>'),
-                      (v.style.background = "rgba(244, 67, 54, 0.8)"),
-                      (v.style.opacity = "1"));
-                  void 0 !== ye &&
-                    ye.ze &&
-                    ye.ze(__nekoT("颜色{0}进度计算 - 点击\"应用颜色\"确认", [n.includes(s) ? __nekoT("已从") : __nekoT("已加入")]));
+                  const list = nmExcludedPending(),
+                    next = list.includes(s) ? list.filter((c) => c !== s) : [...list, s];
+                  (localStorage.setItem("nmcf-excluded-colors-pending", JSON.stringify(next)),
+                    nmSyncExcludedEyes(s),
+                    void 0 !== ye &&
+                      ye.ze &&
+                      ye.ze(
+                        __nekoT("颜色{0}进度计算 - 点击\"应用颜色\"确认", [
+                          next.includes(s) ? __nekoT("已从") : __nekoT("已加入"),
+                        ])
+                      ));
                 }),
                 D.appendChild(H),
                 D.appendChild(_),
@@ -6998,44 +7201,31 @@
                 S.appendChild(D),
                 S.appendChild(T),
                 (T.onclick = (e) => {
-                  if ((e.stopPropagation(), !o)) {
-                    if (Q.Je(i)) {
-                      (Q.Be(i),
-                        (S.style.border = "2px solid #4caf50"),
-                        (S.style.opacity = "1"),
-                        (_.disabled = !1),
-                        (o = !0),
-                        (a.style.border = "3px solid #4caf50"));
-                      const e = u.querySelector('div[style*="position: absolute"]');
-                      (e && e.remove(), (g.disabled = !1), (o = !1));
-                    } else {
-                      (Q.je(i),
-                        (S.style.border = "2px solid #f44336"),
-                        (S.style.opacity = "0.7"),
-                        (_.disabled = !0),
-                        (_.checked = !1),
-                        (G.style.color = "rgba(255,255,255,0.6)"),
-                        (o = !0),
-                        (a.style.border = "3px solid #f44336"));
-                      const e = document.createElement("div");
-                      ((e.style.cssText =
-                        "\n            position: absolute;\n            top: 0;\n            left: 0;\n            right: 0;\n            bottom: 0;\n            background: rgba(244, 67, 54, 0.3);\n            border-radius: 5px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-weight: bold;\n            font-size: 16px;\n          "),
-                        (e.textContent = "✕"),
-                        u.appendChild(e),
-                        (g.disabled = !0),
-                        (g.checked = !1),
-                        (o = !1));
-                    }
-                    (Fe(),
-                      _e().catch((e) => {
-                        console.error("Error refreshing template:", e);
-                      }));
+                  if ((e.stopPropagation(), o)) return;
+                  o = !0;
+                  try {
+                    Q.Je(i) ? Q.Be(i) : Q.je(i);
+                    nmSyncColorCards(s);
+                  } finally {
+                    o = !1;
                   }
+                  (Fe(),
+                    _e().catch((err) => {
+                      console.error("Error refreshing template:", err);
+                    }));
                 }),
                 X.appendChild(S));
           };
           const nmEnsureListBuilt = () => {
             if (X.children.length) return;
+            if (0 === nmCardCtx.size) {
+              const nmEmpty = document.createElement("div");
+              nmEmpty.className = "nmcf-empty";
+              nmEmpty.textContent = __nekoT("没有可用的模板颜色");
+              nmEmpty.style.cssText = "padding:20px;text-align:center;font-size:12px;opacity:.8;";
+              X.appendChild(nmEmpty);
+              return;
+            }
             for (const nmCtx of nmCardCtx.values()) nmBuildListCard(nmCtx);
             G = Array.from(X.querySelectorAll("[data-color-item]"));
           };
@@ -7049,10 +7239,9 @@
                 const t = `${e.rgb[0]},${e.rgb[1]},${e.rgb[2]}`;
                 (n.set((e.rgb[0] << 16) | (e.rgb[1] << 8) | e.rgb[2], t), o.push([e.rgb[0], e.rgb[1], e.rgb[2], t]));
               });
-              for (const n of we.F || [])
-                if (we.On(n.C + " " + n.Ne) && ((n.Vn && 0 !== Object.keys(n.Vn).length) || (n.Vn = we.it(n)), n.Vn))
-                  for (const t of Object.keys(n.Vn)) e.add(t);
-              for (const [n, t] of Object.entries(r || {})) t && (t.st > 0 || t.Ln > 0) && e.add(n);
+              /* 只展示选中模板自己的已用色：不再取“全部启用模板并集”，避免点了别的模板的颜色却没反应。 */
+              const nmSelectedPalette = nmEnsureTemplatePalette(Q);
+              for (const t of Object.keys(nmSelectedPalette || {})) e.add(t);
               if (0 === e.size) return;
               const a = new Set();
               for (const t of e) {
@@ -7074,7 +7263,7 @@
               }
               a.size > 0 && (ee = a);
             } catch (e) {
-              (console.warn("Failed to build used-color set from template palettes:", e), (ee = null));
+              (console.warn("Failed to build used-color set from template palettes:", e), (ee = new Set()));
             }
           })(),
             t.forEach((e, t) => {
@@ -7091,20 +7280,22 @@
               (a.setAttribute("data-color-item", "true"),
                 a.setAttribute("data-color-name", e.name),
                 a.setAttribute("data-color-rgb", i.join(",")),
-                (a.style.cssText = `\n        background: rgb(${i[0]}, ${i[1]}, ${i[2]});\n        border: 3px solid ${d ? "#f44336" : "#4caf50"};\n        border-radius: 8px;\n        padding: 6px 6px 14px 6px;\n        text-align: center;\n        transition: all 0.2s ease;\n        position: relative;\n        width: 100%;\n        height: 120px;\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        justify-content: flex-start;\n        box-sizing: border-box;\n        overflow: hidden;\n      `),
+                (a.style.cssText = `\n        background: rgb(${i[0]}, ${i[1]}, ${i[2]});\n        border: 3px solid ${d ? "#f44336" : "#4caf50"};\n        border-radius: 8px;\n        padding: 6px 6px 14px 6px;\n        text-align: center;\n        transition: all 0.2s ease;\n        position: relative;\n        width: 100%;\n        height: 112px;\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        justify-content: flex-start;\n        box-sizing: border-box;\n        overflow: hidden;\n      `),
                 n || ((a.style.padding = "12px 8px 16px 8px"), (a.style.justifyContent = "center")));
               const m = document.createElement("div");
               m.style.cssText =
                 "\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        gap: 2px;\n        width: 100%;\n        flex-shrink: 0;\n      ";
               const u = document.createElement("div");
+              u.className = "nmcf-toggle-area";
               if (
                 ((u.style.cssText =
                   "\n        width: 100%;\n        height: 20px;\n        cursor: pointer;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        position: relative;\n        flex-shrink: 0;\n      "),
                 d)
               ) {
                 const e = document.createElement("div");
-                ((e.style.cssText =
-                  "\n          position: absolute;\n          top: 0;\n          left: 0;\n          right: 0;\n          bottom: 0;\n          background: rgba(244, 67, 54, 0.3);\n          border-radius: 5px;\n          display: flex;\n          align-items: center;\n          justify-content: center;\n          color: white;\n          font-weight: bold;\n          font-size: 16px;\n        "),
+                (e.setAttribute("data-nm-mask", "1"),
+                  (e.style.cssText =
+                    "\n          position: absolute;\n          top: 0;\n          left: 0;\n          right: 0;\n          bottom: 0;\n          background: rgba(244, 67, 54, 0.3);\n          border-radius: 5px;\n          display: flex;\n          align-items: center;\n          justify-content: center;\n          color: white;\n          font-weight: bold;\n          font-size: 16px;\n        "),
                   (e.textContent = "✕"),
                   u.appendChild(e));
               }
@@ -7137,54 +7328,37 @@
                 (x.style.cssText =
                   "\n        font-size: 0.7em;\n        position: absolute;\n        bottom: 2px;\n        right: 4px;\n        z-index: 2;\n      "));
               const v = document.createElement("div");
-              ((v.innerHTML =
-                '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'),
-                (v.title = __nekoT("点击将该颜色从进度计算中排除/包含")),
-                (v.style.cssText =
-                  "\n        font-size: 0.8em;\n        position: absolute;\n        top: 4px;\n        left: 4px;\n        z-index: 3;\n        cursor: pointer;\n        opacity: 0.7;\n        transition: all 0.2s ease;\n        background: rgba(0,0,0,0.3);\n        border-radius: 50%;\n        width: 20px;\n        height: 20px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n      "));
+              v.className = "nmcf-eye";
+              v.innerHTML = nmEyeOnSvg;
+              v.title = __nekoT("点击将该颜色从进度计算中排除/包含");
+              v.style.cssText =
+                "\n        font-size: 0.8em;\n        position: absolute;\n        top: 4px;\n        left: 4px;\n        z-index: 3;\n        cursor: pointer;\n        opacity: 0.7;\n        transition: all 0.2s ease;\n        background: rgba(0,0,0,0.3);\n        border-radius: 50%;\n        width: 20px;\n        height: 20px;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n      ";
               const w = nmPendingExcluded.includes(s);
               (w &&
-                ((v.innerHTML =
-                  '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>'),
+                ((v.innerHTML = nmEyeOffSvg),
                 (v.style.opacity = "1"),
                 (v.style.background = "rgba(244, 67, 54, 0.8)")),
+                v.setAttribute("data-nm-excluded", w ? "1" : "0"),
                 (v.onmouseenter = () => {
                   ((v.style.opacity = "1"), (v.style.transform = "scale(1.1)"));
                 }),
                 (v.onmouseleave = () => {
-                  ((v.style.opacity = w ? "1" : "0.7"), (v.style.transform = "scale(1)"));
+                  ((v.style.opacity = "1" === v.getAttribute("data-nm-excluded") ? "1" : "0.7"),
+                    (v.style.transform = "scale(1)"));
                 }),
                 (v.onclick = (e) => {
                   e.stopPropagation();
-                  const n = JSON.parse(
-                    localStorage.getItem("nmcf-excluded-colors-pending") ||
-                      JSON.stringify(JSON.parse(localStorage.getItem("nmcf-excluded-colors") || "[]"))
-                  );
-                  if (n.includes(s)) {
-                    const e = n.filter((e) => e !== s);
-                    (localStorage.setItem("nmcf-excluded-colors-pending", JSON.stringify(e)),
-                      (v.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'),
-                      (v.style.background = "rgba(0,0,0,0.3)"),
-                      (v.style.opacity = "0.7"),
-                      (H.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'),
-                      (H.style.background = "rgba(0,0,0,0.3)"),
-                      (H.style.opacity = "0.7"));
-                  } else
-                    (n.push(s),
-                      localStorage.setItem("nmcf-excluded-colors-pending", JSON.stringify(n)),
-                      (v.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>'),
-                      (v.style.background = "rgba(244, 67, 54, 0.8)"),
-                      (v.style.opacity = "1"),
-                      (H.innerHTML =
-                        '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17.6 17.6 0 0 1-3.4 4.1"/><path d="M6.6 6.6A17.3 17.3 0 0 0 2 12s3.5 6 10 6a10.7 10.7 0 0 0 5.4-1.4"/></svg>'),
-                      (H.style.background = "rgba(244, 67, 54, 0.8)"),
-                      (H.style.opacity = "1"));
-                  void 0 !== ye &&
-                    ye.ze &&
-                    ye.ze(__nekoT("颜色{0}进度计算 - 点击\"应用颜色\"确认", [n.includes(s) ? __nekoT("已从") : __nekoT("已加入")]));
+                  const list = nmExcludedPending(),
+                    next = list.includes(s) ? list.filter((c) => c !== s) : [...list, s];
+                  (localStorage.setItem("nmcf-excluded-colors-pending", JSON.stringify(next)),
+                    nmSyncExcludedEyes(s),
+                    void 0 !== ye &&
+                      ye.ze &&
+                      ye.ze(
+                        __nekoT("颜色{0}进度计算 - 点击\"应用颜色\"确认", [
+                          next.includes(s) ? __nekoT("已从") : __nekoT("已加入"),
+                        ])
+                      ));
                 }));
               const k = r[s],
                 C = document.createElement("div");
@@ -7227,46 +7401,26 @@
                 l || a.appendChild(x),
                 a.appendChild(v),
                 (u.onclick = (e) => {
-                  if ((e.stopPropagation(), !o)) {
-                    if (Q.Je(i)) {
-                      (Q.Be(i), (a.style.border = "3px solid #4caf50"));
-                      const e = u.querySelector('div[style*="position: absolute"]');
-                      (e && e.remove(),
-                        (g.disabled = !1),
-                        (o = !0),
-                        (S.style.border = "2px solid #4caf50"),
-                        (S.style.opacity = "1"),
-                        (_.disabled = !1),
-                        (o = !1));
-                    } else {
-                      (Q.je(i), (a.style.border = "3px solid #f44336"));
-                      const e = document.createElement("div");
-                      ((e.style.cssText =
-                        "\n            position: absolute;\n            top: 0;\n            left: 0;\n            right: 0;\n            bottom: 0;\n            background: rgba(244, 67, 54, 0.3);\n            border-radius: 5px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-weight: bold;\n            font-size: 16px;\n          "),
-                        (e.textContent = "✕"),
-                        u.appendChild(e),
-                        (g.disabled = !0),
-                        (g.checked = !1),
-                        (o = !0),
-                        (S.style.border = "2px solid #f44336"),
-                        (S.style.opacity = "0.7"),
-                        (_.disabled = !0),
-                        (_.checked = !1),
-                        (G.style.color = "rgba(255,255,255,0.6)"),
-                        (o = !1));
-                    }
-                    (Fe(),
-                      _e().catch((e) => {
-                        console.error("Error refreshing template:", e);
-                      }));
+                  if ((e.stopPropagation(), o)) return;
+                  o = !0;
+                  try {
+                    Q.Je(i) ? Q.Be(i) : Q.je(i);
+                    nmSyncColorCards(s);
+                  } finally {
+                    o = !1;
                   }
+                  (Fe(),
+                    _e().catch((err) => {
+                      console.error("Error refreshing template:", err);
+                    }));
                 }),
                 (g.onchange = (e) => {
                   (e.stopPropagation(),
                     g.checked ? Q.He(i) : Q.We(i),
+                    nmSyncColorCards(s),
                     Fe(),
-                    _e().catch((e) => {
-                      console.error("Error refreshing enhanced mode:", e);
+                    _e().catch((err) => {
+                      console.error("Error refreshing enhanced mode:", err);
                     }));
                 }),
                 (b.onclick = (e) => {
@@ -7275,6 +7429,16 @@
                 Z.appendChild(a), nmCardCtx.set(s, { e, i, d, c, l, g, u, a, v }));
 
             }),
+            (() => {
+              /* 空模板：给出明确空态，避免误以为还能看到整张调色板。 */
+              if (0 === Z.children.length) {
+                const nmEmpty = document.createElement("div");
+                nmEmpty.className = "nmcf-empty";
+                nmEmpty.textContent = __nekoT("没有可用的模板颜色");
+                nmEmpty.style.cssText = "padding:20px;text-align:center;font-size:12px;opacity:.8;";
+                Z.appendChild(nmEmpty);
+              }
+            })(),
             (() => {
               _ = Array.from(Z.querySelectorAll("[data-color-item]"));
               S ? nmEnsureListBuilt() : (G = []);
@@ -7381,9 +7545,8 @@
               ne(D.value);
             }),
             (q.onclick = async () => {
-              (t.forEach((e) => {
-                Q.Be(e.rgb);
-              }),
+              /* 全部启用：直接清空选中模板的禁用色（能一并清掉非调色板颜色）。 */
+              (Q.Ve([]),
                 Fe(),
                 u.remove(),
                 ye.ze(__nekoT("正在启用所有颜色……")));
@@ -7394,9 +7557,9 @@
               }
             }),
             (J.onclick = async () => {
-              (t.forEach((e) => {
-                Q.je(e.rgb);
-              }),
+              /* 全部禁用：整张调色板写入选中模板（Je 查询时会用 De() 吸附到调色板）。 */
+              const nmAllColors = t.map((e) => `${e.rgb[0]},${e.rgb[1]},${e.rgb[2]}`);
+              (Q.Ve(nmAllColors),
                 Fe(),
                 u.remove(),
                 ye.ze(__nekoT("正在禁用所有颜色……")));
@@ -7414,9 +7577,8 @@
                 (R.style.transform = "scale(0.95)"),
                 (R.style.transition = "all 0.1s ease"));
               try {
-                const t = we.F?.[0];
-                t && t.enhancedColors && t.enhancedColors.size > 0
-                  ? (t.enhancedColors.clear(),
+                Q.enhancedColors && Q.enhancedColors.size > 0
+                  ? (Q.Xe([]),
                     Fe(),
                     (R.style.background = "#28a745"),
                     (R.textContent = __nekoT("已禁用！ ✓")),
@@ -7484,19 +7646,84 @@
                 (console.error("Error applying color filter:", e), ye.Te(__nekoT("应用颜色过滤失败")));
               }
             }));
-          const ae = document.createElement("div");
-          ((ae.style.cssText =
-            "\n      overflow-y: auto;\n      flex: 1;\n      min-height: 0;\n      padding: 20px;\n    "),
+          /* 竖屏/窄屏为单栏（<=900px 或移动端模式），此时图例仍置底；两栏时图例放左栏底部 */
+          const nmSingleColumnLayout = () =>
+            !!n || ("function" == typeof window.matchMedia && window.matchMedia("(max-width: 900px)").matches);
+          /* 横向两栏布局：左栏筛选/增强/搜索等功能卡片，右栏颜色卡片（对齐设置面板的列布局） */
+          const ae = document.createElement("div"),
+            nmcfSideCol = document.createElement("div"),
+            nmcfCardCol = document.createElement("div");
+          (nmcfSideCol.className = "nmcf-layout-col nmcf-layout-col--side"),
+            (nmcfCardCol.className = "nmcf-layout-col nmcf-layout-col--cards"),
+            (ae.className = "nmcf-layout"),
+            (nmcfSideCol.style.cssText =
+              "\n      display: flex;\n      flex-direction: column;\n      gap: 14px;\n      min-width: 0;\n    "),
+            (nmcfCardCol.style.cssText =
+              "\n      display: flex;\n      flex-direction: column;\n      gap: 12px;\n      min-width: 0;\n    "),
+            (ae.style.cssText = `\n      display: grid;\n      grid-template-columns: ${n ? "minmax(0, 1fr)" : "minmax(230px, 250px) minmax(0, 1fr)"};\n      gap: 16px;\n      align-items: start;\n      overflow-y: auto;\n      flex: 1;\n      min-height: 0;\n      padding: ${n ? "8px" : "16px"};\n    `);
+          if (!document.getElementById("nmcf-layout-styles")) {
+            const nmcfLayoutStyle = document.createElement("style");
+            ((nmcfLayoutStyle.id = "nmcf-layout-styles"),
+              (nmcfLayoutStyle.textContent =
+                "\n    /* 两栏布局：列内元素由 gap 控制间距，去掉各卡片自身的底部外边距 */\n    .nmcf-layout-col > * {\n      margin-bottom: 0 !important;\n    }\n    .nmcf-layout-col--cards .nmcf-list,\n    .nmcf-layout-col--cards .nmcf-grid {\n      margin-bottom: 0 !important;\n    }\n/* 与设置面板同款的 MD3 开关 */\n    .nmcf-switch-row {\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      gap: 12px;\n      padding: 12px 16px;\n      cursor: pointer;\n      background: linear-gradient(135deg, var(--neko-slate-800), var(--neko-slate-750));\n      border: 1px solid var(--neko-cf-border);\n      border-radius: 12px;\n    }\n    .nmcf-switch-label {\n      flex: 1;\n      min-width: 0;\n      color: var(--neko-cf-text);\n      font-size: 0.95em;\n      font-weight: 500;\n      letter-spacing: -0.01em;\n      user-select: none;\n    }\n    .nmcf-switch {\n      position: relative;\n      display: inline-flex;\n      align-items: center;\n      flex: 0 0 auto;\n      cursor: pointer;\n    }\n    .nmcf-switch input[type=checkbox] {\n      position: absolute !important;\n      width: 1px !important;\n      height: 1px !important;\n      margin: 0 !important;\n      padding: 0 !important;\n      opacity: 0 !important;\n      pointer-events: none !important;\n    }\n    .nmcf-switch-track {\n      width: 40px;\n      height: 22px;\n      display: inline-flex;\n      align-items: center;\n      padding: 2px;\n      border: 1px solid var(--neko-md-outline, var(--neko-cf-border));\n      border-radius: 999px;\n      background: var(--neko-md-surface-container, var(--neko-slate-800));\n      box-sizing: border-box;\n      transition: background-color var(--neko-md-dur-short) var(--neko-md-ease), border-color var(--neko-md-dur-short) var(--neko-md-ease);\n    }\n    .nmcf-switch-thumb {\n      width: 16px;\n      height: 16px;\n      border-radius: 50%;\n      background: var(--neko-md-outline, #94a3b8);\n      transition: transform var(--neko-md-dur-short) var(--neko-md-ease), background-color var(--neko-md-dur-short) var(--neko-md-ease);\n    }\n    .nmcf-switch input:checked + .nmcf-switch-track {\n      background: var(--neko-md-primary, #3b82f6);\n      border-color: var(--neko-md-primary, #3b82f6);\n    }\n    .nmcf-switch input:checked + .nmcf-switch-track .nmcf-switch-thumb {\n      transform: translateX(18px);\n      background: var(--neko-md-on-primary, #ffffff);\n    }\n    .nmcf-switch input:focus-visible + .nmcf-switch-track {\n      outline: 2px solid var(--neko-md-primary, #3b82f6);\n      outline-offset: 2px;\n    }\n    /* 与设置面板开关一致：悬停整行时开关轨道描边变主色 */\n    .nmcf-switch-row:hover .nmcf-switch-track {\n      border-color: var(--neko-md-primary, #3b82f6);\n    }\n        /* 横屏不显示进度卡片里的竖线分隔符（竖屏才显示） */\n    @media (orientation: landscape) {\n      .nmcf-stat-sep {\n        display: none !important;\n      }\n    }\n    /* 窄屏（含移动端模式）回落为单栏，颜色卡片排在功能卡片之后 */\n    @media (max-width: 900px) {\n      .nmcf-layout {\n        grid-template-columns: minmax(0, 1fr) !important;\n      }\n    }\n  "),
+              document.head.appendChild(nmcfLayoutStyle));
+          }
+          /* 过滤模板选择器：仅多模板时显示；单模板完全保持旧 UI。 */
+          const nmPickerList = nmFilterTemplateList();
+          let nmPickerWrap = null;
+          if (nmPickerList.length > 1) {
+            nmPickerWrap = document.createElement("div");
+            nmPickerWrap.className = "nmcf-template-picker";
+            nmPickerWrap.style.cssText = "display:flex;flex-direction:column;gap:6px;min-width:0;";
+
+            const nmPickerLabel = document.createElement("label");
+            nmPickerLabel.htmlFor = "nmcf-template-select";
+            nmPickerLabel.textContent = __nekoT("过滤模板：");
+            nmPickerLabel.style.cssText =
+              "font:600 12px/16px var(--neko-md-font);color:var(--neko-md-on-surface-variant);";
+
+            const nmPicker = document.createElement("select");
+            nmPicker.id = "nmcf-template-select";
+            nmPicker.style.cssText =
+              "width:100%;min-height:38px;padding:8px 12px;border:1px solid var(--neko-md-outline);" +
+              "border-radius:8px;background:var(--neko-md-surface-container-highest);" +
+              "color:var(--neko-md-on-surface);font:400 13px/20px var(--neko-md-font);cursor:pointer;appearance:auto;";
+
+            for (const tpl of nmPickerList) {
+              const opt = document.createElement("option");
+              opt.value = nmTemplateKey(tpl);
+              opt.textContent = `${tpl.displayName || nmTemplateKey(tpl)} · ${fmtNum(tpl.pixelCount || 0)} px`;
+              if (tpl === Q) opt.selected = true;
+              nmPicker.appendChild(opt);
+            }
+
+            nmPicker.onchange = () => {
+              const next = nmPickerList.find((tpl) => nmTemplateKey(tpl) === nmPicker.value) || null;
+              nmSetFilterTemplate(next);
+              nmPicker.disabled = true;
+              // 紧凑列表挂在 body 上，Ie() 不会清理它的旧行；先移除，让新选择重建。
+              const oldCompact = document.getElementById("nmcf-compact-list");
+              oldCompact && oldCompact.remove();
+              Ie();
+              gn(false, true);
+            };
+
+            nmPickerWrap.appendChild(nmPickerLabel);
+            nmPickerWrap.appendChild(nmPicker);
+          }
+          ((nmPickerWrap && nmcfSideCol.appendChild(nmPickerWrap),
             te.appendChild(re),
             te.appendChild(oe),
             u.appendChild(h),
-            ae.appendChild(E),
-            ae.appendChild(T),
-            ae.appendChild(z),
-            ae.appendChild(H),
-            ae.appendChild(L),
-            ae.appendChild(B),
-            ae.appendChild(K));
+            nmcfSideCol.appendChild(E),
+            nmcfSideCol.appendChild(L),
+            nmcfSideCol.appendChild(B),
+            nmcfSideCol.appendChild(T),
+            nmcfSideCol.appendChild(H),
+            nmcfCardCol.appendChild(K),
+            (nmSingleColumnLayout() ? nmcfCardCol : nmcfSideCol).appendChild(nmcfLegend),
+            ae.appendChild(nmcfSideCol),
+            ae.appendChild(nmcfCardCol)));
           let ie = document.getElementById("nmcf-compact-list");
           if (!ie) {
             ((ie = document.createElement("div")),
@@ -7642,7 +7869,7 @@
               b.addEventListener("mouseenter", () => (b.style.background = "#15803d")),
               b.addEventListener("mouseleave", () => (b.style.background = "#16a34a")),
               g.addEventListener("click", () => {
-                const e = we.F?.[0];
+                const e = Q;
                 e &&
                   (y.querySelectorAll(".nmcf-compact-item").forEach((n) => {
                     const t = n.getAttribute("data-color-rgb");
@@ -7658,7 +7885,7 @@
                   }));
               }),
               b.addEventListener("click", () => {
-                const e = we.F?.[0];
+                const e = Q;
                 e &&
                   (y.querySelectorAll(".nmcf-compact-item").forEach((n) => {
                     const t = n.getAttribute("data-color-rgb");
@@ -7929,7 +8156,7 @@
               if (0 === n) return;
               const o = r[t] || {};
               if (ee && !ee.has(t)) return;
-              const a = we.F?.[0],
+              const a = Q,
                 i = !!a && a.Je(e.rgb),
                 s = o.Ln || 0,
                 l = o.lt || 0,
@@ -7971,7 +8198,7 @@
               }),
                 (g.onchange = (n) => {
                   n.stopPropagation();
-                  const r = we.F?.[0];
+                  const r = Q;
                   if (!r) return;
                   (g.checked
                     ? (r.He(e.rgb), ye.ze(__nekoT("已启用增强模式： {0}", [e.name])))
@@ -8004,7 +8231,7 @@
                 h.appendChild(g),
                 (m.onclick = (n) => {
                   n.stopPropagation();
-                  const r = we.F?.[0];
+                  const r = Q;
                   if (!r) return void ye.ze(__nekoT("未加载模板"));
                   const o = e.rgb,
                     a = r.Je(o),
@@ -8052,7 +8279,7 @@
                       console.error("Error refreshing template from compact color toggle:", e);
                     }),
                     setTimeout(() => {
-                      const n = we.rt(0, !0),
+                      const n = we.rt(0, !0, nmTemplateKey(Q)),
                         r = n[t]?.Ln || 0,
                         o = n[t]?.lt || 0,
                         a = r + o,
@@ -8108,11 +8335,11 @@
               }),
               document.body.appendChild(ie));
           }
-          ((window.nekoUpdateCompactListData = function (n, stats) {
+          ((window.nekoUpdateCompactListData = function (n) {
             const t = n.querySelector('div[style*="overflow-y: auto"]');
             if (!t) return;
-            const r = stats || we.rt(0, !0),
-              o = we.F?.[0];
+            const r = we.rt(0, !0, nmTemplateKey(nmFilterTemplate())),
+              o = nmFilterTemplate();
             e.l.forEach((e, n) => {
               if (0 === n) return;
               const a = `${e.rgb[0]},${e.rgb[1]},${e.rgb[2]}`,
@@ -8499,16 +8726,21 @@
           s = document.createElement("div");
           ((s.className = "nm-R"),
             (s.style.cssText =
-              "\n        position: absolute;\n        bottom: 2px;\n        right: 2px;\n        background: rgba(0,0,0,0.65);\n        color: #fff;\n        font-weight: 800;\n        font-size: 10px;\n        line-height: 1;\n        padding: 2px 4px;\n        border-radius: 6px;\n        pointer-events: none;\n        user-select: none;\n        z-index: 2;\n      "),
+              "\n        position: absolute;\n        bottom: 2px;\n        right: 2px;\n        max-width: calc(100% - 4px);\n        background: rgba(0,0,0,0.65);\n        color: #fff;\n        font-weight: 800;\n        font-size: 9px;\n        line-height: 1;\n        letter-spacing: -0.02em;\n        font-variant-numeric: tabular-nums;\n        padding: 1px 3px;\n        border-radius: 4px;\n        box-sizing: border-box;\n        overflow: hidden;\n        text-overflow: ellipsis;\n        white-space: nowrap;\n        pointer-events: none;\n        user-select: none;\n        z-index: 2;\n      "),
             r.style.position || (r.style.position = "relative"),
             r.appendChild(s));
         }
         r.__nmPaletteBadge = s;
       }
-      s.__nmLastValue !== i &&
-        ((s.__nmLastValue = i),
-        (s.textContent = fmtNum(i)),
-        (s.style.display = i > 0 ? "block" : "none"));
+      if (s.__nmLastValue !== i) {
+        s.__nmLastValue = i;
+        s.textContent = fmtNum(i);
+        // 数字越长字越小，配合 max-width + 省略号，避免覆盖色块与其他按钮。
+        const digits = s.textContent.length,
+          btnWidth = r.clientWidth || 0;
+        s.style.fontSize = (digits >= 7 ? 8 : digits >= 5 ? 8.5 : btnWidth && btnWidth < 36 ? 8.5 : 9) + "px";
+        s.style.display = i > 0 ? "block" : "none";
+      }
     }
   }
   var Oe = new Map(),
@@ -8572,15 +8804,17 @@
     if (we.F && we.F.length > 0)
       try {
         p("Starting template refresh with color filter...");
-        const e = we.F[0];
-        (p("Current disabled colors:", e.Re()),
-          e.Ue(),
-          B.G(),
+        /* 逐个模板刷新自己的集合；保存时也写回各自的数组，不做全局镜像。 */
+        for (const tpl of we.F) {
+          p(`Current disabled colors (${tpl.displayName}):`, tpl.Re());
+          tpl.Ue();
+        }
+        (B.G(),
           Fe(),
           we.Yn(!1),
           await new Promise((e) => setTimeout(e, 50)),
           p("Recreating template tiles with color filter..."),
-          await we.nt(0),
+          await we.nt(),
           p("Template refresh completed successfully"));
       } catch (e) {
         throw (console.error("Error refreshing template display:", e), ye.Te(__nekoT("应用颜色过滤失败")), e);
@@ -8980,26 +9214,57 @@
     ln = null;
   function dn(e, n) {
     try {
-      const t =
-        "nmShowInformationHeader" === e
-          ? ["Information", __nekoT("信息")]
-          : "nmShowTemplateHeader" === e
-            ? ["Template", __nekoT("模板")]
-            : null;
-      t &&
-        document.querySelectorAll('[id="nm-T"]').forEach((r) => {
-          const o = r.querySelector("#nm-B p");
-          if (!o) return;
-          const a = o.textContent.trim();
-          t.some((e) => a.includes(e)) && (r.style.display = n ? "" : "none");
-        });
+      if ("nmShowInformationHeader" === e) {
+        const el = document.getElementById("nm-s");
+        el && (el.style.display = n ? "" : "none");
+        return;
+      }
+      if ("nmShowTemplateHeader" !== e) return;
+      // 模板栏内容已被收进 #nm-template-section（统一背景），整块切换即可；
+      // 容器尚未生成时退回逐块隐藏（坐标卡 + 上传/创建/管理按钮）。
+      const section = document.getElementById("nm-template-section");
+      if (section) {
+        section.style.display = n ? "" : "none";
+        return;
+      }
+      const uploadInput = document.getElementById("nm-j");
+      [
+        document.getElementById("nm-A"),
+        uploadInput && uploadInput.parentElement,
+        document.getElementById("nm-I"),
+        document.getElementById("nm-J"),
+      ].forEach((el) => el && (el.style.display = n ? "" : "none"));
     } catch (e) {
       console.error("Failed to apply header visibility:", e);
+    }
+  }
+  /** 把模板栏（坐标卡 + 上传/创建/管理按钮）收进同一个背景容器，便于统一显隐与视觉分组。 */
+  function nmWrapTemplateSection() {
+    try {
+      if (!document.getElementById("nm--")) return;
+      if (document.getElementById("nm-template-section")) return;
+      const card = document.getElementById("nm-A");
+      if (!card || !card.parentNode) return;
+      const section = document.createElement("div");
+      section.id = "nm-template-section";
+      section.setAttribute("data-neko-marble", "1");
+      const actions = document.createElement("div");
+      actions.id = "nm-template-actions";
+      card.parentNode.insertBefore(section, card);
+      section.appendChild(card);
+      section.appendChild(actions);
+      const uploadInput = document.getElementById("nm-j");
+      [uploadInput && uploadInput.parentElement, document.getElementById("nm-I"), document.getElementById("nm-J")].forEach(
+        (el) => el && actions.appendChild(el)
+      );
+    } catch (e) {
+      console.warn("Failed to wrap template section:", e);
     }
   }
   /** 重新应用悬浮层可见性设置（含颜色菜单），供折叠/展开恢复与调试入口使用 */
   function applyOverlayVisibility() {
     try {
+      nmWrapTemplateSection();
       const e = JSON.parse(localStorage.getItem("nmShowInformationHeader") ?? "true"),
         n = JSON.parse(localStorage.getItem("nmShowTemplateHeader") ?? "true"),
         t = JSON.parse(localStorage.getItem("nmShowColorMenu") ?? "false");
@@ -9029,7 +9294,7 @@
               const e = document.getElementById("nm-25");
               if (!e) return;
               hn(e, ".nm-27", 140, "nmColorMenuHeight");
-              const n = nmCachedProgressStats();
+              const n = we.rt(0, !0, nmTemplateKey(nmFilterTemplate()));
               if (!n) return;
               // 调色板只取一次并建 name→color 索引；旧实现每张卡片都重新初始化一遍调色板模块。
               Promise.resolve()
@@ -9071,7 +9336,7 @@
         e &&
           "none" !== e.style.display &&
           window.nekoUpdateCompactListData &&
-          (window.nekoUpdateCompactListData(e, nmCachedProgressStats()), p("📌 Compact list auto-updated"));
+          (window.nekoUpdateCompactListData(e), p("📌 Compact list auto-updated"));
       }, 5e3)),
       p("📌 Compact list auto-update started (every 5 seconds)"),
       Ke());
@@ -9080,7 +9345,7 @@
   var cn = { co: null, do: null, enhancedColors: null, disabledColors: null, po: null },
     mn = !1;
   function pn() {
-    const e = we?.F?.[0];
+    const e = nmFilterTemplate();
     if (!e) return void un();
     const n = `${e.C}_${e.Ne}`,
       t = Array.from(e.enhancedColors || [])
@@ -9124,7 +9389,7 @@
     const t = document.getElementById("nm-25");
     if (!t) return;
     const r = (function () {
-      const e = we?.F?.[0];
+      const e = nmFilterTemplate();
       if (!e) {
         const e = null !== cn.co;
         return (e && un(), e);
@@ -9145,7 +9410,7 @@
     })();
     if (!n && !r) return;
     t.innerHTML = "";
-    const o = we?.F?.[0];
+    const o = nmFilterTemplate();
     o
       ? Promise.resolve()
           .then(() => (f(), l))
@@ -9154,7 +9419,7 @@
             (p("[Color Menu] Template Manager:", we),
               p("[Color Menu] Current Template:", o),
               p("[Color Menu] Color Palette Length:", r?.length));
-            const a = we.rt(0, !0);
+            const a = we.rt(0, !0, nmTemplateKey(nmFilterTemplate()));
             (p("[Color Menu] Pixel statistics received:", a),
               p("[Color Menu] Pixel stats keys:", a ? Object.keys(a) : "null"));
             const i = new Set(o.Re?.() || []),
@@ -9285,7 +9550,7 @@
                 (i &&
                   !i.bo &&
                   (i.addEventListener("click", () => {
-                    const e = we?.F?.[0];
+                    const e = nmFilterTemplate();
                     if (!e) return;
                     const n = Array.from(r.querySelectorAll(".nm-27"));
                     if (0 === n.length) return;
@@ -9675,7 +9940,7 @@
         const info = J(),
           enabled = typeof rt === "boolean" ? rt : info.enabled;
         cacheStatus.innerHTML = __nekoT(
-          "\n      <div>状态: <span style=\"color: {0};\">{1}</span></div>\n      <div>已缓存瓦片: <span style=\"color: var(--neko-blue-400);\">{2}</span>/{3}</div>\n    ",
+          "\n      <div>状态 <span style=\"color: {0};\">{1}</span></div>\n      <div>已缓存瓦片: <span style=\"color: var(--neko-blue-400);\">{2}</span>/{3}</div>\n    ",
           [
             enabled ? "var(--neko-md-success)" : "var(--neko-md-error)",
             enabled ? __nekoT("已启用") : __nekoT("已禁用"),
@@ -9688,7 +9953,7 @@
       /* 第一栏：准星 */
       const colorCard = makeCard(col1),
         previewWrap = make("div", "nm-set-preview");
-      colorCard.appendChild(make("div", "nm-set-card-title", __nekoT("当前颜色：")));
+      colorCard.appendChild(make("div", "nm-set-card-title", __nekoT("当前颜色")));
       previewBox = make("div");
       previewBox.id = "nm-c";
       const previewText = make("div", "nm-set-preview-text");
@@ -9748,14 +10013,14 @@
       const opacityCard = makeCard(col1),
         opacityWrap = make("div", "nm-set-row--stack"),
         opacityHead = make("div", "nm-set-row");
-      opacityHead.appendChild(make("span", "nm-set-row-label", __nekoT("准星透明度：")));
+      opacityHead.appendChild(make("span", "nm-set-row-label", __nekoT("准星透明度")));
       opacityWrap.appendChild(opacityHead);
       opacitySlider = makeSlider(opacityWrap, {
         min: 50,
         max: 255,
         step: 1,
         value: a.alpha,
-        label: __nekoT("准星透明度："),
+        label: __nekoT("准星透明度"),
         format: (v) => `${Math.round((v / 255) * 100)}%`,
         onInput: (v) => {
           a.alpha = v;
@@ -9766,8 +10031,8 @@
 
       const shapeCard = makeCard(col1);
       makeSwitch(shapeCard, {
-        label: __nekoT("边角边框："),
-        desc: __nekoT("在准星边角像素周围添加细边框"),
+        label: __nekoT("边角边框"),
+        desc: __nekoT("在准星边角像素周围添加细边框。"),
         checked: i,
         onChange: (v) => {
           i = v;
@@ -9776,8 +10041,8 @@
       });
       shapeCard.appendChild(make("div", "nm-set-divider"));
       makeSwitch(shapeCard, {
-        label: __nekoT("准星大小："),
-        desc: __nekoT("将准星放大 5 倍，延伸出像素边界"),
+        label: __nekoT("准星大小"),
+        desc: __nekoT("将准星放大 5 倍，延伸出像素边界。"),
         checked: re,
         onChange: (v) => {
           re = v;
@@ -9787,15 +10052,15 @@
       });
       radiusWrap = make("div", "nm-set-row--stack");
       const radiusHead = make("div", "nm-set-row");
-      radiusHead.appendChild(make("span", "nm-set-row-label", __nekoT("准星半径：")));
+      radiusHead.appendChild(make("span", "nm-set-row-label", __nekoT("准星半径")));
       radiusWrap.appendChild(radiusHead);
-      radiusWrap.appendChild(make("span", "nm-set-row-desc", __nekoT("控制准星从中心像素向外延伸的距离")));
+      radiusWrap.appendChild(make("span", "nm-set-row-desc", __nekoT("控制准星从中心像素向外延伸的距离。")));
       radiusSlider = makeSlider(radiusWrap, {
         min: 12,
         max: 32,
         step: 1,
         value: de,
-        label: __nekoT("准星半径："),
+        label: __nekoT("准星半径"),
         format: (v) => String(v),
         onInput: (v) => {
           de = v;
@@ -9809,33 +10074,59 @@
       interfaceCard.setAttribute("data-nm-settings-slot", "interface");
 
       const visibilityCard = makeCard(col2);
-      visibilityCard.appendChild(make("div", "nm-set-card-title", __nekoT("悬浮层元素可见性：")));
-      [
-        { key: "nmShowInformationHeader", label: __nekoT("信息栏") },
-        { key: "nmShowTemplateHeader", label: __nekoT("模板栏") },
-        { key: "nmShowUsername", label: __nekoT("用户名"), id: "nm-S" },
-        { key: "nmShowDroplets", label: __nekoT("水滴"), id: "nm-K" },
-        { key: "nmShowNextLevel", label: __nekoT("下一等级"), id: "nm-C" },
-        { key: "nmShowFullCharge", label: __nekoT("充能"), id: "nm-w" },
-        { key: "nmShowColorMenu", label: __nekoT("颜色菜单"), id: "nm-23", fallback: "false" },
-      ].forEach((item) => {
-        makeSwitch(visibilityCard, {
+      visibilityCard.appendChild(make("div", "nm-set-card-title", __nekoT("悬浮层元素可见性")));
+      const visibilitySwitches = new Map();
+      const applyVisibility = (item, v) => {
+        localStorage.setItem(item.key, JSON.stringify(!!v));
+        if (item.id) {
+          const target = document.getElementById(item.id);
+          target && (target.style.display = v ? "" : "none");
+        } else dn(item.key, v);
+      };
+      const nmInfoHeaderChildKeys = ["nmShowUsername", "nmShowDroplets", "nmShowNextLevel", "nmShowFullCharge"];
+      const nmVisibilityChildren = {
+        nmShowUsername: { key: "nmShowUsername", label: __nekoT("用户名"), id: "nm-S" },
+        nmShowDroplets: { key: "nmShowDroplets", label: __nekoT("水滴"), id: "nm-K" },
+        nmShowNextLevel: { key: "nmShowNextLevel", label: __nekoT("下一等级"), id: "nm-C" },
+        nmShowFullCharge: { key: "nmShowFullCharge", label: __nekoT("充能"), id: "nm-w" },
+      };
+      const addVisibilitySwitch = (parent, item) => {
+        const sw = makeSwitch(parent, {
           label: item.label,
           checked: readBool(item.key, item.fallback || "true"),
           onChange: (v) => {
-            localStorage.setItem(item.key, JSON.stringify(!!v));
-            if (item.id) {
-              const target = document.getElementById(item.id);
-              target && (target.style.display = v ? "" : "none");
-            } else dn(item.key, v);
+            applyVisibility(item, v);
+            if ("nmShowInformationHeader" !== item.key) return;
+            /* 信息栏是父级：开/关都带着它下面的四项一起走。 */
+            nmInfoHeaderChildKeys.forEach((key) => {
+              const child = nmVisibilityChildren[key];
+              if (!child) return;
+              (applyVisibility(child, !!v), visibilitySwitches.get(key)?.set(!!v));
+            });
           },
         });
+        visibilitySwitches.set(item.key, sw);
+        return sw;
+      };
+      addVisibilitySwitch(visibilityCard, { key: "nmShowInformationHeader", label: __nekoT("信息栏") });
+      /* 子项分组：缩进 + 左侧竖线，直观呈现从属关系 */
+      const nmVisibilityChildrenWrap = document.createElement("div");
+      (nmVisibilityChildrenWrap.setAttribute("data-nm-visibility-children", "1"),
+        (nmVisibilityChildrenWrap.style.cssText =
+          "\n      display: flex;\n      flex-direction: column;\n      gap: 8px;\n      margin-left: 4px;\n      padding-left: 12px;\n      border-left: 1px solid var(--neko-md-outline-variant, var(--neko-border));\n    "),
+        visibilityCard.appendChild(nmVisibilityChildrenWrap));
+      nmInfoHeaderChildKeys.forEach((key) => addVisibilitySwitch(nmVisibilityChildrenWrap, nmVisibilityChildren[key]));
+      addVisibilitySwitch(visibilityCard, { key: "nmShowTemplateHeader", label: __nekoT("模板栏") });
+      addVisibilitySwitch(visibilityCard, {
+        key: "nmShowColorMenu",
+        label: __nekoT("颜色菜单"),
+        id: "nm-23",
+        fallback: "false",
       });
 
       const remainCard = makeCard(col2);
       makeSwitch(remainCard, {
-        label: __nekoT("在颜色卡片上显示剩余像素数："),
-        desc: __nekoT("仅在每种颜色上居中显示剩余像素数。"),
+        label: __nekoT("在颜色卡片上显示剩余像素数"),
         checked: m,
         onChange: (v) => {
           m = v;
@@ -9845,15 +10136,15 @@
       /* 第三栏：追踪器与交互 */
       const trackersCard = makeCard(col3);
       makeSwitch(trackersCard, {
-        label: __nekoT("迷你进度追踪器："),
-        desc: __nekoT("在颜色过滤按钮下方显示紧凑进度追踪器。"),
+        label: __nekoT("迷你进度追踪器"),
+        desc: __nekoT("在主面板上显示进度追踪器。"),
         checked: s,
         onChange: (v) => {
           s = v;
         },
       });
       makeSwitch(trackersCard, {
-        label: __nekoT("顶部进度条："),
+        label: __nekoT("顶部进度条"),
         desc: __nekoT("在屏幕顶部显示居中进度条。"),
         checked: l,
         onChange: (v) => {
@@ -9861,7 +10152,7 @@
         },
       });
       makeSwitch(trackersCard, {
-        label: __nekoT("折叠迷你追踪器："),
+        label: __nekoT("折叠迷你追踪器"),
         desc: __nekoT("模板区域折叠时隐藏迷你追踪器。"),
         checked: d,
         onChange: (v) => {
@@ -9871,9 +10162,9 @@
 
       const mobileCard = makeCard(col3);
       makeSwitch(mobileCard, {
-        label: __nekoT("移动端模式："),
+        label: __nekoT("移动端模式"),
         desc: __nekoT(
-          "精简主面板：仅保留模板模块与主要按钮（信息栏、状态栏、分区标题和颜色菜单会隐藏），颜色过滤同时更紧凑。"
+          "精简主面板：仅保留模板模块与主要按钮，颜色过滤同时更紧凑。"
         ),
         checked: c,
         onChange: (v) => {
@@ -9884,13 +10175,13 @@
       const interactionCard = makeCard(col3),
         dragHead = make("div", "nm-set-row"),
         dragWrap = make("div", "nm-set-row--stack");
-      dragHead.appendChild(make("span", "nm-set-row-label", __nekoT("拖动模式：")));
+      dragHead.appendChild(make("span", "nm-set-row-label", __nekoT("拖动模式")));
       dragWrap.appendChild(dragHead);
       dragWrap.appendChild(
         make(
           "span",
           "nm-set-row-desc",
-          __nekoT("选择拖动悬浮层的方式：完整悬浮层（移动端更易用）或仅拖动条（经典模式）。")
+          __nekoT("选择拖动悬浮层的方式：完整悬浮层（移动端更易用）或仅拖动条。")
         )
       );
       makeSegmented(
@@ -9912,7 +10203,7 @@
         navHead = make("div", "nm-set-row");
       navHead.appendChild(make("span", "nm-set-row-label", __nekoT("导航方式")));
       navWrap.appendChild(navHead);
-      navWrap.appendChild(make("span", "nm-set-row-desc", __nekoT("选择点击搜索结果和收藏时如何导航")));
+      navWrap.appendChild(make("span", "nm-set-row-desc", __nekoT("选择点击搜索结果和收藏时如何导航。")));
       makeSegmented(
         navWrap,
         [
@@ -9951,7 +10242,7 @@
       const debugCard = makeCard(col4);
       makeSwitch(debugCard, {
         label: __nekoT("调试控制台日志"),
-        desc: __nekoT("启用调试控制台消息以排查问题"),
+        desc: __nekoT("启用调试控制台消息以排查问题。"),
         checked: mt,
         onChange: (v) => {
           mt = v;
@@ -9964,7 +10255,7 @@
         make(
           "div",
           "nm-set-card-desc",
-          __nekoT("删除本插件的全部本地数据：模板、设置、颜色过滤、准星偏好与全部缓存。此操作无法撤销。")
+          __nekoT("删除本插件的全部本地数据，此操作无法撤销！")
         )
       );
       const clearBtn = make("button", "nm-set-danger");
@@ -10003,6 +10294,7 @@
                 "nmcf-excluded-colors",
                 "nmcf-excluded-colors-pending",
                 "nmcf-view-preference",
+                "nmcf-filter-template",
                 "nmEnhanceWrongColors",
                 "nmTemplates_chunkCount",
                 "nmTilePassthrough",
@@ -10060,7 +10352,35 @@
       cancelBtn.type = "button";
       applyBtn.type = "button";
       append(actions, cancelBtn, applyBtn);
-      append(footer, credit, actions);
+      /* 左下角：署名 + 问题反馈 */
+      const footerMeta = make("div", "nm-set-meta"),
+        feedback = make("span", "nm-set-link", __nekoT("问题反馈"));
+      (footerMeta.style.cssText = "display: flex; align-items: center; gap: 10px; margin-right: auto; min-width: 0;"),
+        (credit.style.marginRight = "0"),
+        (feedback.style.cssText =
+          "font: 500 11px/16px var(--neko-md-font); color: var(--neko-md-on-surface-variant); opacity: 0.7; white-space: nowrap; cursor: pointer;"),
+        (feedback.setAttribute("role", "link"),
+        (feedback.tabIndex = 0),
+        (feedback.title = "https://github.com/AzulCat7720/Neko-Marble/issues"));
+      const nmOpenIssues = () =>
+        window.open("https://github.com/AzulCat7720/Neko-Marble/issues", "_blank", "noopener,noreferrer");
+      (feedback.addEventListener("click", nmOpenIssues),
+        feedback.addEventListener("keydown", (e) => {
+          ("Enter" !== e.key && " " !== e.key) || (e.preventDefault(), nmOpenIssues());
+        }),
+        append(footerMeta, credit, feedback),
+        append(footer, footerMeta, actions));
+      /* 署名：点击/回车在新窗口打开 GitHub 仓库 */
+      const nmCreditUrl = "https://github.com/AzulCat7720/Neko-Marble";
+      const nmOpenCredit = () => window.open(nmCreditUrl, "_blank", "noopener,noreferrer");
+      (credit.setAttribute("role", "link"),
+        (credit.tabIndex = 0),
+        (credit.title = nmCreditUrl),
+        (credit.style.cursor = "pointer"),
+        credit.addEventListener("click", nmOpenCredit),
+        credit.addEventListener("keydown", (e) => {
+          ("Enter" !== e.key && " " !== e.key) || (e.preventDefault(), nmOpenCredit());
+        }));
 
       cancelBtn.addEventListener("click", () => {
         const unchanged =

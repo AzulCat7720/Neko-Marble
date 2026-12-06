@@ -26,7 +26,7 @@ Supported languages:
 
 ---
 
-This project is derived from [SkirkMarble-CN](https://github.com/AzulCat7720/Skirk-Marble-CN) (maintenance is ending soon) and supports more languages. To distinguish it from other projects, future updates will be released here.
+This project is derived from [SkirkMarble-CN](https://github.com/AzulCat7720/Skirk-Marble-CN) (maintenance has ended) and supports more languages. To distinguish it from other projects, future updates will be released here.
 
 It is an auxiliary tool only and contains no automation or other rule-breaking features.
 

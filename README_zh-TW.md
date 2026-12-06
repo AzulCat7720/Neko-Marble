@@ -26,7 +26,7 @@
 
 ---
 
-本專案繼承自 [SkirkMarble-CN](https://github.com/AzulCat7720/Skirk-Marble-CN)（即將結束維護），並適配了更多語言；為與其他專案區分，後續更新將在此進行。
+本專案繼承自 [SkirkMarble-CN](https://github.com/AzulCat7720/Skirk-Marble-CN)（已結束維護），並適配了更多語言；為與其他專案區分，後續更新將在此進行。
 
 僅可作為輔助工具使用，不含自動化等違規功能。
 

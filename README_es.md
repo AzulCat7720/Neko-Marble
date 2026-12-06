@@ -26,7 +26,7 @@ Idiomas disponibles:
 
 ---
 
-Este proyecto deriva de [SkirkMarble-CN](https://github.com/AzulCat7720/Skirk-Marble-CN) (su mantenimiento finalizará pronto) y admite más idiomas; para distinguirlo de otros proyectos, las futuras actualizaciones se publicarán aquí.
+Este proyecto deriva de [SkirkMarble-CN](https://github.com/AzulCat7720/Skirk-Marble-CN) (su mantenimiento ha finalizado) y admite más idiomas; para distinguirlo de otros proyectos, las futuras actualizaciones se publicarán aquí.
 
 Solo puede usarse como herramienta auxiliar; no incluye automatización ni otras funciones que incumplan las normas.
 
